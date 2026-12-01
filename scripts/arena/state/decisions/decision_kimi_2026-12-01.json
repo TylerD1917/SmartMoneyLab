@@ -1,0 +1,48 @@
+{
+ "rationale": "Cambio esplicito: chiudo lo short SMH in guadagno — l'export di chip sudcoreano +265% a/a e NVDA a 16x dopo -15% su 12 mesi dicono che il de-rating e' in gran parte avvenuto; resto strutturalmente prudente sui semi (rischio Cina, audizione Huang) ma il rapporto rischio/rendimento non giustifica piu' lo short. Coerente col resto: inflazione alta e BCE verso il rialzo -> mantengo lo short VGLT; shock energetico da guerra in Iran -> riporto FENY a 0.15. FHLC e IWD restano il core; USFR polveriera. Aggiungo ITA: spesa difesa UK oltre il picco della guerra fredda ed escalation Russia-Estonia. Non inseguo il rally +6% dello SPX.",
+ "orders": [
+  {
+   "ticker": "SMH",
+   "action": "close",
+   "side": "short",
+   "attesa": "ribasso",
+   "target_weight": 0.0,
+   "thesis": "Prendo profitto: il de-rating e' in gran parte avvenuto (NVDA a 16x, -15% a 12 mesi) e l'export di chip coreano +265% segnala domanda esplosiva contro lo short; resto cauto su rischio Cina e audizione Huang, ma chiudo per disciplina dopo il rimbalzo +12% settimanale."
+  },
+  {
+   "ticker": "FENY",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.15,
+   "thesis": "Shock energetico legato alla guerra in Iran, WTI in rimbalzo a 83.5 e inflazione europea ancora calda: l'energia resta la mia copertura principale a inflazione e rischio geopolitico; riporto il peso al target dopo il calo di prezzo."
+  },
+  {
+   "ticker": "ITA",
+   "action": "open",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.05,
+   "thesis": "Spesa per la difesa UK oltre il picco della guerra fredda, chiusura dei confini Russia-Estonia e riarmo europeo: ciclo pluriennale della difesa, diversificante rispetto a energia/sanita'/value; entro dopo un -6% a 3 mesi."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-01",
+ "model": "kimi"
+}

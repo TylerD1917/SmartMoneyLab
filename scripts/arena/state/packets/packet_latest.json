@@ -1,50 +1,50 @@
 {
- "as_of": "2026-11-17",
- "generated": "2026-11-17T04:33:53.773358",
+ "as_of": "2026-12-01",
+ "generated": "2026-12-01T10:57:52.010002",
  "macro": {
   "SPX": {
-   "last": 7416.59,
-   "ret_1w": -0.0177
+   "last": 7344.73,
+   "ret_1w": 0.0629
   },
   "NDX": {
-   "last": 27197.15,
-   "ret_1w": -0.0255
+   "last": 27065.43,
+   "ret_1w": 0.0814
   },
   "RUT": {
-   "last": 2742.94,
-   "ret_1w": -0.0345
+   "last": 2751.26,
+   "ret_1w": 0.0656
   },
   "STOXX50": {
-   "last": 6348.35,
-   "ret_1w": 0.0092
+   "last": 6127.0,
+   "ret_1w": 0.0205
   },
   "UST10Y": {
-   "last": 5.12,
-   "ret_1w": 0.0528
+   "last": 4.92,
+   "ret_1w": 0.0022
   },
   "UST13W": {
-   "last": 4.12,
-   "ret_1w": 0.0223
+   "last": 4.15,
+   "ret_1w": 0.0061
   },
   "VIX": {
-   "last": 22.91,
-   "ret_1w": 0.1501
+   "last": 20.84,
+   "ret_1w": -0.2094
   },
   "DXY": {
-   "last": 103.49,
-   "ret_1w": 0.0181
+   "last": 104.14,
+   "ret_1w": -0.0018
   },
   "GOLD": {
-   "last": 3871.0,
-   "ret_1w": -0.0592
+   "last": 3679.6,
+   "ret_1w": 0.0077
   },
   "WTI": {
-   "last": 84.92,
-   "ret_1w": -0.0222
+   "last": 83.54,
+   "ret_1w": 0.042
   },
   "BTC": {
-   "last": 64874.92,
-   "ret_1w": -0.1229
+   "last": 61239.18,
+   "ret_1w": 0.0123
   }
  },
  "instruments": [
@@ -53,35 +53,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Apple",
-   "price": 352.78,
-   "ret_1w": 0.0067,
-   "ret_1m": 0.0279,
-   "ret_3m": 0.1388,
-   "ret_12m": 0.3236,
+   "price": 354.0,
+   "ret_1w": 0.0334,
+   "ret_1m": 0.0154,
+   "ret_3m": 0.1181,
+   "ret_12m": 0.2548,
    "range_52w": [
     245.84,
-    356.27
+    358.54
    ],
-   "avg_vol": 47147242,
-   "pe": 39.7,
-   "div_yield": 0.3
+   "avg_vol": 51101761,
+   "pe": 38.9,
+   "div_yield": 0.31
   },
   {
    "ticker": "AAXJ",
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI All Country Asia ex Japan ETF",
-   "price": 101.71,
-   "ret_1w": -0.0345,
-   "ret_1m": -0.0593,
-   "ret_3m": -0.1043,
-   "ret_12m": 0.1128,
+   "price": 103.21,
+   "ret_1w": 0.1129,
+   "ret_1m": -0.0532,
+   "ret_3m": -0.1161,
+   "ret_12m": 0.1335,
    "range_52w": [
     89.04,
     124.21
    ],
-   "avg_vol": 458361,
-   "pe": 14.5,
+   "avg_vol": 636819,
+   "pe": 14.7,
    "div_yield": 1.46
   },
   {
@@ -89,35 +89,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "AbbVie",
-   "price": 294.55,
-   "ret_1w": 0.0043,
-   "ret_1m": 0.032,
-   "ret_3m": 0.1446,
-   "ret_12m": 0.2964,
+   "price": 291.1,
+   "ret_1w": 0.0171,
+   "ret_1m": 0.0011,
+   "ret_3m": 0.1422,
+   "ret_12m": 0.3318,
    "range_52w": [
     194.79,
-    295.03
+    300.28
    ],
-   "avg_vol": 5133480,
-   "pe": 50.7,
-   "div_yield": 2.35
+   "avg_vol": 5997757,
+   "pe": 50.0,
+   "div_yield": 2.38
   },
   {
    "ticker": "ABNB",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Airbnb",
-   "price": 186.19,
-   "ret_1w": -0.0215,
-   "ret_1m": 0.0719,
-   "ret_3m": 0.016,
-   "ret_12m": 0.5832,
+   "price": 178.11,
+   "ret_1w": 0.0455,
+   "ret_1m": 0.0701,
+   "ret_3m": -0.0279,
+   "ret_12m": 0.4992,
    "range_52w": [
-    111.54,
+    115.96,
     190.5
    ],
-   "avg_vol": 4771033,
-   "pe": 35.1,
+   "avg_vol": 5474961,
+   "pe": 33.4,
    "div_yield": null
   },
   {
@@ -125,53 +125,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Abbott Laboratories",
-   "price": 107.45,
-   "ret_1w": -0.0277,
-   "ret_1m": 0.0244,
-   "ret_3m": -0.0405,
-   "ret_12m": -0.1531,
+   "price": 106.23,
+   "ret_1w": 0.0314,
+   "ret_1m": 0.0159,
+   "ret_3m": -0.0315,
+   "ret_12m": -0.1495,
    "range_52w": [
     81.47,
-    126.88
+    125.35
    ],
-   "avg_vol": 9422580,
-   "pe": 40.1,
-   "div_yield": 2.32
+   "avg_vol": 8056414,
+   "pe": 39.6,
+   "div_yield": 2.37
   },
   {
    "ticker": "ACN",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Accenture",
-   "price": 247.7,
-   "ret_1w": -0.0262,
-   "ret_1m": 0.0785,
-   "ret_3m": 0.4439,
-   "ret_12m": 0.0559,
+   "price": 238.35,
+   "ret_1w": 0.0777,
+   "ret_1m": -0.0359,
+   "ret_3m": 0.2661,
+   "ret_12m": -0.0475,
    "range_52w": [
     121.98,
     280.46
    ],
-   "avg_vol": 5613509,
-   "pe": 18.5,
-   "div_yield": 2.73
+   "avg_vol": 4985452,
+   "pe": 17.7,
+   "div_yield": 2.87
   },
   {
    "ticker": "ACWI",
    "class": "equity_etf",
    "group": "global",
    "name": "iShares MSCI ACWI ETF",
-   "price": 153.0,
-   "ret_1w": -0.0214,
-   "ret_1m": -0.03,
-   "ret_3m": -0.0442,
-   "ret_12m": 0.121,
+   "price": 151.55,
+   "ret_1w": 0.0628,
+   "ret_1m": -0.0457,
+   "ret_3m": -0.0568,
+   "ret_12m": 0.0926,
    "range_52w": [
     133.32,
     162.48
    ],
-   "avg_vol": 2625471,
-   "pe": 20.2,
+   "avg_vol": 3442452,
+   "pe": 20.0,
    "div_yield": 1.44
   },
   {
@@ -179,17 +179,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Adobe",
-   "price": 246.0,
-   "ret_1w": 0.0366,
-   "ret_1m": 0.0033,
-   "ret_3m": -0.0651,
-   "ret_12m": -0.2432,
+   "price": 226.43,
+   "ret_1w": 0.0401,
+   "ret_1m": -0.0874,
+   "ret_3m": -0.2266,
+   "ret_12m": -0.2987,
    "range_52w": [
     193.41,
     357.53
    ],
-   "avg_vol": 3912123,
-   "pe": 13.6,
+   "avg_vol": 4004219,
+   "pe": 12.6,
    "div_yield": null
   },
   {
@@ -197,35 +197,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "ADP",
-   "price": 313.43,
-   "ret_1w": 0.0376,
-   "ret_1m": 0.0849,
-   "ret_3m": 0.1713,
-   "ret_12m": 0.2855,
+   "price": 315.16,
+   "ret_1w": 0.0446,
+   "ret_1m": 0.1016,
+   "ret_3m": 0.1084,
+   "ret_12m": 0.2676,
    "range_52w": [
     186.18,
-    313.43
+    319.43
    ],
-   "avg_vol": 2391080,
-   "pe": 27.5,
-   "div_yield": 2.45
+   "avg_vol": 2375571,
+   "pe": 27.9,
+   "div_yield": 2.41
   },
   {
    "ticker": "AMD",
    "class": "stock",
    "group": "large_cap_us",
    "name": "AMD",
-   "price": 504.28,
-   "ret_1w": -0.0085,
-   "ret_1m": -0.0463,
-   "ret_3m": 0.0411,
-   "ret_12m": 1.0966,
+   "price": 427.78,
+   "ret_1w": 0.008,
+   "ret_1m": -0.2448,
+   "ret_3m": -0.0912,
+   "ret_12m": 0.9466,
    "range_52w": [
     190.95,
     649.42
    ],
-   "avg_vol": 34749852,
-   "pe": 114.1,
+   "avg_vol": 46489704,
+   "pe": 91.4,
    "div_yield": null
   },
   {
@@ -233,17 +233,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Amgen",
-   "price": 462.32,
-   "ret_1w": -0.0063,
-   "ret_1m": 0.069,
-   "ret_3m": 0.0934,
-   "ret_12m": 0.3905,
+   "price": 466.52,
+   "ret_1w": 0.0709,
+   "ret_1m": 0.0184,
+   "ret_3m": 0.0915,
+   "ret_12m": 0.4188,
    "range_52w": [
-    307.56,
-    478.48
+    305.79,
+    475.73
    ],
-   "avg_vol": 2659971,
-   "pe": 27.0,
+   "avg_vol": 2960171,
+   "pe": 26.6,
    "div_yield": 2.16
   },
   {
@@ -251,17 +251,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Amazon",
-   "price": 257.75,
-   "ret_1w": -0.0344,
-   "ret_1m": 0.031,
-   "ret_3m": -0.0066,
-   "ret_12m": 0.1068,
+   "price": 258.74,
+   "ret_1w": 0.0483,
+   "ret_1m": 0.0613,
+   "ret_3m": -0.004,
+   "ret_12m": 0.1063,
    "range_52w": [
     198.79,
     284.02
    ],
-   "avg_vol": 49934038,
-   "pe": 21.6,
+   "avg_vol": 52132533,
+   "pe": 20.9,
    "div_yield": null
   },
   {
@@ -269,17 +269,17 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Arm Holdings",
-   "price": 175.05,
-   "ret_1w": -0.0604,
-   "ret_1m": -0.2316,
-   "ret_3m": -0.309,
-   "ret_12m": 0.248,
+   "price": 171.32,
+   "ret_1w": 0.1256,
+   "ret_1m": -0.2511,
+   "ret_3m": -0.2918,
+   "ret_12m": 0.2689,
    "range_52w": [
     104.55,
     439.46
    ],
-   "avg_vol": 5754704,
-   "pe": 218.8,
+   "avg_vol": 6587633,
+   "pe": 186.2,
    "div_yield": null
   },
   {
@@ -287,89 +287,89 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "ASML (ADR)",
-   "price": 1406.79,
-   "ret_1w": -0.0704,
-   "ret_1m": -0.1419,
-   "ret_3m": -0.2187,
-   "ret_12m": 0.3877,
+   "price": 1316.13,
+   "ret_1w": 0.0394,
+   "ret_1m": -0.2146,
+   "ret_3m": -0.223,
+   "ret_12m": 0.2171,
    "range_52w": [
-    960.68,
+    1009.24,
     1984.25
    ],
-   "avg_vol": 1676390,
-   "pe": 36.8,
-   "div_yield": 0.62
+   "avg_vol": 1921123,
+   "pe": 32.4,
+   "div_yield": 0.71
   },
   {
    "ticker": "AVGO",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Broadcom",
-   "price": 333.4,
-   "ret_1w": 0.0436,
-   "ret_1m": 0.0141,
-   "ret_3m": -0.121,
-   "ret_12m": -0.0198,
+   "price": 324.3,
+   "ret_1w": 0.0653,
+   "ret_1m": -0.06,
+   "ret_3m": -0.1227,
+   "ret_12m": -0.1538,
    "range_52w": [
     291.53,
     479.94
    ],
-   "avg_vol": 26814076,
-   "pe": 42.6,
-   "div_yield": 0.75
+   "avg_vol": 32540952,
+   "pe": 41.4,
+   "div_yield": 0.8
   },
   {
    "ticker": "AXP",
    "class": "stock",
    "group": "large_cap_us",
    "name": "American Express",
-   "price": 319.05,
-   "ret_1w": -0.0162,
-   "ret_1m": 0.0174,
-   "ret_3m": -0.0546,
-   "ret_12m": -0.0545,
+   "price": 315.85,
+   "ret_1w": 0.0469,
+   "ret_1m": -0.0243,
+   "ret_3m": -0.0404,
+   "ret_12m": -0.1135,
    "range_52w": [
     289.66,
     380.6
    ],
-   "avg_vol": 2904785,
-   "pe": 18.1,
-   "div_yield": 1.19
+   "avg_vol": 2856766,
+   "pe": 17.6,
+   "div_yield": 1.2
   },
   {
    "ticker": "AZN",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "AstraZeneca (ADR)",
-   "price": 184.02,
-   "ret_1w": -0.0284,
-   "ret_1m": 0.1125,
-   "ret_3m": 0.1494,
-   "ret_12m": 0.0399,
+   "price": 182.13,
+   "ret_1w": 0.0446,
+   "ret_1m": 0.0443,
+   "ret_3m": 0.1234,
+   "ret_12m": 0.0165,
    "range_52w": [
     155.62,
     208.62
    ],
-   "avg_vol": 2969976,
-   "pe": 26.1,
-   "div_yield": 1.74
+   "avg_vol": 2576904,
+   "pe": 25.8,
+   "div_yield": 1.76
   },
   {
    "ticker": "BA",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Boeing",
-   "price": 165.22,
-   "ret_1w": -0.0415,
-   "ret_1m": -0.1314,
-   "ret_3m": -0.2593,
-   "ret_12m": -0.1386,
+   "price": 171.02,
+   "ret_1w": 0.0971,
+   "ret_1m": -0.0094,
+   "ret_3m": -0.1769,
+   "ret_12m": -0.0828,
    "range_52w": [
-    165.22,
+    155.89,
     252.15
    ],
-   "avg_vol": 10380814,
-   "pe": 17.7,
+   "avg_vol": 7380114,
+   "pe": 17.6,
    "div_yield": null
   },
   {
@@ -377,142 +377,142 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Alibaba (ADR)",
-   "price": 90.62,
-   "ret_1w": -0.1401,
-   "ret_1m": -0.1695,
-   "ret_3m": -0.2929,
-   "ret_12m": -0.4201,
+   "price": 88.03,
+   "ret_1w": 0.0857,
+   "ret_1m": -0.1156,
+   "ret_3m": -0.2279,
+   "ret_12m": -0.4592,
    "range_52w": [
-    90.62,
+    81.08,
     175.57
    ],
-   "avg_vol": 10645966,
-   "pe": 22.9,
-   "div_yield": 1.11
+   "avg_vol": 13574057,
+   "pe": 12.6,
+   "div_yield": 1.19
   },
   {
    "ticker": "BAC",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Bank of America",
-   "price": 50.08,
-   "ret_1w": -0.0093,
-   "ret_1m": -0.0224,
-   "ret_3m": -0.2163,
-   "ret_12m": -0.0065,
+   "price": 48.64,
+   "ret_1w": 0.034,
+   "ret_1m": -0.0489,
+   "ret_3m": -0.2107,
+   "ret_12m": -0.0669,
    "range_52w": [
     46.24,
     64.48
    ],
-   "avg_vol": 34852123,
-   "pe": 12.2,
-   "div_yield": 2.51
+   "avg_vol": 36534147,
+   "pe": 11.6,
+   "div_yield": 2.63
   },
   {
    "ticker": "BDX",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Becton Dickinson",
-   "price": 216.47,
-   "ret_1w": 0.0057,
-   "ret_1m": 0.1289,
-   "ret_3m": 0.2046,
-   "ret_12m": 0.4778,
+   "price": 216.79,
+   "ret_1w": 0.0188,
+   "ret_1m": 0.093,
+   "ret_3m": 0.1593,
+   "ret_12m": 0.4735,
    "range_52w": [
     139.89,
-    218.03
+    221.24
    ],
-   "avg_vol": 1937600,
-   "pe": 43.1,
-   "div_yield": 1.94
+   "avg_vol": 2172709,
+   "pe": 42.8,
+   "div_yield": 1.96
   },
   {
    "ticker": "BHP",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "BHP (ADR)",
-   "price": 75.55,
-   "ret_1w": -0.0882,
-   "ret_1m": -0.0929,
-   "ret_3m": -0.1335,
-   "ret_12m": 0.442,
+   "price": 73.23,
+   "ret_1w": 0.0901,
+   "ret_1m": -0.105,
+   "ret_3m": -0.2033,
+   "ret_12m": 0.383,
    "range_52w": [
-    50.46,
+    52.95,
     96.58
    ],
-   "avg_vol": 3219552,
-   "pe": 20.6,
-   "div_yield": 4.98
+   "avg_vol": 3711847,
+   "pe": 18.2,
+   "div_yield": 5.41
   },
   {
    "ticker": "BKNG",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Booking Holdings",
-   "price": 157.53,
-   "ret_1w": -0.0365,
-   "ret_1m": -0.0362,
-   "ret_3m": -0.2417,
-   "ret_12m": -0.1727,
+   "price": 149.9,
+   "ret_1w": 0.0344,
+   "ret_1m": -0.0035,
+   "ret_3m": -0.2453,
+   "ret_12m": -0.2269,
    "range_52w": [
-    147.94,
+    144.91,
     218.11
    ],
-   "avg_vol": 7622028,
-   "pe": 17.3,
-   "div_yield": 1.05
+   "avg_vol": 7487704,
+   "pe": 16.3,
+   "div_yield": 1.12
   },
   {
    "ticker": "BLK",
    "class": "stock",
    "group": "large_cap_us",
    "name": "BlackRock",
-   "price": 1197.97,
-   "ret_1w": -0.0138,
-   "ret_1m": 0.0561,
-   "ret_3m": 0.0431,
-   "ret_12m": 0.1951,
+   "price": 1163.8,
+   "ret_1w": 0.0563,
+   "ret_1m": -0.0106,
+   "ret_3m": 0.0123,
+   "ret_12m": 0.143,
    "range_52w": [
     913.04,
     1226.31
    ],
-   "avg_vol": 671061,
-   "pe": 27.8,
-   "div_yield": 1.87
+   "avg_vol": 677723,
+   "pe": 26.5,
+   "div_yield": 1.97
   },
   {
    "ticker": "BMY",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Bristol-Myers Squibb",
-   "price": 62.93,
-   "ret_1w": 0.0127,
-   "ret_1m": 0.0532,
-   "ret_3m": -0.0374,
-   "ret_12m": 0.4042,
+   "price": 62.15,
+   "ret_1w": 0.057,
+   "ret_1m": 0.0124,
+   "ret_3m": -0.0601,
+   "ret_12m": 0.32,
    "range_52w": [
-    43.84,
+    46.19,
     67.39
    ],
-   "avg_vol": 10109880,
-   "pe": 14.1,
-   "div_yield": 3.97
+   "avg_vol": 10984847,
+   "pe": 13.8,
+   "div_yield": 4.05
   },
   {
    "ticker": "BND",
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Total Bond Market ETF",
-   "price": 70.62,
-   "ret_1w": -0.014,
-   "ret_1m": 0.0008,
-   "ret_3m": -0.0117,
-   "ret_12m": -0.009,
+   "price": 71.37,
+   "ret_1w": 0.0006,
+   "ret_1m": 0.0035,
+   "ret_3m": -0.0015,
+   "ret_12m": -0.0023,
    "range_52w": [
     69.63,
     72.91
    ],
-   "avg_vol": 10332176,
+   "avg_vol": 11092628,
    "pe": null,
    "div_yield": 4.11
   },
@@ -521,16 +521,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Total World Bond ETF",
-   "price": 66.31,
-   "ret_1w": -0.0116,
-   "ret_1m": 0.0022,
-   "ret_3m": -0.0067,
-   "ret_12m": -0.0058,
+   "price": 67.07,
+   "ret_1w": 0.0043,
+   "ret_1m": 0.0077,
+   "ret_3m": 0.0051,
+   "ret_12m": 0.0037,
    "range_52w": [
     65.45,
     68.11
    ],
-   "avg_vol": 134004,
+   "avg_vol": 131642,
    "pe": null,
    "div_yield": 4.36
   },
@@ -539,16 +539,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Total International Bond ETF",
-   "price": 47.22,
-   "ret_1w": -0.0088,
-   "ret_1m": 0.0045,
-   "ret_3m": -0.0003,
-   "ret_12m": -0.0015,
+   "price": 47.73,
+   "ret_1w": 0.0067,
+   "ret_1m": 0.0114,
+   "ret_3m": 0.0114,
+   "ret_12m": 0.0094,
    "range_52w": [
     46.61,
     48.16
    ],
-   "avg_vol": 4607971,
+   "avg_vol": 5979119,
    "pe": null,
    "div_yield": 4.64
   },
@@ -557,16 +557,16 @@
    "class": "commodity",
    "group": "commodity",
    "name": "United States Brent Oil Fund LP",
-   "price": 58.66,
-   "ret_1w": -0.0046,
-   "ret_1m": -0.127,
-   "ret_3m": 0.1257,
-   "ret_12m": 1.0,
+   "price": 59.41,
+   "ret_1w": 0.0066,
+   "ret_1m": -0.1604,
+   "ret_3m": 0.1243,
+   "ret_12m": 1.0353,
    "range_52w": [
     27.2,
     71.39
    ],
-   "avg_vol": 1971261,
+   "avg_vol": 1671171,
    "pe": null,
    "div_yield": null
   },
@@ -575,17 +575,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Berkshire Hathaway",
-   "price": 592.85,
-   "ret_1w": 0.0306,
-   "ret_1m": 0.1143,
-   "ret_3m": 0.1787,
-   "ret_12m": 0.178,
+   "price": 574.12,
+   "ret_1w": 0.0072,
+   "ret_1m": 0.0593,
+   "ret_3m": 0.1391,
+   "ret_12m": 0.1289,
    "range_52w": [
     465.4,
     592.94
    ],
-   "avg_vol": 5173914,
-   "pe": 16.6,
+   "avg_vol": 5438342,
+   "pe": 16.1,
    "div_yield": null
   },
   {
@@ -593,34 +593,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Citigroup",
-   "price": 121.32,
-   "ret_1w": -0.0053,
-   "ret_1m": -0.0183,
-   "ret_3m": -0.1138,
-   "ret_12m": 0.2611,
+   "price": 117.12,
+   "ret_1w": 0.0588,
+   "ret_1m": -0.0636,
+   "ret_3m": -0.1053,
+   "ret_12m": 0.1642,
    "range_52w": [
-    95.65,
+    100.6,
     144.14
    ],
-   "avg_vol": 9102185,
-   "pe": 12.1,
-   "div_yield": 2.16
+   "avg_vol": 10859923,
+   "pe": 11.4,
+   "div_yield": 2.29
   },
   {
    "ticker": "CANE",
    "class": "commodity",
    "group": "commodity",
    "name": "Teucrium Sugar Fund",
-   "price": 10.93,
-   "ret_1w": -0.0055,
-   "ret_1m": -0.1128,
-   "ret_3m": -0.0224,
-   "ret_12m": 0.1493,
+   "price": 11.28,
+   "ret_1w": 0.1026,
+   "ret_1m": -0.0375,
+   "ret_3m": -0.0035,
+   "ret_12m": 0.1861,
    "range_52w": [
     9.02,
     12.47
    ],
-   "avg_vol": 441633,
+   "avg_vol": 376233,
    "pe": null,
    "div_yield": null
   },
@@ -629,71 +629,71 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Caterpillar",
-   "price": 570.49,
-   "ret_1w": -0.0474,
-   "ret_1m": -0.2175,
-   "ret_3m": -0.3199,
-   "ret_12m": 0.0422,
+   "price": 572.28,
+   "ret_1w": 0.1211,
+   "ret_1m": -0.116,
+   "ret_3m": -0.2807,
+   "ret_12m": 0.016,
    "range_52w": [
-    541.53,
+    510.45,
     1060.41
    ],
-   "avg_vol": 3802957,
-   "pe": 23.6,
-   "div_yield": 1.09
+   "avg_vol": 4056923,
+   "pe": 22.5,
+   "div_yield": 1.14
   },
   {
    "ticker": "CB",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Chubb",
-   "price": 381.28,
-   "ret_1w": 0.0491,
-   "ret_1m": 0.0597,
-   "ret_3m": 0.1076,
-   "ret_12m": 0.3017,
+   "price": 377.24,
+   "ret_1w": 0.0151,
+   "ret_1m": 0.0413,
+   "ret_3m": 0.1175,
+   "ret_12m": 0.2954,
    "range_52w": [
     291.22,
     381.28
    ],
-   "avg_vol": 1572880,
+   "avg_vol": 1577152,
    "pe": 13.2,
-   "div_yield": 1.09
+   "div_yield": 1.08
   },
   {
    "ticker": "CI",
    "class": "stock",
    "group": "large_cap_us",
    "name": "The Cigna Group",
-   "price": 300.16,
-   "ret_1w": 0.0154,
-   "ret_1m": -0.0071,
-   "ret_3m": 0.0838,
-   "ret_12m": 0.1313,
+   "price": 271.29,
+   "ret_1w": 0.0014,
+   "ret_1m": -0.0909,
+   "ret_3m": -0.0119,
+   "ret_12m": 0.0141,
    "range_52w": [
     255.18,
     315.88
    ],
-   "avg_vol": 1659619,
-   "pe": 13.1,
-   "div_yield": 2.1
+   "avg_vol": 2167095,
+   "pe": 12.0,
+   "div_yield": 2.3
   },
   {
    "ticker": "CIBR",
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "First Trust NASDAQ Cybersecurity ETF",
-   "price": 93.23,
-   "ret_1w": -0.0153,
-   "ret_1m": -0.0566,
-   "ret_3m": -0.0432,
-   "ret_12m": 0.2708,
+   "price": 101.2,
+   "ret_1w": 0.1069,
+   "ret_1m": -0.0362,
+   "ret_3m": 0.0105,
+   "ret_12m": 0.3978,
    "range_52w": [
     60.69,
     110.0
    ],
-   "avg_vol": 2200528,
-   "pe": 26.7,
+   "avg_vol": 2492566,
+   "pe": 29.0,
    "div_yield": 0.39
   },
   {
@@ -701,34 +701,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Colgate-Palmolive",
-   "price": 100.99,
-   "ret_1w": 0.0311,
-   "ret_1m": 0.0792,
-   "ret_3m": 0.1105,
-   "ret_12m": 0.3122,
+   "price": 98.7,
+   "ret_1w": -0.0001,
+   "ret_1m": 0.0595,
+   "ret_3m": 0.1051,
+   "ret_12m": 0.2643,
    "range_52w": [
     74.33,
     100.99
    ],
-   "avg_vol": 5137247,
-   "pe": 39.3,
-   "div_yield": 2.13
+   "avg_vol": 5714966,
+   "pe": 38.4,
+   "div_yield": 2.15
   },
   {
    "ticker": "COIN",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Coinbase",
-   "price": 119.84,
-   "ret_1w": -0.1195,
-   "ret_1m": -0.3079,
-   "ret_3m": -0.1805,
-   "ret_12m": -0.546,
+   "price": 103.91,
+   "ret_1w": 0.019,
+   "ret_1m": -0.3529,
+   "ret_3m": -0.4476,
+   "ret_12m": -0.6001,
    "range_52w": [
-    119.84,
+    101.97,
     277.36
    ],
-   "avg_vol": 8424638,
+   "avg_vol": 9582109,
    "pe": null,
    "div_yield": null
   },
@@ -737,34 +737,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "ConocoPhillips",
-   "price": 140.52,
-   "ret_1w": 0.0519,
-   "ret_1m": -0.0346,
-   "ret_3m": 0.0904,
-   "ret_12m": 0.6294,
+   "price": 138.48,
+   "ret_1w": 0.0173,
+   "ret_1m": -0.0709,
+   "ret_3m": 0.0521,
+   "ret_12m": 0.5784,
    "range_52w": [
-    84.2,
+    86.79,
     153.02
    ],
-   "avg_vol": 7082157,
-   "pe": 15.0,
-   "div_yield": 2.61
+   "avg_vol": 7564795,
+   "pe": 14.6,
+   "div_yield": 2.69
   },
   {
    "ticker": "CORN",
    "class": "commodity",
    "group": "commodity",
    "name": "Teucrium Corn Fund",
-   "price": 17.2,
-   "ret_1w": 0.0023,
-   "ret_1m": -0.0544,
-   "ret_3m": -0.0662,
-   "ret_12m": -0.0455,
+   "price": 17.26,
+   "ret_1w": 0.0213,
+   "ret_1m": -0.0103,
+   "ret_3m": -0.1396,
+   "ret_12m": -0.0363,
    "range_52w": [
     16.47,
     20.29
    ],
-   "avg_vol": 160290,
+   "avg_vol": 177942,
    "pe": null,
    "div_yield": null
   },
@@ -773,35 +773,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Costco",
-   "price": 1113.74,
-   "ret_1w": 0.0446,
-   "ret_1m": 0.1277,
-   "ret_3m": 0.1602,
-   "ret_12m": 0.2276,
+   "price": 1079.73,
+   "ret_1w": 0.0072,
+   "ret_1m": 0.1161,
+   "ret_3m": 0.1778,
+   "ret_12m": 0.2244,
    "range_52w": [
-    845.02,
-    1113.74
+    821.93,
+    1097.81
    ],
-   "avg_vol": 2383290,
-   "pe": 53.3,
-   "div_yield": 0.53
+   "avg_vol": 2735828,
+   "pe": 51.5,
+   "div_yield": 0.54
   },
   {
    "ticker": "CPER",
    "class": "commodity",
    "group": "commodity",
    "name": "United States Copper Index Fund",
-   "price": 36.03,
-   "ret_1w": -0.0625,
-   "ret_1m": -0.0878,
-   "ret_3m": -0.0804,
-   "ret_12m": 0.1656,
+   "price": 32.98,
+   "ret_1w": 0.0018,
+   "ret_1m": -0.1699,
+   "ret_3m": -0.1755,
+   "ret_12m": 0.0214,
    "range_52w": [
-    30.77,
+    32.14,
     41.43
    ],
-   "avg_vol": 434090,
-   "pe": 4.2,
+   "avg_vol": 523757,
+   "pe": 3.8,
    "div_yield": null
   },
   {
@@ -809,35 +809,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Salesforce",
-   "price": 214.83,
-   "ret_1w": -0.0005,
-   "ret_1m": -0.1075,
-   "ret_3m": 0.0972,
-   "ret_12m": -0.086,
+   "price": 193.56,
+   "ret_1w": 0.0716,
+   "ret_1m": -0.1617,
+   "ret_3m": -0.2471,
+   "ret_12m": -0.1616,
    "range_52w": [
     149.86,
     264.42
    ],
-   "avg_vol": 6718652,
-   "pe": 19.7,
-   "div_yield": 0.81
+   "avg_vol": 7313757,
+   "pe": 17.6,
+   "div_yield": 0.91
   },
   {
    "ticker": "CRWD",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "CrowdStrike",
-   "price": 223.21,
-   "ret_1w": -0.0235,
-   "ret_1m": -0.0184,
-   "ret_3m": 0.0483,
-   "ret_12m": 0.6853,
+   "price": 235.24,
+   "ret_1w": 0.0253,
+   "ret_1m": -0.0992,
+   "ret_3m": 0.0184,
+   "ret_12m": 0.8665,
    "range_52w": [
     87.56,
     278.86
    ],
-   "avg_vol": 9002304,
-   "pe": 4464.2,
+   "avg_vol": 12030052,
+   "pe": 1960.3,
    "div_yield": null
   },
   {
@@ -845,89 +845,89 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Cisco",
-   "price": 94.52,
-   "ret_1w": -0.0419,
-   "ret_1m": -0.1198,
-   "ret_3m": -0.1498,
-   "ret_12m": 0.2377,
+   "price": 98.13,
+   "ret_1w": 0.0826,
+   "ret_1m": -0.0963,
+   "ret_3m": -0.1084,
+   "ret_12m": 0.3144,
    "range_52w": [
     72.4,
     129.02
    ],
-   "avg_vol": 20113671,
-   "pe": 25.4,
-   "div_yield": 1.76
+   "avg_vol": 23896866,
+   "pe": 26.1,
+   "div_yield": 1.71
   },
   {
    "ticker": "CVS",
    "class": "stock",
    "group": "large_cap_us",
    "name": "CVS Health",
-   "price": 88.59,
-   "ret_1w": 0.0392,
-   "ret_1m": -0.0339,
-   "ret_3m": -0.0599,
-   "ret_12m": 0.1645,
+   "price": 82.55,
+   "ret_1w": 0.0212,
+   "ret_1m": -0.0861,
+   "ret_3m": -0.1147,
+   "ret_12m": 0.0757,
    "range_52w": [
     68.55,
     109.14
    ],
-   "avg_vol": 11060766,
-   "pe": 10.4,
-   "div_yield": 2.98
+   "avg_vol": 13626176,
+   "pe": 9.6,
+   "div_yield": 3.22
   },
   {
    "ticker": "CVX",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Chevron",
-   "price": 217.14,
-   "ret_1w": 0.0302,
-   "ret_1m": -0.0349,
-   "ret_3m": 0.0646,
-   "ret_12m": 0.4578,
+   "price": 211.99,
+   "ret_1w": 0.0174,
+   "ret_1m": -0.0765,
+   "ret_3m": 0.0369,
+   "ret_12m": 0.4404,
    "range_52w": [
-    142.76,
-    235.52
+    141.59,
+    233.58
    ],
-   "avg_vol": 8191452,
-   "pe": 16.1,
-   "div_yield": 3.24
+   "avg_vol": 8928533,
+   "pe": 15.5,
+   "div_yield": 3.36
   },
   {
    "ticker": "DB",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Deutsche Bank",
-   "price": 35.84,
-   "ret_1w": -0.02,
-   "ret_1m": 0.1004,
-   "ret_3m": -0.0591,
-   "ret_12m": 0.0577,
+   "price": 33.24,
+   "ret_1w": 0.0586,
+   "ret_1m": -0.0465,
+   "ret_3m": -0.1702,
+   "ret_12m": -0.0251,
    "range_52w": [
     27.37,
     41.56
    ],
-   "avg_vol": 2767485,
-   "pe": 9.5,
-   "div_yield": 3.18
+   "avg_vol": 2823800,
+   "pe": 8.6,
+   "div_yield": 3.5
   },
   {
    "ticker": "DBA",
    "class": "commodity",
    "group": "commodity",
    "name": "Invesco DB Agriculture Fund",
-   "price": 26.39,
-   "ret_1w": 0.0111,
-   "ret_1m": -0.0652,
-   "ret_3m": -0.0585,
-   "ret_12m": 0.0345,
+   "price": 26.47,
+   "ret_1w": 0.0122,
+   "ret_1m": -0.0258,
+   "ret_3m": -0.0972,
+   "ret_12m": 0.0432,
    "range_52w": [
-    24.79,
+    25.24,
     29.49
    ],
-   "avg_vol": 1046133,
-   "pe": 11.1,
+   "avg_vol": 1112709,
+   "pe": 11.2,
    "div_yield": 3.39
   },
   {
@@ -935,17 +935,17 @@
    "class": "commodity",
    "group": "commodity",
    "name": "Invesco DB Base Metals Fund",
-   "price": 23.81,
-   "ret_1w": -0.0399,
-   "ret_1m": -0.036,
-   "ret_3m": -0.0503,
-   "ret_12m": 0.1467,
+   "price": 22.4,
+   "ret_1w": 0.0018,
+   "ret_1m": -0.1076,
+   "ret_3m": -0.1253,
+   "ret_12m": 0.0454,
    "range_52w": [
-    20.66,
+    21.31,
     26.63
    ],
-   "avg_vol": 170838,
-   "pe": 4.2,
+   "avg_vol": 188614,
+   "pe": 4.0,
    "div_yield": 2.41
   },
   {
@@ -953,17 +953,17 @@
    "class": "commodity",
    "group": "commodity",
    "name": "Invesco DB Commodity Index Tracking Fund",
-   "price": 30.25,
-   "ret_1w": -0.0236,
-   "ret_1m": -0.1034,
-   "ret_3m": -0.0075,
-   "ret_12m": 0.363,
+   "price": 29.37,
+   "ret_1w": 0.0017,
+   "ret_1m": -0.129,
+   "ret_3m": -0.0617,
+   "ret_12m": 0.3131,
    "range_52w": [
-    21.79,
+    21.84,
     34.1
    ],
-   "avg_vol": 752471,
-   "pe": null,
+   "avg_vol": 858471,
+   "pe": 7.1,
    "div_yield": 2.2
   },
   {
@@ -971,106 +971,106 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Deere & Co.",
-   "price": 653.99,
-   "ret_1w": -0.0539,
-   "ret_1m": 0.0189,
-   "ret_3m": 0.1135,
-   "ret_12m": 0.3897,
+   "price": 658.96,
+   "ret_1w": 0.0816,
+   "ret_1m": -0.0016,
+   "ret_3m": 0.0086,
+   "ret_12m": 0.4238,
    "range_52w": [
     457.64,
     707.79
    ],
-   "avg_vol": 1082104,
-   "pe": 37.4,
-   "div_yield": 0.96
+   "avg_vol": 1419519,
+   "pe": 36.0,
+   "div_yield": 0.98
   },
   {
    "ticker": "DELL",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Dell Technologies",
-   "price": 320.55,
-   "ret_1w": -0.0744,
-   "ret_1m": -0.2894,
-   "ret_3m": -0.3151,
-   "ret_12m": 1.6448,
+   "price": 328.4,
+   "ret_1w": 0.1812,
+   "ret_1m": -0.3094,
+   "ret_3m": -0.2788,
+   "ret_12m": 1.5124,
    "range_52w": [
     110.39,
     587.59
    ],
-   "avg_vol": 7313133,
-   "pe": 20.0,
-   "div_yield": 0.73
+   "avg_vol": 10628585,
+   "pe": 13.0,
+   "div_yield": 0.77
   },
   {
    "ticker": "DHR",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Danaher",
-   "price": 229.91,
-   "ret_1w": -0.0222,
-   "ret_1m": 0.0038,
-   "ret_3m": 0.154,
-   "ret_12m": 0.0507,
+   "price": 228.98,
+   "ret_1w": 0.0391,
+   "ret_1m": -0.0338,
+   "ret_3m": 0.0741,
+   "ret_12m": 0.0291,
    "range_52w": [
     161.29,
     240.61
    ],
-   "avg_vol": 4100176,
-   "pe": 38.6,
-   "div_yield": 0.69
+   "avg_vol": 3397052,
+   "pe": 37.9,
+   "div_yield": 0.7
   },
   {
    "ticker": "DIS",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Walt Disney",
-   "price": 118.7,
-   "ret_1w": -0.0035,
-   "ret_1m": 0.0733,
-   "ret_3m": 0.1419,
-   "ret_12m": 0.1394,
+   "price": 128.59,
+   "ret_1w": 0.0899,
+   "ret_1m": 0.1594,
+   "ret_3m": 0.1956,
+   "ret_12m": 0.2218,
    "range_52w": [
     91.72,
-    119.65
+    128.59
    ],
-   "avg_vol": 7980466,
-   "pe": 24.5,
-   "div_yield": 1.26
+   "avg_vol": 11398828,
+   "pe": 22.3,
+   "div_yield": 1.56
   },
   {
    "ticker": "DUK",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Duke Energy",
-   "price": 130.59,
-   "ret_1w": 0.0281,
-   "ret_1m": 0.0842,
-   "ret_3m": 0.0622,
-   "ret_12m": 0.0796,
+   "price": 130.88,
+   "ret_1w": 0.0085,
+   "ret_1m": 0.0484,
+   "ret_3m": 0.1008,
+   "ret_12m": 0.1217,
    "range_52w": [
     110.15,
-    130.59
+    131.91
    ],
-   "avg_vol": 4612814,
-   "pe": 18.9,
-   "div_yield": 3.36
+   "avg_vol": 5237500,
+   "pe": 19.2,
+   "div_yield": 3.32
   },
   {
    "ticker": "EDV",
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Extended Duration Treasury ETF",
-   "price": 56.86,
-   "ret_1w": -0.0485,
-   "ret_1m": -0.0128,
-   "ret_3m": -0.021,
-   "ret_12m": -0.1173,
+   "price": 59.25,
+   "ret_1w": 0.0053,
+   "ret_1m": 0.0032,
+   "ret_3m": -0.0018,
+   "ret_12m": -0.0771,
    "range_52w": [
     54.17,
     66.5
    ],
-   "avg_vol": 1622709,
+   "avg_vol": 1706085,
    "pe": null,
    "div_yield": 5.39
   },
@@ -1079,17 +1079,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI EAFE ETF",
-   "price": 102.64,
-   "ret_1w": -0.0221,
-   "ret_1m": -0.0088,
-   "ret_3m": -0.0432,
-   "ret_12m": 0.1291,
+   "price": 100.43,
+   "ret_1w": 0.0446,
+   "ret_1m": -0.0376,
+   "ret_3m": -0.0653,
+   "ret_12m": 0.0966,
    "range_52w": [
-    88.22,
+    91.58,
     108.81
    ],
-   "avg_vol": 14412847,
-   "pe": 17.0,
+   "avg_vol": 17695552,
+   "pe": 16.7,
    "div_yield": 3.26
   },
   {
@@ -1097,53 +1097,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Elevance Health",
-   "price": 446.28,
-   "ret_1w": 0.067,
-   "ret_1m": 0.0421,
-   "ret_3m": 0.1254,
-   "ret_12m": 0.3755,
+   "price": 390.34,
+   "ret_1w": -0.0105,
+   "ret_1m": -0.0751,
+   "ret_3m": -0.0013,
+   "ret_12m": 0.2075,
    "range_52w": [
     276.68,
     446.28
    ],
-   "avg_vol": 1404904,
-   "pe": 18.2,
-   "div_yield": 1.6
+   "avg_vol": 1530080,
+   "pe": 16.4,
+   "div_yield": 1.76
   },
   {
    "ticker": "EMR",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Emerson Electric",
-   "price": 160.65,
-   "ret_1w": -0.0489,
-   "ret_1m": -0.0015,
-   "ret_3m": 0.0218,
-   "ret_12m": 0.2846,
+   "price": 162.72,
+   "ret_1w": 0.0781,
+   "ret_1m": -0.0436,
+   "ret_3m": 0.0713,
+   "ret_12m": 0.2517,
    "range_52w": [
-    121.9,
+    121.95,
     170.13
    ],
-   "avg_vol": 3011719,
-   "pe": 34.7,
-   "div_yield": 1.43
+   "avg_vol": 2998514,
+   "pe": 34.0,
+   "div_yield": 1.46
   },
   {
    "ticker": "EPP",
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI Pacific ex-Japan ETF",
-   "price": 54.53,
-   "ret_1w": -0.0326,
-   "ret_1m": -0.0085,
-   "ret_3m": -0.0428,
-   "ret_12m": 0.1225,
+   "price": 53.16,
+   "ret_1w": 0.0354,
+   "ret_1m": -0.0478,
+   "ret_3m": -0.0801,
+   "ret_12m": 0.093,
    "range_52w": [
-    47.24,
+    48.64,
     58.55
    ],
-   "avg_vol": 283047,
-   "pe": 18.1,
+   "avg_vol": 307447,
+   "pe": 17.6,
    "div_yield": 3.35
   },
   {
@@ -1151,16 +1151,16 @@
    "class": "crypto",
    "group": "crypto",
    "name": "iShares Ethereum Trust ETF",
-   "price": 41.13,
-   "ret_1w": -0.1442,
-   "ret_1m": -0.2455,
-   "ret_3m": -0.0506,
-   "ret_12m": -0.3963,
+   "price": 36.81,
+   "ret_1w": 0.0197,
+   "ret_1m": -0.3026,
+   "ret_3m": -0.3446,
+   "ret_12m": -0.4092,
    "range_52w": [
     35.22,
     76.77
    ],
-   "avg_vol": 8885352,
+   "avg_vol": 10176409,
    "pe": null,
    "div_yield": null
   },
@@ -1169,17 +1169,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Australia ETF",
-   "price": 28.58,
-   "ret_1w": -0.0367,
-   "ret_1m": -0.0052,
-   "ret_3m": -0.0348,
-   "ret_12m": 0.1497,
+   "price": 27.93,
+   "ret_1w": 0.0449,
+   "ret_1m": -0.0574,
+   "ret_3m": -0.0696,
+   "ret_12m": 0.1196,
    "range_52w": [
-    24.19,
+    24.95,
     30.43
    ],
-   "avg_vol": 2541904,
-   "pe": 19.8,
+   "avg_vol": 3100323,
+   "pe": 19.3,
    "div_yield": 2.88
   },
   {
@@ -1187,17 +1187,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Canada ETF",
-   "price": 59.26,
-   "ret_1w": -0.0282,
-   "ret_1m": -0.0218,
-   "ret_3m": -0.0377,
-   "ret_12m": 0.1933,
+   "price": 57.63,
+   "ret_1w": 0.0499,
+   "ret_1m": -0.0634,
+   "ret_3m": -0.0619,
+   "ret_12m": 0.1195,
    "range_52w": [
-    49.24,
+    51.44,
     62.64
    ],
-   "avg_vol": 2266995,
-   "pe": 18.5,
+   "avg_vol": 2585690,
+   "pe": 18.0,
    "div_yield": 1.24
   },
   {
@@ -1205,17 +1205,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Germany ETF",
-   "price": 42.32,
-   "ret_1w": -0.0156,
-   "ret_1m": 0.018,
-   "ret_3m": -0.0311,
-   "ret_12m": 0.079,
+   "price": 40.22,
+   "ret_1w": 0.0268,
+   "ret_1m": -0.0516,
+   "ret_3m": -0.0907,
+   "ret_12m": 0.0125,
    "range_52w": [
     37.33,
     44.59
    ],
-   "avg_vol": 1366652,
-   "pe": 17.7,
+   "avg_vol": 1471509,
+   "pe": 16.8,
    "div_yield": 1.99
   },
   {
@@ -1223,17 +1223,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Hong Kong ETF",
-   "price": 22.93,
-   "ret_1w": -0.0192,
-   "ret_1m": 0.038,
-   "ret_3m": 0.0223,
-   "ret_12m": 0.0755,
+   "price": 22.36,
+   "ret_1w": 0.0154,
+   "ret_1m": 0.0154,
+   "ret_3m": -0.024,
+   "ret_12m": 0.0535,
    "range_52w": [
-    20.63,
+    20.68,
     24.16
    ],
-   "avg_vol": 3463800,
-   "pe": 13.2,
+   "avg_vol": 3999276,
+   "pe": 12.9,
    "div_yield": 4.63
   },
   {
@@ -1241,17 +1241,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Italy ETF",
-   "price": 57.49,
-   "ret_1w": -0.0297,
-   "ret_1m": 0.0184,
-   "ret_3m": -0.0834,
-   "ret_12m": 0.13,
+   "price": 55.43,
+   "ret_1w": 0.0284,
+   "ret_1m": -0.017,
+   "ret_3m": -0.11,
+   "ret_12m": 0.0874,
    "range_52w": [
-    49.18,
+    49.72,
     63.35
    ],
-   "avg_vol": 619928,
-   "pe": 15.0,
+   "avg_vol": 682428,
+   "pe": 14.5,
    "div_yield": 3.36
   },
   {
@@ -1259,17 +1259,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Japan ETF",
-   "price": 89.85,
-   "ret_1w": -0.0178,
-   "ret_1m": -0.053,
-   "ret_3m": -0.0579,
-   "ret_12m": 0.1364,
+   "price": 89.93,
+   "ret_1w": 0.0779,
+   "ret_1m": -0.0528,
+   "ret_3m": -0.0621,
+   "ret_12m": 0.1366,
    "range_52w": [
-    76.21,
+    79.07,
     99.32
    ],
-   "avg_vol": 4750700,
-   "pe": 14.6,
+   "avg_vol": 5528338,
+   "pe": 14.7,
    "div_yield": 3.83
   },
   {
@@ -1277,17 +1277,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Switzerland ETF",
-   "price": 64.71,
-   "ret_1w": -0.0155,
-   "ret_1m": 0.0395,
-   "ret_3m": 0.0286,
-   "ret_12m": 0.1592,
+   "price": 63.48,
+   "ret_1w": 0.027,
+   "ret_1m": -0.0103,
+   "ret_3m": 0.0108,
+   "ret_12m": 0.1251,
    "range_52w": [
-    54.72,
+    55.33,
     66.56
    ],
-   "avg_vol": 727085,
-   "pe": 24.1,
+   "avg_vol": 832733,
+   "pe": 23.6,
    "div_yield": 1.7
   },
   {
@@ -1295,17 +1295,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI Spain ETF",
-   "price": 59.16,
-   "ret_1w": -0.0174,
-   "ret_1m": 0.0153,
-   "ret_3m": -0.047,
-   "ret_12m": 0.2001,
+   "price": 57.27,
+   "ret_1w": 0.0336,
+   "ret_1m": 0.004,
+   "ret_3m": -0.0822,
+   "ret_12m": 0.144,
    "range_52w": [
-    47.93,
+    50.06,
     63.23
    ],
-   "avg_vol": 577019,
-   "pe": 17.1,
+   "avg_vol": 553785,
+   "pe": 16.5,
    "div_yield": 2.96
   },
   {
@@ -1313,17 +1313,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI France ETF",
-   "price": 43.44,
-   "ret_1w": -0.0147,
-   "ret_1m": 0.0313,
-   "ret_3m": -0.0708,
-   "ret_12m": 0.0114,
+   "price": 42.27,
+   "ret_1w": 0.034,
+   "ret_1m": -0.0028,
+   "ret_3m": -0.0783,
+   "ret_12m": -0.0205,
    "range_52w": [
     40.71,
     47.9
    ],
-   "avg_vol": 428400,
-   "pe": 17.5,
+   "avg_vol": 393138,
+   "pe": 17.0,
    "div_yield": 3.12
   },
   {
@@ -1331,17 +1331,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI Taiwan ETF",
-   "price": 90.8,
-   "ret_1w": -0.0507,
-   "ret_1m": -0.1455,
-   "ret_3m": -0.1302,
-   "ret_12m": 0.5037,
+   "price": 90.91,
+   "ret_1w": 0.2159,
+   "ret_1m": -0.1423,
+   "ret_3m": -0.1585,
+   "ret_12m": 0.4827,
    "range_52w": [
-    58.97,
+    60.03,
     118.0
    ],
-   "avg_vol": 8190200,
-   "pe": 24.3,
+   "avg_vol": 12436004,
+   "pe": 24.4,
    "div_yield": 0.98
   },
   {
@@ -1349,17 +1349,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares MSCI United Kingdom ETF",
-   "price": 47.58,
-   "ret_1w": -0.0153,
-   "ret_1m": -0.009,
-   "ret_3m": -0.012,
-   "ret_12m": 0.1591,
+   "price": 46.64,
+   "ret_1w": 0.0425,
+   "ret_1m": -0.0222,
+   "ret_3m": -0.0358,
+   "ret_12m": 0.1233,
    "range_52w": [
-    39.98,
+    41.47,
     49.39
    ],
-   "avg_vol": 1267152,
-   "pe": 16.6,
+   "avg_vol": 1313576,
+   "pe": 16.3,
    "div_yield": 3.14
   },
   {
@@ -1367,17 +1367,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI Mexico ETF",
-   "price": 76.43,
-   "ret_1w": -0.0146,
-   "ret_1m": 0.0199,
-   "ret_3m": 0.0265,
-   "ret_12m": 0.2,
+   "price": 73.5,
+   "ret_1w": 0.0183,
+   "ret_1m": -0.013,
+   "ret_3m": -0.042,
+   "ret_12m": 0.1103,
    "range_52w": [
-    63.69,
+    66.17,
     80.05
    ],
-   "avg_vol": 1174428,
-   "pe": 12.6,
+   "avg_vol": 1314657,
+   "pe": 12.1,
    "div_yield": 3.31
   },
   {
@@ -1385,17 +1385,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI South Korea ETF",
-   "price": 136.55,
-   "ret_1w": -0.0391,
-   "ret_1m": -0.0923,
-   "ret_3m": -0.197,
-   "ret_12m": 0.5009,
+   "price": 144.75,
+   "ret_1w": 0.1743,
+   "ret_1m": -0.1055,
+   "ret_3m": -0.1997,
+   "ret_12m": 0.6332,
    "range_52w": [
-    86.59,
+    88.58,
     219.2
    ],
-   "avg_vol": 17113885,
-   "pe": 9.3,
+   "avg_vol": 18642390,
+   "pe": 9.9,
    "div_yield": 1.34
   },
   {
@@ -1403,17 +1403,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI Brazil ETF",
-   "price": 30.92,
-   "ret_1w": -0.0518,
-   "ret_1m": -0.2608,
-   "ret_3m": -0.0825,
-   "ret_12m": -0.0144,
+   "price": 33.27,
+   "ret_1w": 0.1657,
+   "ret_1m": 0.0039,
+   "ret_3m": -0.0766,
+   "ret_12m": 0.0408,
    "range_52w": [
-    30.53,
+    28.54,
     43.54
    ],
-   "avg_vol": 60835714,
-   "pe": 9.9,
+   "avg_vol": 40389380,
+   "pe": 10.6,
    "div_yield": 4.51
   },
   {
@@ -1421,17 +1421,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI South Africa ETF",
-   "price": 63.02,
-   "ret_1w": -0.0892,
-   "ret_1m": -0.0346,
-   "ret_3m": -0.0608,
-   "ret_12m": 0.0271,
+   "price": 60.57,
+   "ret_1w": 0.0766,
+   "ret_1m": -0.0549,
+   "ret_3m": -0.1409,
+   "ret_12m": -0.0321,
    "range_52w": [
-    60.18,
+    56.26,
     79.85
    ],
-   "avg_vol": 220409,
-   "pe": 10.9,
+   "avg_vol": 209695,
+   "pe": 10.4,
    "div_yield": 8.16
   },
   {
@@ -1439,17 +1439,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Communication Services Index ETF",
-   "price": 67.88,
-   "ret_1w": -0.0121,
-   "ret_1m": -0.0485,
-   "ret_3m": -0.0229,
-   "ret_12m": 0.004,
+   "price": 69.59,
+   "ret_1w": 0.0954,
+   "ret_1m": 0.0613,
+   "ret_3m": -0.0088,
+   "ret_12m": -0.0215,
    "range_52w": [
-    64.68,
+    63.53,
     75.25
    ],
-   "avg_vol": 424428,
-   "pe": 18.0,
+   "avg_vol": 295880,
+   "pe": 18.5,
    "div_yield": 1.05
   },
   {
@@ -1457,17 +1457,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Consumer Discretionary Index ETF",
-   "price": 102.11,
-   "ret_1w": -0.0255,
-   "ret_1m": 0.0464,
-   "ret_3m": 0.0075,
-   "ret_12m": 0.0555,
+   "price": 103.95,
+   "ret_1w": 0.0721,
+   "ret_1m": 0.0301,
+   "ret_3m": 0.0252,
+   "ret_12m": 0.0317,
    "range_52w": [
     89.93,
     106.43
    ],
-   "avg_vol": 107533,
-   "pe": 22.3,
+   "avg_vol": 111185,
+   "pe": 22.7,
    "div_yield": 0.77
   },
   {
@@ -1475,16 +1475,16 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "First Trust Dow Jones Internet Index Fund",
-   "price": 261.96,
-   "ret_1w": -0.0246,
-   "ret_1m": -0.0773,
-   "ret_3m": -0.0768,
-   "ret_12m": -0.016,
+   "price": 261.62,
+   "ret_1w": 0.0853,
+   "ret_1m": -0.0511,
+   "ret_3m": -0.1055,
+   "ret_12m": -0.0289,
    "range_52w": [
     226.1,
     301.32
    ],
-   "avg_vol": 141571,
+   "avg_vol": 196204,
    "pe": 23.2,
    "div_yield": null
   },
@@ -1493,35 +1493,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "FedEx",
-   "price": 327.65,
-   "ret_1w": 0.0276,
-   "ret_1m": 0.1162,
-   "ret_3m": 0.0017,
-   "ret_12m": 0.562,
+   "price": 316.04,
+   "ret_1w": 0.0396,
+   "ret_1m": 0.0267,
+   "ret_3m": -0.0309,
+   "ret_12m": 0.4592,
    "range_52w": [
-    208.05,
+    214.23,
     338.02
    ],
-   "avg_vol": 1457585,
-   "pe": 17.5,
-   "div_yield": 1.51
+   "avg_vol": 1383261,
+   "pe": 17.0,
+   "div_yield": 1.54
   },
   {
    "ticker": "FENY",
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Energy Index ETF",
-   "price": 34.83,
-   "ret_1w": 0.0271,
-   "ret_1m": -0.069,
-   "ret_3m": -0.0059,
-   "ret_12m": 0.4316,
+   "price": 33.97,
+   "ret_1w": 0.0303,
+   "ret_1m": -0.1006,
+   "ret_3m": -0.0362,
+   "ret_12m": 0.3775,
    "range_52w": [
     23.64,
     38.48
    ],
-   "avg_vol": 1349342,
-   "pe": 15.2,
+   "avg_vol": 1224571,
+   "pe": 14.9,
    "div_yield": 2.05
   },
   {
@@ -1529,17 +1529,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "State Street SPDR EURO STOXX 50 ETF",
-   "price": 66.05,
-   "ret_1w": -0.0199,
-   "ret_1m": 0.003,
-   "ret_3m": -0.0726,
-   "ret_12m": 0.0909,
+   "price": 63.3,
+   "ret_1w": 0.0309,
+   "ret_1m": -0.0416,
+   "ret_3m": -0.105,
+   "ret_12m": 0.0327,
    "range_52w": [
     58.76,
     71.98
    ],
-   "avg_vol": 1094380,
-   "pe": 18.7,
+   "avg_vol": 1227023,
+   "pe": 17.9,
    "div_yield": 2.81
   },
   {
@@ -1547,17 +1547,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Health Care Index ETF",
-   "price": 89.37,
-   "ret_1w": -0.0074,
-   "ret_1m": 0.057,
-   "ret_3m": 0.0884,
-   "ret_12m": 0.2454,
+   "price": 88.01,
+   "ret_1w": 0.0424,
+   "ret_1m": -0.0041,
+   "ret_3m": 0.0671,
+   "ret_12m": 0.1936,
    "range_52w": [
     68.07,
     90.77
    ],
-   "avg_vol": 293057,
-   "pe": 29.8,
+   "avg_vol": 344014,
+   "pe": 29.3,
    "div_yield": 1.15
   },
   {
@@ -1565,17 +1565,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Industrial Index ETF",
-   "price": 87.81,
-   "ret_1w": -0.0214,
-   "ret_1m": -0.0095,
-   "ret_3m": -0.097,
-   "ret_12m": 0.1104,
+   "price": 88.35,
+   "ret_1w": 0.0684,
+   "ret_1m": -0.0205,
+   "ret_3m": -0.046,
+   "ret_12m": 0.1034,
    "range_52w": [
-    77.55,
+    80.07,
     99.38
    ],
-   "avg_vol": 147885,
-   "pe": 26.4,
+   "avg_vol": 163852,
+   "pe": 26.5,
    "div_yield": 0.93
   },
   {
@@ -1583,17 +1583,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Materials Index ETF",
-   "price": 57.42,
-   "ret_1w": -0.0396,
-   "ret_1m": -0.0019,
-   "ret_3m": -0.0267,
-   "ret_12m": 0.1811,
+   "price": 57.66,
+   "ret_1w": 0.0755,
+   "ret_1m": -0.0157,
+   "ret_3m": -0.043,
+   "ret_12m": 0.1271,
    "range_52w": [
-    48.07,
+    50.18,
     61.86
    ],
-   "avg_vol": 47666,
-   "pe": 21.5,
+   "avg_vol": 49323,
+   "pe": 21.6,
    "div_yield": 1.4
   },
   {
@@ -1601,17 +1601,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Financials Index ETF",
-   "price": 81.81,
-   "ret_1w": -0.0011,
-   "ret_1m": 0.043,
-   "ret_3m": -0.0034,
-   "ret_12m": 0.1439,
+   "price": 79.98,
+   "ret_1w": 0.0413,
+   "ret_1m": -0.0063,
+   "ret_3m": -0.0215,
+   "ret_12m": 0.0839,
    "range_52w": [
     67.39,
     83.52
    ],
-   "avg_vol": 149114,
-   "pe": 15.1,
+   "avg_vol": 164871,
+   "pe": 14.8,
    "div_yield": 1.62
   },
   {
@@ -1619,17 +1619,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Real Estate Index ETF",
-   "price": 29.2,
-   "ret_1w": -0.0118,
-   "ret_1m": 0.049,
-   "ret_3m": -0.0067,
-   "ret_12m": 0.1205,
+   "price": 28.91,
+   "ret_1w": 0.0285,
+   "ret_1m": 0.0151,
+   "ret_3m": -0.0038,
+   "ret_12m": 0.092,
    "range_52w": [
-    25.86,
+    25.96,
     30.41
    ],
-   "avg_vol": 241495,
-   "pe": 28.5,
+   "avg_vol": 296609,
+   "pe": 28.2,
    "div_yield": 3.41
   },
   {
@@ -1637,17 +1637,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Consumer Staples Index ETF",
-   "price": 58.9,
-   "ret_1w": 0.019,
-   "ret_1m": 0.0638,
-   "ret_3m": 0.0956,
-   "ret_12m": 0.2358,
+   "price": 58.12,
+   "ret_1w": 0.0078,
+   "ret_1m": 0.0438,
+   "ret_3m": 0.093,
+   "ret_12m": 0.1823,
    "range_52w": [
-    47.42,
-    58.9
+    47.83,
+    59.05
    ],
-   "avg_vol": 257757,
-   "pe": 25.5,
+   "avg_vol": 284290,
+   "pe": 25.2,
    "div_yield": 2.09
   },
   {
@@ -1655,17 +1655,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Information Technology Index ETF",
-   "price": 257.12,
-   "ret_1w": -0.0378,
-   "ret_1m": -0.0929,
-   "ret_3m": -0.0994,
-   "ret_12m": 0.1653,
+   "price": 253.07,
+   "ret_1w": 0.085,
+   "ret_1m": -0.1325,
+   "ret_3m": -0.1189,
+   "ret_12m": 0.1336,
    "range_52w": [
     199.01,
     309.95
    ],
-   "avg_vol": 429080,
-   "pe": 28.6,
+   "avg_vol": 529876,
+   "pe": 28.1,
    "div_yield": 0.4
   },
   {
@@ -1673,17 +1673,17 @@
    "class": "equity_etf",
    "group": "sector_us",
    "name": "Fidelity MSCI Utilities Index ETF",
-   "price": 56.88,
-   "ret_1w": 0.006,
-   "ret_1m": 0.0448,
-   "ret_3m": 0.0089,
-   "ret_12m": 0.0113,
+   "price": 56.09,
+   "ret_1w": 0.0198,
+   "ret_1m": 0.0081,
+   "ret_3m": 0.0352,
+   "ret_12m": 0.0061,
    "range_52w": [
     50.82,
     60.18
    ],
-   "avg_vol": 442580,
-   "pe": 18.2,
+   "avg_vol": 462842,
+   "pe": 17.9,
    "div_yield": 2.73
   },
   {
@@ -1691,16 +1691,16 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "iShares MSCI USA Quality GARP ETF",
-   "price": 74.46,
-   "ret_1w": -0.0291,
-   "ret_1m": -0.0812,
-   "ret_3m": -0.1037,
-   "ret_12m": 0.1386,
+   "price": 73.98,
+   "ret_1w": 0.0876,
+   "ret_1m": -0.0818,
+   "ret_3m": -0.1139,
+   "ret_12m": 0.1027,
    "range_52w": [
     61.51,
     87.58
    ],
-   "avg_vol": 511385,
+   "avg_vol": 659876,
    "pe": null,
    "div_yield": null
   },
@@ -1709,17 +1709,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Gold Miners ETF",
-   "price": 78.95,
-   "ret_1w": -0.1368,
-   "ret_1m": -0.0999,
-   "ret_3m": -0.1124,
-   "ret_12m": 0.061,
+   "price": 77.99,
+   "ret_1w": 0.1402,
+   "ret_1m": -0.0411,
+   "ret_3m": -0.2083,
+   "ret_12m": -0.0515,
    "range_52w": [
-    70.74,
+    68.4,
     115.84
    ],
-   "avg_vol": 22935790,
-   "pe": 12.5,
+   "avg_vol": 30419452,
+   "pe": 12.4,
    "div_yield": 0.82
   },
   {
@@ -1727,16 +1727,16 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "GE Aerospace",
-   "price": 325.18,
-   "ret_1w": -0.0309,
-   "ret_1m": 0.0362,
-   "ret_3m": -0.1317,
-   "ret_12m": 0.0893,
+   "price": 331.7,
+   "ret_1w": 0.0713,
+   "ret_1m": 0.0596,
+   "ret_3m": -0.0104,
+   "ret_12m": 0.1561,
    "range_52w": [
     272.5,
     380.64
    ],
-   "avg_vol": 5514290,
+   "avg_vol": 4429576,
    "pe": 37.9,
    "div_yield": 0.57
   },
@@ -1745,34 +1745,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Gilead Sciences",
-   "price": 167.58,
-   "ret_1w": -0.0103,
-   "ret_1m": 0.0729,
-   "ret_3m": 0.1749,
-   "ret_12m": 0.3838,
+   "price": 175.06,
+   "ret_1w": 0.0519,
+   "ret_1m": 0.0571,
+   "ret_3m": 0.203,
+   "ret_12m": 0.4428,
    "range_52w": [
     116.21,
-    174.48
+    178.29
    ],
-   "avg_vol": 6472233,
+   "avg_vol": 6776180,
    "pe": null,
-   "div_yield": 1.95
+   "div_yield": 1.87
   },
   {
    "ticker": "GLD",
    "class": "commodity",
    "group": "commodity",
    "name": "SPDR Gold Shares",
-   "price": 352.93,
-   "ret_1w": -0.0701,
-   "ret_1m": -0.0761,
-   "ret_3m": -0.1145,
-   "ret_12m": -0.0504,
+   "price": 332.15,
+   "ret_1w": 0.0287,
+   "ret_1m": -0.0988,
+   "ret_3m": -0.1867,
+   "ret_12m": -0.1478,
    "range_52w": [
-    352.93,
+    322.87,
     495.9
    ],
-   "avg_vol": 9312252,
+   "avg_vol": 10998785,
    "pe": null,
    "div_yield": null
   },
@@ -1781,16 +1781,16 @@
    "class": "commodity",
    "group": "commodity",
    "name": "abrdn Physical Precious Metals Basket Shares ETF",
-   "price": 162.36,
-   "ret_1w": -0.0847,
-   "ret_1m": -0.1106,
-   "ret_3m": -0.1684,
-   "ret_12m": -0.069,
+   "price": 151.33,
+   "ret_1w": 0.0333,
+   "ret_1m": -0.1237,
+   "ret_3m": -0.2505,
+   "ret_12m": -0.1954,
    "range_52w": [
-    162.36,
+    146.45,
     285.22
    ],
-   "avg_vol": 70152,
+   "avg_vol": 114814,
    "pe": null,
    "div_yield": null
   },
@@ -1799,35 +1799,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "General Motors",
-   "price": 83.67,
-   "ret_1w": -0.0667,
-   "ret_1m": -0.0035,
-   "ret_3m": 0.0016,
-   "ret_12m": 0.2427,
+   "price": 84.43,
+   "ret_1w": 0.0727,
+   "ret_1m": -0.015,
+   "ret_3m": -0.0199,
+   "ret_12m": 0.1674,
    "range_52w": [
-    67.33,
+    72.08,
     92.43
    ],
-   "avg_vol": 8499900,
-   "pe": 18.8,
-   "div_yield": 0.84
+   "avg_vol": 6589700,
+   "pe": 18.5,
+   "div_yield": 0.85
   },
   {
    "ticker": "GOOGL",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Alphabet (Google)",
-   "price": 283.72,
-   "ret_1w": -0.0154,
-   "ret_1m": -0.167,
-   "ret_3m": -0.1752,
-   "ret_12m": -0.002,
+   "price": 295.16,
+   "ret_1w": 0.1126,
+   "ret_1m": 0.04,
+   "ret_3m": -0.1297,
+   "ret_12m": -0.0602,
    "range_52w": [
-    273.16,
+    265.29,
     402.12
    ],
-   "avg_vol": 40502771,
-   "pe": 15.4,
+   "avg_vol": 41083685,
+   "pe": 15.3,
    "div_yield": 0.3
   },
   {
@@ -1835,35 +1835,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Goldman Sachs",
-   "price": 891.54,
-   "ret_1w": -0.0162,
-   "ret_1m": 0.0117,
-   "ret_3m": -0.1389,
-   "ret_12m": 0.1722,
+   "price": 830.53,
+   "ret_1w": 0.0504,
+   "ret_1m": -0.1048,
+   "ret_3m": -0.1865,
+   "ret_12m": 0.0444,
    "range_52w": [
-    758.78,
+    774.98,
     1146.46
    ],
-   "avg_vol": 2165514,
-   "pe": 13.2,
-   "div_yield": 2.18
+   "avg_vol": 2517609,
+   "pe": 11.8,
+   "div_yield": 2.41
   },
   {
    "ticker": "GSG",
    "class": "commodity",
    "group": "commodity",
    "name": "iShares S&P GSCI Commodity Indexed Trust",
-   "price": 33.22,
-   "ret_1w": -0.0209,
-   "ret_1m": -0.1048,
-   "ret_3m": 0.0048,
-   "ret_12m": 0.43,
+   "price": 32.37,
+   "ret_1w": -0.0061,
+   "ret_1m": -0.1277,
+   "ret_3m": -0.0488,
+   "ret_12m": 0.3899,
    "range_52w": [
     22.48,
     37.7
    ],
-   "avg_vol": 1683619,
-   "pe": 7.4,
+   "avg_vol": 1261547,
+   "pe": 7.2,
    "div_yield": null
   },
   {
@@ -1871,53 +1871,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Home Depot",
-   "price": 347.51,
-   "ret_1w": -0.0167,
-   "ret_1m": 0.1223,
-   "ret_3m": 0.0373,
-   "ret_12m": -0.0019,
+   "price": 355.29,
+   "ret_1w": 0.0479,
+   "ret_1m": 0.08,
+   "ret_3m": 0.0917,
+   "ret_12m": 0.0224,
    "range_52w": [
     281.15,
     382.74
    ],
-   "avg_vol": 4495366,
-   "pe": 24.3,
-   "div_yield": 2.67
+   "avg_vol": 5443766,
+   "pe": 24.7,
+   "div_yield": 2.62
   },
   {
    "ticker": "HON",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Honeywell",
-   "price": 217.95,
-   "ret_1w": -0.0453,
-   "ret_1m": 0.0342,
-   "ret_3m": -0.0399,
-   "ret_12m": 0.0776,
+   "price": 228.18,
+   "ret_1w": 0.0731,
+   "ret_1m": 0.0304,
+   "ret_3m": 0.072,
+   "ret_12m": 0.1629,
    "range_52w": [
-    194.07,
+    196.17,
     257.13
    ],
-   "avg_vol": 2795933,
-   "pe": 11.0,
-   "div_yield": 1.26
+   "avg_vol": 2844576,
+   "pe": 11.1,
+   "div_yield": 1.23
   },
   {
    "ticker": "HOOD",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Robinhood",
-   "price": 72.06,
-   "ret_1w": -0.1351,
-   "ret_1m": -0.2712,
-   "ret_3m": -0.2127,
-   "ret_12m": -0.3786,
+   "price": 69.31,
+   "ret_1w": 0.1148,
+   "ret_1m": -0.2433,
+   "ret_3m": -0.3387,
+   "ret_12m": -0.4376,
    "range_52w": [
-    65.16,
+    62.17,
     137.08
    ],
-   "avg_vol": 19539971,
-   "pe": 35.9,
+   "avg_vol": 19498609,
+   "pe": 31.9,
    "div_yield": null
   },
   {
@@ -1925,34 +1925,34 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "HSBC (ADR)",
-   "price": 88.15,
-   "ret_1w": -0.0229,
-   "ret_1m": -0.0626,
-   "ret_3m": -0.1408,
-   "ret_12m": 0.2931,
+   "price": 82.27,
+   "ret_1w": 0.0281,
+   "ret_1m": -0.0446,
+   "ret_3m": -0.1978,
+   "ret_12m": 0.2045,
    "range_52w": [
-    64.66,
+    67.76,
     106.73
    ],
-   "avg_vol": 1835233,
-   "pe": 11.7,
-   "div_yield": 2.23
+   "avg_vol": 1851804,
+   "pe": 10.8,
+   "div_yield": 2.43
   },
   {
    "ticker": "HYLB",
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Xtrackers USD High Yield Corporate Bond ETF",
-   "price": 34.95,
-   "ret_1w": -0.0102,
-   "ret_1m": 0.003,
-   "ret_3m": -0.0213,
-   "ret_12m": 0.0191,
+   "price": 34.89,
+   "ret_1w": 0.0035,
+   "ret_1m": -0.0076,
+   "ret_3m": -0.0264,
+   "ret_12m": 0.008,
    "range_52w": [
-    34.28,
+    34.44,
     35.85
    ],
-   "avg_vol": 1873304,
+   "avg_vol": 2488147,
    "pe": null,
    "div_yield": 6.74
   },
@@ -1961,17 +1961,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares Biotechnology ETF",
-   "price": 207.98,
-   "ret_1w": -0.0528,
-   "ret_1m": 0.0297,
-   "ret_3m": 0.0218,
-   "ret_12m": 0.261,
+   "price": 220.49,
+   "ret_1w": 0.105,
+   "ret_1m": 0.0121,
+   "ret_3m": 0.0548,
+   "ret_12m": 0.2988,
    "range_52w": [
     160.38,
     221.13
    ],
-   "avg_vol": 1988780,
-   "pe": 24.3,
+   "avg_vol": 2268376,
+   "pe": 25.8,
    "div_yield": 0.16
   },
   {
@@ -1979,16 +1979,16 @@
    "class": "crypto",
    "group": "crypto",
    "name": "iShares Bitcoin Trust ETF",
-   "price": 36.79,
-   "ret_1w": -0.1307,
-   "ret_1m": -0.2028,
-   "ret_3m": 0.0052,
-   "ret_12m": -0.2939,
+   "price": 32.92,
+   "ret_1w": -0.003,
+   "ret_1m": -0.2798,
+   "ret_3m": -0.263,
+   "ret_12m": -0.3212,
    "range_52w": [
-    33.29,
+    32.92,
     55.44
    ],
-   "avg_vol": 44627100,
+   "avg_vol": 59097742,
    "pe": null,
    "div_yield": null
   },
@@ -1997,35 +1997,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "IBM",
-   "price": 242.51,
-   "ret_1w": -0.0078,
-   "ret_1m": 0.0519,
-   "ret_3m": 0.0495,
-   "ret_12m": -0.1616,
+   "price": 245.24,
+   "ret_1w": 0.0927,
+   "ret_1m": -0.0439,
+   "ret_3m": 0.0559,
+   "ret_12m": -0.1757,
    "range_52w": [
     202.9,
     324.64
    ],
-   "avg_vol": 4870523,
-   "pe": 21.1,
-   "div_yield": 2.74
+   "avg_vol": 4528657,
+   "pe": 20.9,
+   "div_yield": 2.76
   },
   {
    "ticker": "IBOT",
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "Vaneck Robotics ETF",
-   "price": 58.11,
-   "ret_1w": -0.044,
-   "ret_1m": -0.0725,
-   "ret_3m": -0.1301,
-   "ret_12m": 0.1752,
+   "price": 57.5,
+   "ret_1w": 0.0831,
+   "ret_1m": -0.0993,
+   "ret_3m": -0.1231,
+   "ret_12m": 0.1246,
    "range_52w": [
-    47.85,
+    50.88,
     69.07
    ],
-   "avg_vol": 19461,
-   "pe": 25.6,
+   "avg_vol": 21076,
+   "pe": 25.3,
    "div_yield": 0.32
   },
   {
@@ -2033,17 +2033,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares Global Clean Energy ETF",
-   "price": 15.29,
-   "ret_1w": -0.0795,
-   "ret_1m": -0.0637,
-   "ret_3m": -0.1381,
-   "ret_12m": -0.0803,
+   "price": 14.89,
+   "ret_1w": 0.0759,
+   "ret_1m": -0.051,
+   "ret_3m": -0.1393,
+   "ret_12m": -0.0909,
    "range_52w": [
-    15.29,
+    13.84,
     23.69
    ],
-   "avg_vol": 6616466,
-   "pe": 19.2,
+   "avg_vol": 6083128,
+   "pe": 18.7,
    "div_yield": 1.2
   },
   {
@@ -2051,17 +2051,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares Copper and Metals Mining ETF",
-   "price": 43.77,
-   "ret_1w": -0.115,
-   "ret_1m": -0.1538,
-   "ret_3m": -0.1843,
-   "ret_12m": 0.1811,
+   "price": 41.25,
+   "ret_1w": 0.0878,
+   "ret_1m": -0.1612,
+   "ret_3m": -0.2928,
+   "ret_12m": 0.0419,
    "range_52w": [
-    35.72,
+    37.92,
     60.89
    ],
-   "avg_vol": 91109,
-   "pe": 16.1,
+   "avg_vol": 126190,
+   "pe": 15.1,
    "div_yield": 1.9
   },
   {
@@ -2069,17 +2069,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares Core MSCI Emerging Markets ETF",
-   "price": 71.77,
-   "ret_1w": -0.0337,
-   "ret_1m": -0.0654,
-   "ret_3m": -0.0987,
-   "ret_12m": 0.0974,
+   "price": 72.75,
+   "ret_1w": 0.1075,
+   "ret_1m": -0.0473,
+   "ret_3m": -0.1099,
+   "ret_12m": 0.1129,
    "range_52w": [
-    63.95,
+    64.2,
     86.0
    ],
-   "avg_vol": 15248909,
-   "pe": 13.9,
+   "avg_vol": 17129914,
+   "pe": 14.1,
    "div_yield": 2.42
   },
   {
@@ -2087,17 +2087,17 @@
    "class": "equity_etf",
    "group": "geo_developed",
    "name": "iShares Core MSCI Europe ETF",
-   "price": 74.73,
-   "ret_1w": -0.0216,
-   "ret_1m": 0.0086,
-   "ret_3m": -0.0362,
-   "ret_12m": 0.1296,
+   "price": 72.56,
+   "ret_1w": 0.0345,
+   "ret_1m": -0.0306,
+   "ret_3m": -0.0637,
+   "ret_12m": 0.0834,
    "range_52w": [
-    64.38,
+    66.15,
     78.77
    ],
-   "avg_vol": 1009547,
-   "pe": 17.6,
+   "avg_vol": 1729671,
+   "pe": 17.1,
    "div_yield": 3.22
   },
   {
@@ -2105,16 +2105,16 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares U.S. Infrastructure ETF",
-   "price": 57.36,
-   "ret_1w": -0.0045,
-   "ret_1m": 0.0072,
-   "ret_3m": -0.0574,
-   "ret_12m": 0.1323,
+   "price": 57.37,
+   "ret_1w": 0.0484,
+   "ret_1m": -0.02,
+   "ret_3m": -0.0189,
+   "ret_12m": 0.102,
    "range_52w": [
-    49.87,
+    51.62,
     63.78
    ],
-   "avg_vol": 285309,
+   "avg_vol": 276200,
    "pe": 20.9,
    "div_yield": 1.74
   },
@@ -2123,17 +2123,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares Global Infrastructure ETF",
-   "price": 66.68,
-   "ret_1w": 0.0021,
-   "ret_1m": 0.0445,
-   "ret_3m": 0.0121,
-   "ret_12m": 0.111,
+   "price": 65.95,
+   "ret_1w": 0.0274,
+   "ret_1m": 0.0049,
+   "ret_3m": 0.0124,
+   "ret_12m": 0.0862,
    "range_52w": [
-    59.19,
+    59.72,
     68.41
    ],
-   "avg_vol": 822438,
-   "pe": 19.7,
+   "avg_vol": 898866,
+   "pe": 19.5,
    "div_yield": 2.93
   },
   {
@@ -2141,17 +2141,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares Expanded Tech-Software Sector ETF",
-   "price": 99.0,
-   "ret_1w": -0.0242,
-   "ret_1m": -0.0512,
-   "ret_3m": -0.029,
-   "ret_12m": -0.0613,
+   "price": 98.75,
+   "ret_1w": 0.0774,
+   "ret_1m": -0.0854,
+   "ret_3m": -0.1021,
+   "ret_12m": -0.0509,
    "range_52w": [
     74.66,
     112.67
    ],
-   "avg_vol": 8323047,
-   "pe": 29.2,
+   "avg_vol": 9652995,
+   "pe": 29.1,
    "div_yield": 0.02
   },
   {
@@ -2159,17 +2159,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares U.S. Healthcare Providers ETF",
-   "price": 61.11,
-   "ret_1w": 0.0233,
-   "ret_1m": 0.0419,
-   "ret_3m": 0.0845,
-   "ret_12m": 0.298,
+   "price": 56.17,
+   "ret_1w": 0.031,
+   "ret_1m": -0.0665,
+   "ret_3m": -0.0072,
+   "ret_12m": 0.1666,
    "range_52w": [
     40.85,
     61.11
    ],
-   "avg_vol": 1096780,
-   "pe": 20.9,
+   "avg_vol": 1283790,
+   "pe": 19.2,
    "div_yield": 0.91
   },
   {
@@ -2177,17 +2177,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares U.S. Medical Devices ETF",
-   "price": 57.55,
-   "ret_1w": -0.0174,
-   "ret_1m": 0.0709,
-   "ret_3m": 0.0397,
-   "ret_12m": -0.0627,
+   "price": 57.23,
+   "ret_1w": 0.0334,
+   "ret_1m": 0.0277,
+   "ret_3m": 0.0427,
+   "ret_12m": -0.0961,
    "range_52w": [
     47.4,
-    64.16
+    64.15
    ],
-   "avg_vol": 3287247,
-   "pe": 29.7,
+   "avg_vol": 3143200,
+   "pe": 29.5,
    "div_yield": 0.48
   },
   {
@@ -2195,17 +2195,17 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Core S&P Mid-Cap ETF",
-   "price": 72.7,
-   "ret_1w": -0.0227,
-   "ret_1m": 0.0048,
-   "ret_3m": -0.0559,
-   "ret_12m": 0.1687,
+   "price": 72.49,
+   "ret_1w": 0.0567,
+   "ret_1m": -0.023,
+   "ret_3m": -0.035,
+   "ret_12m": 0.1132,
    "range_52w": [
-    61.47,
+    64.89,
     78.43
    ],
-   "avg_vol": 8051276,
-   "pe": 18.7,
+   "avg_vol": 9354685,
+   "pe": 18.6,
    "div_yield": 1.23
   },
   {
@@ -2213,17 +2213,17 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Core S&P Small Cap ETF",
-   "price": 138.9,
-   "ret_1w": -0.0199,
-   "ret_1m": 0.022,
-   "ret_3m": -0.0561,
-   "ret_12m": 0.2309,
+   "price": 137.84,
+   "ret_1w": 0.0502,
+   "ret_1m": -0.0294,
+   "ret_3m": -0.0428,
+   "ret_12m": 0.1614,
    "range_52w": [
-    110.62,
+    118.69,
     149.9
    ],
-   "avg_vol": 3656576,
-   "pe": 16.8,
+   "avg_vol": 3824519,
+   "pe": 16.6,
    "div_yield": 1.22
   },
   {
@@ -2231,17 +2231,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares Latin America 40 ETF",
-   "price": 31.28,
-   "ret_1w": -0.0437,
-   "ret_1m": -0.167,
-   "ret_3m": -0.0587,
-   "ret_12m": 0.0757,
+   "price": 31.75,
+   "ret_1w": 0.0956,
+   "ret_1m": -0.0285,
+   "ret_3m": -0.0903,
+   "ret_12m": 0.0626,
    "range_52w": [
-    28.53,
+    28.98,
     38.21
    ],
-   "avg_vol": 2963595,
-   "pe": 10.8,
+   "avg_vol": 2620804,
+   "pe": 11.0,
    "div_yield": 3.67
   },
   {
@@ -2249,17 +2249,17 @@
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI India ETF",
-   "price": 51.56,
-   "ret_1w": 0.0029,
-   "ret_1m": 0.0818,
-   "ret_3m": 0.0441,
-   "ret_12m": -0.0565,
+   "price": 53.43,
+   "ret_1w": 0.01,
+   "ret_1m": 0.127,
+   "ret_3m": 0.0751,
+   "ret_12m": -0.0166,
    "range_52w": [
     45.42,
-    54.83
+    54.56
    ],
-   "avg_vol": 7278400,
-   "pe": 23.1,
+   "avg_vol": 8239238,
+   "pe": 23.9,
    "div_yield": null
   },
   {
@@ -2267,34 +2267,34 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "ING Groep (ADR)",
-   "price": 32.6,
-   "ret_1w": -0.0181,
-   "ret_1m": -0.0254,
-   "ret_3m": -0.0814,
-   "ret_12m": 0.3501,
+   "price": 30.0,
+   "ret_1w": 0.018,
+   "ret_1m": -0.0695,
+   "ret_3m": -0.1506,
+   "ret_12m": 0.2042,
    "range_52w": [
-    23.33,
+    23.72,
     37.27
    ],
-   "avg_vol": 2633861,
-   "pe": 12.2,
-   "div_yield": 3.98
+   "avg_vol": 3085457,
+   "pe": 11.0,
+   "div_yield": 4.41
   },
   {
    "ticker": "INTC",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Intel",
-   "price": 55.47,
-   "ret_1w": -0.0657,
-   "ret_1m": -0.3826,
-   "ret_3m": -0.4263,
-   "ret_12m": 0.5981,
+   "price": 59.2,
+   "ret_1w": 0.1544,
+   "ret_1m": -0.357,
+   "ret_3m": -0.3386,
+   "ret_12m": 0.4796,
    "range_52w": [
-    33.62,
+    36.05,
     140.94
    ],
-   "avg_vol": 143361419,
+   "avg_vol": 157062057,
    "pe": null,
    "div_yield": null
   },
@@ -2303,35 +2303,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Intuit",
-   "price": 345.56,
-   "ret_1w": 0.0217,
-   "ret_1m": 0.0628,
-   "ret_3m": -0.0092,
-   "ret_12m": -0.4575,
+   "price": 270.54,
+   "ret_1w": 0.0004,
+   "ret_1m": -0.1831,
+   "ret_3m": -0.2435,
+   "ret_12m": -0.5656,
    "range_52w": [
     252.77,
     667.14
    ],
-   "avg_vol": 2760209,
-   "pe": 20.8,
-   "div_yield": 1.62
+   "avg_vol": 3454266,
+   "pe": 15.4,
+   "div_yield": 2.04
   },
   {
    "ticker": "ISRG",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Intuitive Surgical",
-   "price": 437.75,
-   "ret_1w": -0.0495,
-   "ret_1m": 0.0259,
-   "ret_3m": 0.1191,
-   "ret_12m": -0.1993,
+   "price": 428.83,
+   "ret_1w": 0.0746,
+   "ret_1m": -0.0444,
+   "ret_3m": 0.1379,
+   "ret_12m": -0.2442,
    "range_52w": [
     332.02,
     592.85
    ],
-   "avg_vol": 2692523,
-   "pe": 53.6,
+   "avg_vol": 2518952,
+   "pe": 51.9,
    "div_yield": null
   },
   {
@@ -2339,17 +2339,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares U.S. Aerospace & Defense ETF",
-   "price": 69.75,
-   "ret_1w": -0.0268,
-   "ret_1m": 0.0009,
-   "ret_3m": -0.1692,
-   "ret_12m": 0.0293,
+   "price": 71.19,
+   "ret_1w": 0.0759,
+   "ret_1m": -0.0034,
+   "ret_3m": -0.0636,
+   "ret_12m": 0.0746,
    "range_52w": [
-    65.91,
+    66.17,
     84.31
    ],
-   "avg_vol": 2775633,
-   "pe": 30.8,
+   "avg_vol": 2462519,
+   "pe": 31.5,
    "div_yield": 0.27
   },
   {
@@ -2357,17 +2357,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares U.S. Home Construction ETF",
-   "price": 93.42,
-   "ret_1w": -0.0606,
-   "ret_1m": 0.0812,
-   "ret_3m": -0.0215,
-   "ret_12m": 0.0065,
+   "price": 96.26,
+   "ret_1w": 0.0561,
+   "ret_1m": 0.0452,
+   "ret_3m": 0.0252,
+   "ret_12m": -0.0585,
    "range_52w": [
     83.39,
     112.22
    ],
-   "avg_vol": 2357833,
-   "pe": 15.4,
+   "avg_vol": 2193038,
+   "pe": 15.9,
    "div_yield": 1.36
   },
   {
@@ -2375,17 +2375,17 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Core S&P Total U.S. Stock Market ETF",
-   "price": 161.48,
-   "ret_1w": -0.0184,
-   "ret_1m": -0.0277,
-   "ret_3m": -0.0381,
-   "ret_12m": 0.1269,
+   "price": 160.09,
+   "ret_1w": 0.0622,
+   "ret_1m": -0.0467,
+   "ret_3m": -0.044,
+   "ret_12m": 0.0905,
    "range_52w": [
     137.58,
     170.24
    ],
-   "avg_vol": 1583766,
-   "pe": 22.9,
+   "avg_vol": 2438180,
+   "pe": 22.7,
    "div_yield": 1.02
   },
   {
@@ -2393,17 +2393,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares S&P 500 Value ETF",
-   "price": 239.63,
-   "ret_1w": -0.0029,
-   "ret_1m": 0.0177,
-   "ret_3m": 0.0164,
-   "ret_12m": 0.1745,
+   "price": 238.09,
+   "ret_1w": 0.0454,
+   "ret_1m": -0.0135,
+   "ret_3m": 0.0106,
+   "ret_12m": 0.1452,
    "range_52w": [
-    199.98,
+    205.93,
     243.3
    ],
-   "avg_vol": 1256671,
-   "pe": 21.6,
+   "avg_vol": 1523385,
+   "pe": 21.5,
    "div_yield": 1.51
   },
   {
@@ -2411,17 +2411,17 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Core S&P 500 ETF",
-   "price": 743.33,
-   "ret_1w": -0.0168,
-   "ret_1m": -0.0304,
-   "ret_3m": -0.0331,
-   "ret_12m": 0.1243,
+   "price": 735.25,
+   "ret_1w": 0.0599,
+   "ret_1m": -0.0488,
+   "ret_3m": -0.0433,
+   "ret_12m": 0.0882,
    "range_52w": [
     631.4,
     782.54
    ],
-   "avg_vol": 5502595,
-   "pe": 23.5,
+   "avg_vol": 6563766,
+   "pe": 23.3,
    "div_yield": 1.11
   },
   {
@@ -2429,17 +2429,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares S&P 500 Growth ETF",
-   "price": 129.12,
-   "ret_1w": -0.0297,
-   "ret_1m": -0.0706,
-   "ret_3m": -0.0747,
-   "ret_12m": 0.0794,
+   "price": 127.42,
+   "ret_1w": 0.0773,
+   "ret_1m": -0.0775,
+   "ret_3m": -0.0864,
+   "ret_12m": 0.04,
    "range_52w": [
     108.51,
     146.12
    ],
-   "avg_vol": 2320947,
-   "pe": 25.5,
+   "avg_vol": 2492076,
+   "pe": 25.2,
    "div_yield": 0.36
   },
   {
@@ -2447,17 +2447,17 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Russell 1000 ETF",
-   "price": 404.98,
-   "ret_1w": -0.0178,
-   "ret_1m": -0.0283,
-   "ret_3m": -0.0338,
-   "ret_12m": 0.1231,
+   "price": 401.19,
+   "ret_1w": 0.0605,
+   "ret_1m": -0.046,
+   "ret_3m": -0.0422,
+   "ret_12m": 0.0869,
    "range_52w": [
     345.11,
     425.66
    ],
-   "avg_vol": 536928,
-   "pe": 23.2,
+   "avg_vol": 735038,
+   "pe": 23.0,
    "div_yield": 0.92
   },
   {
@@ -2465,17 +2465,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell 1000 Value ETF",
-   "price": 260.51,
-   "ret_1w": -0.008,
-   "ret_1m": 0.0185,
-   "ret_3m": 0.0184,
-   "ret_12m": 0.3059,
+   "price": 256.78,
+   "ret_1w": 0.0379,
+   "ret_1m": -0.0153,
+   "ret_3m": 0.0031,
+   "ret_12m": 0.2504,
    "range_52w": [
-    196.88,
+    205.24,
     265.3
    ],
-   "avg_vol": 2556709,
-   "pe": 20.5,
+   "avg_vol": 2486333,
+   "pe": 20.2,
    "div_yield": 1.37
   },
   {
@@ -2483,16 +2483,16 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell 1000 Growth ETF",
-   "price": 111.59,
-   "ret_1w": -0.0297,
-   "ret_1m": -0.0814,
-   "ret_3m": -0.0925,
-   "ret_12m": -0.0396,
+   "price": 111.28,
+   "ret_1w": 0.094,
+   "ret_1m": -0.0812,
+   "ret_3m": -0.0923,
+   "ret_12m": -0.0591,
    "range_52w": [
-    102.54,
+    101.72,
     129.19
    ],
-   "avg_vol": 6295814,
+   "avg_vol": 8658300,
    "pe": 27.7,
    "div_yield": 0.37
   },
@@ -2501,16 +2501,16 @@
    "class": "equity_etf",
    "group": "broad_us",
    "name": "iShares Russell 2000 ETF",
-   "price": 272.94,
-   "ret_1w": -0.0339,
-   "ret_1m": 0.0092,
-   "ret_3m": -0.0885,
-   "ret_12m": 0.1845,
+   "price": 273.6,
+   "ret_1w": 0.0662,
+   "ret_1m": -0.0367,
+   "ret_3m": -0.0667,
+   "ret_12m": 0.1252,
    "range_52w": [
-    226.81,
+    238.42,
     304.3
    ],
-   "avg_vol": 23505528,
+   "avg_vol": 27730133,
    "pe": 15.9,
    "div_yield": 0.98
   },
@@ -2519,17 +2519,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell 2000 Value ETF",
-   "price": 210.09,
-   "ret_1w": -0.027,
-   "ret_1m": 0.0064,
-   "ret_3m": -0.0602,
-   "ret_12m": 0.2493,
+   "price": 208.16,
+   "ret_1w": 0.0461,
+   "ret_1m": -0.0402,
+   "ret_3m": -0.0577,
+   "ret_12m": 0.1686,
    "range_52w": [
-    166.15,
+    177.41,
     226.51
    ],
-   "avg_vol": 805604,
-   "pe": 13.0,
+   "avg_vol": 736557,
+   "pe": 12.9,
    "div_yield": 1.52
   },
   {
@@ -2537,17 +2537,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell 2000 Growth ETF",
-   "price": 343.04,
-   "ret_1w": -0.04,
-   "ret_1m": 0.0124,
-   "ret_3m": -0.1154,
-   "ret_12m": 0.1243,
+   "price": 347.86,
+   "ret_1w": 0.0856,
+   "ret_1m": -0.0331,
+   "ret_3m": -0.0762,
+   "ret_12m": 0.0846,
    "range_52w": [
-    299.24,
+    300.33,
     395.21
    ],
-   "avg_vol": 507790,
-   "pe": 21.4,
+   "avg_vol": 478961,
+   "pe": 21.7,
    "div_yield": 0.48
   },
   {
@@ -2555,17 +2555,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell Mid-Cap Growth ETF",
-   "price": 125.6,
-   "ret_1w": -0.0273,
-   "ret_1m": -0.0626,
-   "ret_3m": -0.129,
-   "ret_12m": -0.061,
+   "price": 127.74,
+   "ret_1w": 0.0936,
+   "ret_1m": -0.0631,
+   "ret_3m": -0.0895,
+   "ret_12m": -0.0691,
    "range_52w": [
-    122.91,
+    116.81,
     147.53
    ],
-   "avg_vol": 800028,
-   "pe": 25.9,
+   "avg_vol": 1035723,
+   "pe": 26.3,
    "div_yield": 0.4
   },
   {
@@ -2573,17 +2573,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell Mid-Cap Value ETF",
-   "price": 170.32,
-   "ret_1w": -0.0126,
-   "ret_1m": 0.0268,
-   "ret_3m": 0.0006,
-   "ret_12m": 0.2737,
+   "price": 169.15,
+   "ret_1w": 0.049,
+   "ret_1m": -0.0118,
+   "ret_3m": -0.0001,
+   "ret_12m": 0.2197,
    "range_52w": [
-    131.94,
+    138.36,
     173.49
    ],
-   "avg_vol": 770342,
-   "pe": 17.7,
+   "avg_vol": 566400,
+   "pe": 17.6,
    "div_yield": 1.3
   },
   {
@@ -2591,17 +2591,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell Top 200 Value ETF",
-   "price": 114.69,
-   "ret_1w": -0.0064,
-   "ret_1m": 0.016,
-   "ret_3m": 0.0253,
-   "ret_12m": 0.3171,
+   "price": 112.74,
+   "ret_1w": 0.0358,
+   "ret_1m": -0.0169,
+   "ret_3m": 0.0048,
+   "ret_12m": 0.2616,
    "range_52w": [
-    85.96,
+    89.31,
     116.73
    ],
-   "avg_vol": 510209,
-   "pe": 21.6,
+   "avg_vol": 282280,
+   "pe": 21.3,
    "div_yield": 1.35
   },
   {
@@ -2609,17 +2609,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "iShares Russell Top 200 Growth ETF",
-   "price": 263.44,
-   "ret_1w": -0.0285,
-   "ret_1m": -0.0781,
-   "ret_3m": -0.0816,
-   "ret_12m": -0.0336,
+   "price": 262.17,
+   "ret_1w": 0.0922,
+   "ret_1m": -0.0808,
+   "ret_3m": -0.0863,
+   "ret_12m": -0.0528,
    "range_52w": [
     239.48,
     303.8
    ],
-   "avg_vol": 466890,
-   "pe": 28.3,
+   "avg_vol": 395938,
+   "pe": 28.1,
    "div_yield": 0.35
   },
   {
@@ -2627,17 +2627,17 @@
    "class": "equity_etf",
    "group": "sector_global",
    "name": "iShares Global Energy ETF",
-   "price": 58.21,
-   "ret_1w": 0.0175,
-   "ret_1m": -0.0757,
-   "ret_3m": 0.0015,
-   "ret_12m": 0.3995,
+   "price": 56.72,
+   "ret_1w": 0.0266,
+   "ret_1m": -0.1031,
+   "ret_3m": -0.0251,
+   "ret_12m": 0.358,
    "range_52w": [
     40.04,
     64.19
    ],
-   "avg_vol": 1405061,
-   "pe": 13.8,
+   "avg_vol": 1591333,
+   "pe": 13.4,
    "div_yield": 2.45
   },
   {
@@ -2645,17 +2645,17 @@
    "class": "equity_etf",
    "group": "sector_global",
    "name": "iShares Global Financials ETF",
-   "price": 132.03,
-   "ret_1w": -0.0071,
-   "ret_1m": 0.0233,
-   "ret_3m": -0.0138,
-   "ret_12m": 0.1903,
+   "price": 128.39,
+   "ret_1w": 0.0425,
+   "ret_1m": -0.0171,
+   "ret_3m": -0.0434,
+   "ret_12m": 0.131,
    "range_52w": [
     108.48,
     137.0
    ],
-   "avg_vol": 55704,
-   "pe": 13.9,
+   "avg_vol": 61800,
+   "pe": 13.6,
    "div_yield": 2.19
   },
   {
@@ -2663,17 +2663,17 @@
    "class": "equity_etf",
    "group": "sector_global",
    "name": "iShares Global Healthcare ETF",
-   "price": 114.23,
-   "ret_1w": -0.0063,
-   "ret_1m": 0.0683,
-   "ret_3m": 0.0993,
-   "ret_12m": 0.2144,
+   "price": 112.29,
+   "ret_1w": 0.0385,
+   "ret_1m": 0.0049,
+   "ret_3m": 0.0772,
+   "ret_12m": 0.1705,
    "range_52w": [
     89.95,
     115.53
    ],
-   "avg_vol": 291566,
-   "pe": 27.6,
+   "avg_vol": 292009,
+   "pe": 27.1,
    "div_yield": 1.28
   },
   {
@@ -2681,17 +2681,17 @@
    "class": "equity_etf",
    "group": "sector_global",
    "name": "iShares Global Tech ETF",
-   "price": 123.3,
-   "ret_1w": -0.0399,
-   "ret_1m": -0.1024,
-   "ret_3m": -0.1167,
-   "ret_12m": 0.1974,
+   "price": 121.88,
+   "ret_1w": 0.1034,
+   "ret_1m": -0.1413,
+   "ret_3m": -0.1364,
+   "ret_12m": 0.1801,
    "range_52w": [
     95.65,
     152.94
    ],
-   "avg_vol": 530933,
-   "pe": 24.9,
+   "avg_vol": 900604,
+   "pe": 24.6,
    "div_yield": 0.25
   },
   {
@@ -2699,17 +2699,17 @@
    "class": "equity_etf",
    "group": "global",
    "name": "iShares Core MSCI Total International Stock ETF",
-   "price": 90.68,
-   "ret_1w": -0.0269,
-   "ret_1m": -0.0292,
-   "ret_3m": -0.0606,
-   "ret_12m": 0.1248,
+   "price": 89.61,
+   "ret_1w": 0.0625,
+   "ret_1m": -0.0442,
+   "ret_3m": -0.0802,
+   "ret_12m": 0.102,
    "range_52w": [
-    78.59,
+    81.32,
     98.71
    ],
-   "avg_vol": 2513461,
-   "pe": 15.9,
+   "avg_vol": 3721638,
+   "pe": 15.7,
    "div_yield": 3.04
   },
   {
@@ -2717,17 +2717,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "iShares US Transportation ETF",
-   "price": 83.98,
-   "ret_1w": 0.0032,
-   "ret_1m": 0.0494,
-   "ret_3m": -0.0233,
-   "ret_12m": 0.2044,
+   "price": 82.49,
+   "ret_1w": 0.0492,
+   "ret_1m": 0.0108,
+   "ret_3m": -0.0289,
+   "ret_12m": 0.1434,
    "range_52w": [
-    67.49,
+    71.89,
     89.81
    ],
-   "avg_vol": 823761,
-   "pe": 19.6,
+   "avg_vol": 791366,
+   "pe": 19.2,
    "div_yield": 0.93
   },
   {
@@ -2735,53 +2735,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Johnson & Johnson",
-   "price": 282.55,
-   "ret_1w": 0.0016,
-   "ret_1m": 0.1056,
-   "ret_3m": 0.0473,
-   "ret_12m": 0.4476,
+   "price": 270.96,
+   "ret_1w": 0.0068,
+   "ret_1m": -0.0105,
+   "ret_3m": 0.0243,
+   "ret_12m": 0.3475,
    "range_52w": [
-    195.18,
-    285.75
+    195.82,
+    284.33
    ],
-   "avg_vol": 7487857,
-   "pe": 43.3,
-   "div_yield": 1.88
+   "avg_vol": 8424880,
+   "pe": 41.1,
+   "div_yield": 1.98
   },
   {
    "ticker": "JPM",
    "class": "stock",
    "group": "large_cap_us",
    "name": "JPMorgan Chase",
-   "price": 338.21,
-   "ret_1w": -0.0113,
-   "ret_1m": -0.0044,
-   "ret_3m": -0.0643,
-   "ret_12m": 0.1477,
+   "price": 322.31,
+   "ret_1w": 0.0379,
+   "ret_1m": -0.0619,
+   "ret_3m": -0.0902,
+   "ret_12m": 0.0634,
    "range_52w": [
     278.75,
     363.37
    ],
-   "avg_vol": 6461328,
-   "pe": 14.5,
-   "div_yield": 1.91
+   "avg_vol": 7370695,
+   "pe": 13.5,
+   "div_yield": 2.05
   },
   {
    "ticker": "KBWB",
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "Invesco KBW Bank ETF",
-   "price": 88.81,
-   "ret_1w": -0.0107,
-   "ret_1m": 0.0234,
-   "ret_3m": -0.0974,
-   "ret_12m": 0.2108,
+   "price": 85.0,
+   "ret_1w": 0.0403,
+   "ret_1m": -0.0566,
+   "ret_3m": -0.1044,
+   "ret_12m": 0.0967,
    "range_52w": [
-    73.35,
+    74.6,
     99.19
    ],
-   "avg_vol": 2595419,
-   "pe": 12.8,
+   "avg_vol": 2616028,
+   "pe": 12.3,
    "div_yield": 2.11
   },
   {
@@ -2789,34 +2789,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Coca-Cola",
-   "price": 99.48,
-   "ret_1w": 0.0359,
-   "ret_1m": 0.0594,
-   "ret_3m": 0.1267,
-   "ret_12m": 0.4449,
+   "price": 95.94,
+   "ret_1w": -0.0108,
+   "ret_1m": 0.0336,
+   "ret_3m": 0.0884,
+   "ret_12m": 0.3593,
    "range_52w": [
     66.25,
     99.48
    ],
-   "avg_vol": 18299952,
-   "pe": 29.3,
-   "div_yield": 2.14
+   "avg_vol": 20463338,
+   "pe": 28.3,
+   "div_yield": 2.21
   },
   {
    "ticker": "KRBN",
    "class": "commodity",
    "group": "commodity",
    "name": "KraneShares Global Carbon Strategy ETF",
-   "price": 34.49,
-   "ret_1w": -0.0157,
-   "ret_1m": 0.0265,
-   "ret_3m": 0.0055,
-   "ret_12m": 0.051,
+   "price": 33.09,
+   "ret_1w": 0.0135,
+   "ret_1m": -0.0535,
+   "ret_3m": -0.0491,
+   "ret_12m": -0.021,
    "range_52w": [
     27.33,
     36.43
    ],
-   "avg_vol": 13576,
+   "avg_vol": 30661,
    "pe": null,
    "div_yield": 1.92
   },
@@ -2825,125 +2825,125 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Linde",
-   "price": 523.46,
-   "ret_1w": 0.006,
-   "ret_1m": 0.0502,
-   "ret_3m": 0.0971,
-   "ret_12m": 0.2697,
+   "price": 530.34,
+   "ret_1w": 0.0547,
+   "ret_1m": 0.054,
+   "ret_3m": 0.0868,
+   "ret_12m": 0.3203,
    "range_52w": [
     385.58,
     544.85
    ],
-   "avg_vol": 2052452,
-   "pe": 34.9,
-   "div_yield": 1.22
+   "avg_vol": 2301252,
+   "pe": 35.2,
+   "div_yield": 1.21
   },
   {
    "ticker": "LLY",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Eli Lilly",
-   "price": 1431.67,
-   "ret_1w": 0.0152,
-   "ret_1m": 0.1403,
-   "ret_3m": 0.1694,
-   "ret_12m": 0.4097,
+   "price": 1394.32,
+   "ret_1w": 0.035,
+   "ret_1m": 0.0162,
+   "ret_3m": 0.2069,
+   "ret_12m": 0.326,
    "range_52w": [
     847.5,
     1443.5
    ],
-   "avg_vol": 2993676,
-   "pe": 46.8,
-   "div_yield": 0.48
+   "avg_vol": 3270400,
+   "pe": 45.3,
+   "div_yield": 0.5
   },
   {
    "ticker": "LMT",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Lockheed Martin",
-   "price": 585.21,
-   "ret_1w": -0.0051,
-   "ret_1m": 0.06,
-   "ret_3m": -0.0302,
-   "ret_12m": 0.2752,
+   "price": 610.65,
+   "ret_1w": 0.0798,
+   "ret_1m": -0.0512,
+   "ret_3m": 0.0948,
+   "ret_12m": 0.4156,
    "range_52w": [
     431.38,
     668.17
    ],
-   "avg_vol": 1645190,
-   "pe": 21.2,
-   "div_yield": 2.42
+   "avg_vol": 1339214,
+   "pe": 21.7,
+   "div_yield": 2.36
   },
   {
    "ticker": "LOW",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Lowe's",
-   "price": 224.93,
-   "ret_1w": -0.0309,
-   "ret_1m": 0.1468,
-   "ret_3m": 0.0497,
-   "ret_12m": 0.0217,
+   "price": 236.67,
+   "ret_1w": 0.0717,
+   "ret_1m": 0.1418,
+   "ret_3m": 0.1635,
+   "ret_12m": -0.0183,
    "range_52w": [
     178.37,
     282.47
    ],
-   "avg_vol": 3412738,
-   "pe": 19.3,
-   "div_yield": 2.2
+   "avg_vol": 3662319,
+   "pe": 19.8,
+   "div_yield": 2.11
   },
   {
    "ticker": "MA",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Mastercard",
-   "price": 661.71,
-   "ret_1w": 0.009,
-   "ret_1m": 0.0717,
-   "ret_3m": 0.1539,
-   "ret_12m": 0.2405,
+   "price": 663.77,
+   "ret_1w": 0.061,
+   "ret_1m": 0.0442,
+   "ret_3m": 0.1281,
+   "ret_12m": 0.2281,
    "range_52w": [
     470.05,
     672.68
    ],
-   "avg_vol": 3234238,
-   "pe": 34.6,
-   "div_yield": 0.53
+   "avg_vol": 3223680,
+   "pe": 34.7,
+   "div_yield": 0.52
   },
   {
    "ticker": "MCD",
    "class": "stock",
    "group": "large_cap_us",
    "name": "McDonald's",
-   "price": 274.67,
-   "ret_1w": -0.0241,
-   "ret_1m": 0.1305,
-   "ret_3m": 0.0361,
-   "ret_12m": -0.076,
+   "price": 278.42,
+   "ret_1w": 0.019,
+   "ret_1m": 0.0817,
+   "ret_3m": 0.064,
+   "ret_12m": -0.0649,
    "range_52w": [
     230.88,
     334.5
    ],
-   "avg_vol": 5520433,
-   "pe": 21.5,
-   "div_yield": 2.84
+   "avg_vol": 5582809,
+   "pe": 22.0,
+   "div_yield": 2.77
   },
   {
    "ticker": "MCHI",
    "class": "equity_etf",
    "group": "geo_em",
    "name": "iShares MSCI China ETF",
-   "price": 49.05,
-   "ret_1w": -0.0479,
-   "ret_1m": -0.042,
-   "ret_3m": -0.1066,
-   "ret_12m": -0.2039,
+   "price": 47.75,
+   "ret_1w": 0.0376,
+   "ret_1m": -0.0247,
+   "ret_3m": -0.1274,
+   "ret_12m": -0.2235,
    "range_52w": [
-    48.96,
+    46.02,
     63.84
    ],
-   "avg_vol": 2714214,
-   "pe": 11.1,
+   "avg_vol": 3418028,
+   "pe": 10.8,
    "div_yield": 2.24
   },
   {
@@ -2951,53 +2951,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Mondelez",
-   "price": 67.54,
-   "ret_1w": 0.0166,
-   "ret_1m": 0.0568,
-   "ret_3m": 0.0874,
-   "ret_12m": 0.2586,
+   "price": 66.96,
+   "ret_1w": 0.0103,
+   "ret_1m": 0.0708,
+   "ret_3m": 0.0883,
+   "ret_12m": 0.2294,
    "range_52w": [
     50.2,
-    67.54
+    67.81
    ],
-   "avg_vol": 7868838,
-   "pe": 21.3,
-   "div_yield": 3.08
+   "avg_vol": 8955547,
+   "pe": 21.1,
+   "div_yield": 3.11
   },
   {
    "ticker": "MDT",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Medtronic",
-   "price": 102.88,
-   "ret_1w": 0.0009,
-   "ret_1m": 0.0858,
-   "ret_3m": 0.1263,
-   "ret_12m": 0.104,
+   "price": 94.74,
+   "ret_1w": -0.052,
+   "ret_1m": -0.0244,
+   "ret_3m": 0.0537,
+   "ret_12m": -0.0528,
    "range_52w": [
     72.5,
     104.96
    ],
-   "avg_vol": 8828504,
-   "pe": 25.3,
-   "div_yield": 2.8
+   "avg_vol": 8439995,
+   "pe": 23.3,
+   "div_yield": 3.04
   },
   {
    "ticker": "MELI",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "MercadoLibre",
-   "price": 1462.12,
-   "ret_1w": -0.046,
-   "ret_1m": -0.2028,
-   "ret_3m": -0.1782,
-   "ret_12m": -0.2894,
+   "price": 1542.0,
+   "ret_1w": 0.138,
+   "ret_1m": -0.0712,
+   "ret_3m": -0.2036,
+   "ret_12m": -0.2531,
    "range_52w": [
-    1462.12,
+    1355.0,
     2295.0
    ],
-   "avg_vol": 725271,
-   "pe": 39.2,
+   "avg_vol": 723523,
+   "pe": 41.4,
    "div_yield": null
   },
   {
@@ -3005,17 +3005,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Meta Platforms",
-   "price": 626.41,
-   "ret_1w": -0.0233,
-   "ret_1m": -0.1169,
-   "ret_3m": 0.1531,
-   "ret_12m": 0.0441,
+   "price": 633.47,
+   "ret_1w": 0.1295,
+   "ret_1m": 0.0143,
+   "ret_3m": 0.1077,
+   "ret_12m": -0.0082,
    "range_52w": [
     524.82,
     777.59
    ],
-   "avg_vol": 23179242,
-   "pe": 21.9,
+   "avg_vol": 17389400,
+   "pe": 21.6,
    "div_yield": 0.33
   },
   {
@@ -3023,35 +3023,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Altria",
-   "price": 78.9,
-   "ret_1w": 0.0408,
-   "ret_1m": 0.0505,
-   "ret_3m": 0.2296,
-   "ret_12m": 0.4491,
+   "price": 76.43,
+   "ret_1w": 0.0208,
+   "ret_1m": -0.0042,
+   "ret_3m": 0.1339,
+   "ret_12m": 0.3798,
    "range_52w": [
     52.19,
     78.9
    ],
-   "avg_vol": 8336228,
-   "pe": 16.2,
-   "div_yield": 5.65
+   "avg_vol": 8508823,
+   "pe": 15.8,
+   "div_yield": 5.81
   },
   {
    "ticker": "MOAT",
    "class": "equity_etf",
    "group": "factor",
    "name": "VanEck Morningstar Wide Moat ETF",
-   "price": 115.81,
-   "ret_1w": -0.0101,
-   "ret_1m": 0.0468,
-   "ret_3m": 0.0341,
-   "ret_12m": 0.1829,
+   "price": 115.07,
+   "ret_1w": 0.0501,
+   "ret_1m": 0.0238,
+   "ret_3m": 0.0054,
+   "ret_12m": 0.1362,
    "range_52w": [
     94.29,
     117.99
    ],
-   "avg_vol": 386352,
-   "pe": 22.3,
+   "avg_vol": 370057,
+   "pe": 22.2,
    "div_yield": 1.25
   },
   {
@@ -3059,17 +3059,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Agribusiness ETF",
-   "price": 82.64,
-   "ret_1w": -0.0174,
-   "ret_1m": 0.0104,
-   "ret_3m": 0.0159,
-   "ret_12m": 0.1977,
+   "price": 80.37,
+   "ret_1w": 0.024,
+   "ret_1m": -0.0043,
+   "ret_3m": -0.0652,
+   "ret_12m": 0.1244,
    "range_52w": [
-    67.64,
+    70.67,
     88.85
    ],
-   "avg_vol": 159552,
-   "pe": 14.8,
+   "avg_vol": 208680,
+   "pe": 14.4,
    "div_yield": 2.19
   },
   {
@@ -3077,88 +3077,88 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Merck",
-   "price": 144.46,
-   "ret_1w": -0.0289,
-   "ret_1m": -0.0102,
-   "ret_3m": 0.075,
-   "ret_12m": 0.6014,
+   "price": 142.16,
+   "ret_1w": 0.0631,
+   "ret_1m": -0.0285,
+   "ret_3m": -0.0322,
+   "ret_12m": 0.437,
    "range_52w": [
-    90.21,
+    94.13,
     155.53
    ],
-   "avg_vol": 9598057,
-   "pe": 148.9,
-   "div_yield": 2.3
+   "avg_vol": 10413857,
+   "pe": 142.2,
+   "div_yield": 2.48
   },
   {
    "ticker": "MRVL",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Marvell",
-   "price": 145.36,
-   "ret_1w": -0.0598,
-   "ret_1m": -0.362,
-   "ret_3m": -0.3269,
-   "ret_12m": 0.7448,
+   "price": 144.93,
+   "ret_1w": 0.1852,
+   "ret_1m": -0.3362,
+   "ret_3m": -0.3151,
+   "ret_12m": 0.5936,
    "range_52w": [
     73.66,
     316.28
    ],
-   "avg_vol": 29792152,
-   "pe": 51.5,
-   "div_yield": 0.15
+   "avg_vol": 34056895,
+   "pe": 47.7,
+   "div_yield": 0.17
   },
   {
    "ticker": "MS",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Morgan Stanley",
-   "price": 185.57,
-   "ret_1w": -0.0082,
-   "ret_1m": 0.0339,
-   "ret_3m": -0.1418,
-   "ret_12m": 0.1902,
+   "price": 172.13,
+   "ret_1w": 0.039,
+   "ret_1m": -0.0885,
+   "ret_3m": -0.1882,
+   "ret_12m": 0.0449,
    "range_52w": [
     151.78,
     225.92
    ],
-   "avg_vol": 6309395,
-   "pe": 15.1,
-   "div_yield": 2.41
+   "avg_vol": 6753471,
+   "pe": 13.7,
+   "div_yield": 2.67
   },
   {
    "ticker": "MSFT",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Microsoft",
-   "price": 517.99,
-   "ret_1w": -0.0499,
-   "ret_1m": -0.0209,
-   "ret_3m": 0.0775,
-   "ret_12m": 0.0291,
+   "price": 487.2,
+   "ret_1w": 0.0055,
+   "ret_1m": -0.0792,
+   "ret_3m": -0.0377,
+   "ret_12m": 0.0092,
    "range_52w": [
-    352.17,
-    555.8
+    351.49,
+    554.73
    ],
-   "avg_vol": 26428309,
-   "pe": 27.3,
-   "div_yield": 0.75
+   "avg_vol": 29842323,
+   "pe": 25.4,
+   "div_yield": 0.8
   },
   {
    "ticker": "MSTR",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Strategy (MicroStrategy)",
-   "price": 103.03,
-   "ret_1w": -0.1796,
-   "ret_1m": -0.247,
-   "ret_3m": 0.1136,
-   "ret_12m": -0.4728,
+   "price": 79.55,
+   "ret_1w": 0.0225,
+   "ret_1m": -0.4383,
+   "ret_3m": -0.4016,
+   "ret_12m": -0.5359,
    "range_52w": [
-    82.31,
-    206.8
+    77.55,
+    195.94
    ],
-   "avg_vol": 17422847,
+   "avg_vol": 22832923,
    "pe": null,
    "div_yield": null
   },
@@ -3167,17 +3167,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "iShares MSCI USA Momentum Factor ETF",
-   "price": 65.71,
-   "ret_1w": -0.0173,
-   "ret_1m": -0.1035,
-   "ret_3m": -0.1554,
-   "ret_12m": 0.0873,
+   "price": 65.06,
+   "ret_1w": 0.0795,
+   "ret_1m": -0.1277,
+   "ret_3m": -0.1318,
+   "ret_12m": 0.0579,
    "range_52w": [
     57.51,
     86.13
    ],
-   "avg_vol": 4271128,
-   "pe": 24.4,
+   "avg_vol": 4681485,
+   "pe": 24.1,
    "div_yield": 0.65
   },
   {
@@ -3185,52 +3185,52 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Micron",
-   "price": 719.02,
-   "ret_1w": -0.0193,
-   "ret_1m": -0.1819,
-   "ret_3m": -0.2356,
-   "ret_12m": 1.9751,
+   "price": 690.46,
+   "ret_1w": 0.1614,
+   "ret_1m": -0.261,
+   "ret_3m": -0.2797,
+   "ret_12m": 1.8747,
    "range_52w": [
-    201.14,
+    225.26,
     1213.18
    ],
-   "avg_vol": 30474076,
-   "pe": 10.5,
-   "div_yield": 0.08
+   "avg_vol": 37475471,
+   "pe": 9.3,
+   "div_yield": 0.09
   },
   {
    "ticker": "MUFG",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Mitsubishi UFJ (ADR)",
-   "price": 21.2,
-   "ret_1w": -0.023,
-   "ret_1m": -0.0311,
-   "ret_3m": -0.0669,
-   "ret_12m": 0.3748,
+   "price": 20.09,
+   "ret_1w": 0.0755,
+   "ret_1m": -0.0843,
+   "ret_3m": -0.1169,
+   "ret_12m": 0.2619,
    "range_52w": [
-    14.88,
+    15.54,
     24.13
    ],
-   "avg_vol": 2802761,
-   "pe": 14.0,
-   "div_yield": 2.47
+   "avg_vol": 3724152,
+   "pe": 13.0,
+   "div_yield": 1.56
   },
   {
    "ticker": "NEE",
    "class": "stock",
    "group": "large_cap_us",
    "name": "NextEra Energy",
-   "price": 85.34,
-   "ret_1w": -0.0175,
-   "ret_1m": 0.0694,
-   "ret_3m": -0.0028,
-   "ret_12m": 0.0238,
+   "price": 85.0,
+   "ret_1w": 0.0261,
+   "ret_1m": 0.0424,
+   "ret_3m": 0.0399,
+   "ret_12m": 0.0336,
    "range_52w": [
-    75.49,
-    96.44
+    74.94,
+    95.74
    ],
-   "avg_vol": 13288528,
+   "avg_vol": 12799695,
    "pe": 15.3,
    "div_yield": 2.93
   },
@@ -3239,16 +3239,16 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Cloudflare",
-   "price": 293.59,
-   "ret_1w": -0.0005,
-   "ret_1m": -0.0091,
-   "ret_3m": -0.0258,
-   "ret_12m": 0.4516,
+   "price": 331.75,
+   "ret_1w": 0.2065,
+   "ret_1m": 0.0691,
+   "ret_3m": 0.0873,
+   "ret_12m": 0.6823,
    "range_52w": [
     160.19,
     360.93
    ],
-   "avg_vol": 4251800,
+   "avg_vol": 4421876,
    "pe": null,
    "div_yield": null
   },
@@ -3257,17 +3257,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Netflix",
-   "price": 60.75,
-   "ret_1w": -0.05,
-   "ret_1m": -0.1387,
-   "ret_3m": -0.2189,
-   "ret_12m": -0.4492,
+   "price": 61.58,
+   "ret_1w": 0.0855,
+   "ret_1m": -0.0076,
+   "ret_3m": -0.2402,
+   "ret_12m": -0.4357,
    "range_52w": [
-    60.75,
-    114.09
+    56.73,
+    109.35
    ],
-   "avg_vol": 45301047,
-   "pe": 18.0,
+   "avg_vol": 39654400,
+   "pe": 17.8,
    "div_yield": null
   },
   {
@@ -3275,17 +3275,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Uranium and Nuclear ETF",
-   "price": 85.21,
-   "ret_1w": -0.099,
-   "ret_1m": -0.0968,
-   "ret_3m": -0.2555,
-   "ret_12m": -0.3085,
+   "price": 81.99,
+   "ret_1w": 0.0726,
+   "ret_1m": -0.1408,
+   "ret_3m": -0.3065,
+   "ret_12m": -0.3396,
    "range_52w": [
-    84.71,
+    76.44,
     164.37
    ],
-   "avg_vol": 526114,
-   "pe": 19.0,
+   "avg_vol": 599957,
+   "pe": 18.3,
    "div_yield": 3.44
   },
   {
@@ -3293,17 +3293,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "ServiceNow",
-   "price": 99.37,
-   "ret_1w": -0.033,
-   "ret_1m": -0.3001,
-   "ret_3m": -0.1684,
-   "ret_12m": -0.4055,
+   "price": 90.68,
+   "ret_1w": 0.035,
+   "ret_1m": -0.1732,
+   "ret_3m": -0.3873,
+   "ret_12m": -0.4485,
    "range_52w": [
     83.0,
     173.5
    ],
-   "avg_vol": 19453857,
-   "pe": 73.6,
+   "avg_vol": 17598695,
+   "pe": 65.2,
    "div_yield": null
   },
   {
@@ -3311,71 +3311,71 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "NVIDIA",
-   "price": 156.14,
-   "ret_1w": -0.1261,
-   "ret_1m": -0.2708,
-   "ret_3m": -0.2886,
-   "ret_12m": -0.1612,
+   "price": 152.55,
+   "ret_1w": 0.2152,
+   "ret_1m": -0.286,
+   "ret_3m": -0.3083,
+   "ret_12m": -0.1501,
    "range_52w": [
-    156.14,
+    125.53,
     239.24
    ],
-   "avg_vol": 214680766,
-   "pe": 20.6,
-   "div_yield": 0.61
+   "avg_vol": 352820542,
+   "pe": 16.4,
+   "div_yield": 0.66
   },
   {
    "ticker": "NVO",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Novo Nordisk (ADR)",
-   "price": 41.6,
-   "ret_1w": 0.0053,
-   "ret_1m": 0.0713,
-   "ret_3m": -0.0899,
-   "ret_12m": -0.0987,
+   "price": 41.14,
+   "ret_1w": 0.0878,
+   "ret_1m": 0.0511,
+   "ret_3m": -0.0924,
+   "ret_12m": -0.1081,
    "range_52w": [
     34.33,
     60.94
    ],
-   "avg_vol": 11645200,
-   "pe": 10.5,
-   "div_yield": 4.32
+   "avg_vol": 13212238,
+   "pe": 10.4,
+   "div_yield": 4.37
   },
   {
    "ticker": "NVS",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Novartis (ADR)",
-   "price": 160.2,
-   "ret_1w": -0.0213,
-   "ret_1m": 0.0636,
-   "ret_3m": 0.0366,
-   "ret_12m": 0.2549,
+   "price": 150.6,
+   "ret_1w": 0.0009,
+   "ret_1m": -0.0652,
+   "ret_3m": -0.0096,
+   "ret_12m": 0.2033,
    "range_52w": [
-    120.69,
+    125.16,
     164.98
    ],
-   "avg_vol": 2163995,
-   "pe": 30.6,
-   "div_yield": 2.95
+   "avg_vol": 2035919,
+   "pe": 28.7,
+   "div_yield": 3.15
   },
   {
    "ticker": "OIH",
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Oil Services ETF",
-   "price": 361.14,
-   "ret_1w": 0.0016,
-   "ret_1m": -0.0551,
-   "ret_3m": -0.1411,
-   "ret_12m": 0.305,
+   "price": 359.17,
+   "ret_1w": 0.0893,
+   "ret_1m": -0.1195,
+   "ret_3m": -0.1631,
+   "ret_12m": 0.2471,
    "range_52w": [
-    269.73,
+    277.75,
     453.92
    ],
-   "avg_vol": 311909,
-   "pe": 18.7,
+   "avg_vol": 288804,
+   "pe": 18.6,
    "div_yield": 1.18
   },
   {
@@ -3383,34 +3383,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Oracle",
-   "price": 119.09,
-   "ret_1w": -0.0058,
-   "ret_1m": -0.0713,
-   "ret_3m": -0.1629,
-   "ret_12m": -0.4511,
+   "price": 110.44,
+   "ret_1w": 0.0914,
+   "ret_1m": -0.2087,
+   "ret_3m": -0.2566,
+   "ret_12m": -0.443,
    "range_52w": [
-    114.57,
+    101.19,
     246.38
    ],
-   "avg_vol": 40885014,
-   "pe": 18.7,
-   "div_yield": 1.6
+   "avg_vol": 39220395,
+   "pe": 17.3,
+   "div_yield": 1.81
   },
   {
    "ticker": "PALL",
    "class": "commodity",
    "group": "commodity",
    "name": "abrdn Physical Palladium Shares ETF",
-   "price": 17.51,
-   "ret_1w": -0.0691,
-   "ret_1m": -0.1319,
-   "ret_3m": -0.2511,
-   "ret_12m": -0.3069,
+   "price": 16.07,
+   "ret_1w": -0.0074,
+   "ret_1m": -0.118,
+   "ret_3m": -0.3515,
+   "ret_12m": -0.3819,
    "range_52w": [
-    16.94,
+    15.46,
     37.18
    ],
-   "avg_vol": 1113876,
+   "avg_vol": 1323690,
    "pe": null,
    "div_yield": null
   },
@@ -3419,17 +3419,17 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Palo Alto Networks",
-   "price": 316.09,
-   "ret_1w": -0.0447,
-   "ret_1m": -0.0758,
-   "ret_3m": -0.1552,
-   "ret_12m": 0.5579,
+   "price": 403.96,
+   "ret_1w": 0.1766,
+   "ret_1m": 0.0615,
+   "ret_3m": 0.0571,
+   "ret_12m": 1.1518,
    "range_52w": [
     141.67,
     419.91
    ],
-   "avg_vol": 6040109,
-   "pe": 810.5,
+   "avg_vol": 8281628,
+   "pe": 708.7,
    "div_yield": null
   },
   {
@@ -3437,16 +3437,16 @@
    "class": "commodity",
    "group": "commodity",
    "name": "Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF",
-   "price": 18.02,
-   "ret_1w": -0.0244,
-   "ret_1m": -0.1039,
-   "ret_3m": -0.0099,
-   "ret_12m": 0.3724,
+   "price": 17.49,
+   "ret_1w": 0.0011,
+   "ret_1m": -0.1303,
+   "ret_3m": -0.0622,
+   "ret_12m": 0.3204,
    "range_52w": [
-    12.91,
+    12.94,
     20.34
    ],
-   "avg_vol": 5845880,
+   "avg_vol": 6690280,
    "pe": null,
    "div_yield": 2.53
   },
@@ -3455,71 +3455,71 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "PepsiCo",
-   "price": 146.43,
-   "ret_1w": 0.0321,
-   "ret_1m": 0.1136,
-   "ret_3m": 0.0561,
-   "ret_12m": 0.0307,
+   "price": 142.19,
+   "ret_1w": 0.0117,
+   "ret_1m": 0.0628,
+   "ret_3m": 0.024,
+   "ret_12m": -0.0104,
    "range_52w": [
     123.73,
     165.45
    ],
-   "avg_vol": 9511257,
-   "pe": 18.3,
-   "div_yield": 4.07
+   "avg_vol": 9935452,
+   "pe": 17.9,
+   "div_yield": 4.16
   },
   {
    "ticker": "PFE",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Pfizer",
-   "price": 28.86,
-   "ret_1w": -0.0127,
-   "ret_1m": -0.0101,
-   "ret_3m": 0.0745,
-   "ret_12m": 0.2278,
+   "price": 28.59,
+   "ret_1w": 0.0434,
+   "ret_1m": -0.0315,
+   "ret_3m": 0.0192,
+   "ret_12m": 0.2071,
    "range_52w": [
-    22.87,
+    22.93,
     30.35
    ],
-   "avg_vol": 35012752,
-   "pe": 41.2,
-   "div_yield": 5.95
+   "avg_vol": 37169809,
+   "pe": 40.8,
+   "div_yield": 6.02
   },
   {
    "ticker": "PG",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Procter & Gamble",
-   "price": 173.02,
-   "ret_1w": 0.0279,
-   "ret_1m": 0.093,
-   "ret_3m": 0.2141,
-   "ret_12m": 0.221,
+   "price": 172.96,
+   "ret_1w": 0.0212,
+   "ret_1m": 0.077,
+   "ret_3m": 0.1997,
+   "ret_12m": 0.2071,
    "range_52w": [
     134.15,
-    173.02
+    173.23
    ],
-   "avg_vol": 10261790,
-   "pe": 25.6,
-   "div_yield": 2.56
+   "avg_vol": 9895119,
+   "pe": 26.1,
+   "div_yield": 2.52
   },
   {
    "ticker": "PGR",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Progressive",
-   "price": 237.33,
-   "ret_1w": 0.0431,
-   "ret_1m": 0.0862,
-   "ret_3m": 0.1458,
-   "ret_12m": 0.1217,
+   "price": 231.66,
+   "ret_1w": 0.0012,
+   "ret_1m": 0.0064,
+   "ret_3m": 0.0628,
+   "ret_12m": 0.083,
    "range_52w": [
     190.22,
-    237.33
+    239.14
    ],
-   "avg_vol": 2308752,
-   "pe": 11.9,
+   "avg_vol": 2490509,
+   "pe": 11.7,
    "div_yield": 0.17
   },
   {
@@ -3527,17 +3527,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "Invesco Water Resources ETF",
-   "price": 76.3,
-   "ret_1w": -0.0142,
-   "ret_1m": 0.0891,
-   "ret_3m": 0.0779,
-   "ret_12m": 0.0895,
+   "price": 77.3,
+   "ret_1w": 0.0479,
+   "ret_1m": 0.0456,
+   "ret_3m": 0.085,
+   "ret_12m": 0.0791,
    "range_52w": [
     63.98,
-    77.49
+    77.98
    ],
-   "avg_vol": 73947,
-   "pe": 24.4,
+   "avg_vol": 85928,
+   "pe": 26.8,
    "div_yield": 0.5
   },
   {
@@ -3545,35 +3545,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Prologis",
-   "price": 127.6,
-   "ret_1w": -0.0226,
-   "ret_1m": 0.0147,
-   "ret_3m": -0.0815,
-   "ret_12m": 0.0655,
+   "price": 126.68,
+   "ret_1w": 0.0341,
+   "ret_1m": -0.0105,
+   "ret_3m": -0.0874,
+   "ret_12m": 0.0134,
    "range_52w": [
-    118.67,
+    122.5,
     148.88
    ],
-   "avg_vol": 3680109,
-   "pe": 28.4,
-   "div_yield": 3.33
+   "avg_vol": 3859114,
+   "pe": 27.9,
+   "div_yield": 3.38
   },
   {
    "ticker": "PLTR",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Palantir",
-   "price": 160.39,
-   "ret_1w": -0.0521,
-   "ret_1m": -0.1378,
-   "ret_3m": -0.065,
-   "ret_12m": -0.0634,
+   "price": 168.39,
+   "ret_1w": 0.1735,
+   "ret_1m": -0.1427,
+   "ret_3m": -0.0965,
+   "ret_12m": 0.0054,
    "range_52w": [
     107.27,
     209.05
    ],
-   "avg_vol": 24277366,
-   "pe": 117.9,
+   "avg_vol": 25786733,
+   "pe": 118.6,
    "div_yield": null
   },
   {
@@ -3581,34 +3581,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Philip Morris International",
-   "price": 196.04,
-   "ret_1w": 0.0151,
-   "ret_1m": -0.0446,
-   "ret_3m": 0.0538,
-   "ret_12m": 0.3287,
+   "price": 182.96,
+   "ret_1w": -0.0061,
+   "ret_1m": -0.1225,
+   "ret_3m": -0.0148,
+   "ret_12m": 0.2131,
    "range_52w": [
     142.76,
     211.28
    ],
-   "avg_vol": 4842338,
-   "pe": 29.0,
-   "div_yield": 3.22
+   "avg_vol": 5901214,
+   "pe": 26.7,
+   "div_yield": 3.5
   },
   {
    "ticker": "PPLT",
    "class": "commodity",
    "group": "commodity",
    "name": "abrdn Physical Platinum Shares ETF",
-   "price": 13.05,
-   "ret_1w": -0.0836,
-   "ret_1m": -0.1153,
-   "ret_3m": -0.1613,
-   "ret_12m": -0.0647,
+   "price": 11.86,
+   "ret_1w": 0.0094,
+   "ret_1m": -0.1202,
+   "ret_3m": -0.2702,
+   "ret_12m": -0.2166,
    "range_52w": [
-    12.82,
+    11.52,
     25.23
    ],
-   "avg_vol": 2021700,
+   "avg_vol": 2559300,
    "pe": null,
    "div_yield": null
   },
@@ -3617,35 +3617,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Qualcomm",
-   "price": 168.52,
-   "ret_1w": -0.0172,
-   "ret_1m": -0.0209,
-   "ret_3m": 0.0577,
-   "ret_12m": 0.0317,
+   "price": 170.73,
+   "ret_1w": 0.1387,
+   "ret_1m": -0.0792,
+   "ret_3m": 0.0069,
+   "ret_12m": 0.0372,
    "range_52w": [
     122.94,
     248.74
    ],
-   "avg_vol": 13661085,
-   "pe": 13.6,
-   "div_yield": 2.13
+   "avg_vol": 16029385,
+   "pe": 12.8,
+   "div_yield": 2.16
   },
   {
    "ticker": "QQQ",
    "class": "equity_etf",
    "group": "broad_us",
    "name": "Invesco QQQ Trust Series I",
-   "price": 661.75,
-   "ret_1w": -0.0259,
-   "ret_1m": -0.0677,
-   "ret_3m": -0.0768,
-   "ret_12m": 0.1014,
+   "price": 658.15,
+   "ret_1w": 0.0817,
+   "ret_1m": -0.0799,
+   "ret_3m": -0.0808,
+   "ret_12m": 0.0714,
    "range_52w": [
     557.09,
     759.66
    ],
-   "avg_vol": 49036614,
-   "pe": 27.3,
+   "avg_vol": 62875733,
+   "pe": 27.1,
    "div_yield": 0.45
   },
   {
@@ -3653,17 +3653,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "iShares MSCI USA Quality Factor ETF",
-   "price": 55.16,
-   "ret_1w": -0.0157,
-   "ret_1m": -0.0191,
-   "ret_3m": -0.0133,
-   "ret_12m": 0.1578,
+   "price": 54.57,
+   "ret_1w": 0.0521,
+   "ret_1m": -0.0286,
+   "ret_3m": -0.0174,
+   "ret_12m": 0.1144,
    "range_52w": [
     46.44,
     56.93
    ],
-   "avg_vol": 5196614,
-   "pe": 26.0,
+   "avg_vol": 6052190,
+   "pe": 25.7,
    "div_yield": 0.85
   },
   {
@@ -3671,16 +3671,16 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Roblox",
-   "price": 46.12,
-   "ret_1w": -0.1062,
-   "ret_1m": -0.0692,
-   "ret_3m": 0.2243,
-   "ret_12m": -0.5446,
+   "price": 56.69,
+   "ret_1w": 0.2134,
+   "ret_1m": 0.0806,
+   "ret_3m": 0.373,
+   "ret_12m": -0.3956,
    "range_52w": [
     35.54,
-    101.73
+    99.0
    ],
-   "avg_vol": 9861538,
+   "avg_vol": 10803771,
    "pe": null,
    "div_yield": null
   },
@@ -3689,17 +3689,17 @@
    "class": "equity_etf",
    "group": "real_estate",
    "name": "iShares Global REIT ETF",
-   "price": 27.01,
-   "ret_1w": -0.0128,
-   "ret_1m": 0.0437,
-   "ret_3m": -0.0229,
-   "ret_12m": 0.1161,
+   "price": 26.67,
+   "ret_1w": 0.0211,
+   "ret_1m": 0.0091,
+   "ret_3m": -0.0219,
+   "ret_12m": 0.0881,
    "range_52w": [
-    23.96,
+    24.08,
     28.64
    ],
-   "avg_vol": 3140480,
-   "pe": 22.5,
+   "avg_vol": 2697442,
+   "pe": 22.2,
    "div_yield": 3.52
   },
   {
@@ -3707,35 +3707,35 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Rio Tinto (ADR)",
-   "price": 80.05,
-   "ret_1w": -0.0734,
-   "ret_1m": -0.1137,
-   "ret_3m": -0.1721,
-   "ret_12m": 0.193,
+   "price": 77.29,
+   "ret_1w": 0.0627,
+   "ret_1m": -0.0716,
+   "ret_3m": -0.246,
+   "ret_12m": 0.1282,
    "range_52w": [
-    65.47,
+    68.51,
     109.63
    ],
-   "avg_vol": 3179833,
-   "pe": 11.2,
-   "div_yield": 5.61
+   "avg_vol": 2980476,
+   "pe": 10.5,
+   "div_yield": 6.02
   },
   {
    "ticker": "RSP",
    "class": "equity_etf",
    "group": "broad_us",
    "name": "Invesco S&P 500 Equal Weight ETF",
-   "price": 218.93,
-   "ret_1w": -0.0091,
-   "ret_1m": 0.0226,
-   "ret_3m": -0.0002,
-   "ret_12m": 0.2031,
+   "price": 217.7,
+   "ret_1w": 0.0495,
+   "ret_1m": -0.0106,
+   "ret_3m": -0.004,
+   "ret_12m": 0.1628,
    "range_52w": [
-    179.31,
+    186.64,
     223.33
    ],
-   "avg_vol": 10291542,
-   "pe": 20.0,
+   "avg_vol": 11960095,
+   "pe": 19.9,
    "div_yield": 1.46
   },
   {
@@ -3743,17 +3743,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Retail ETF",
-   "price": 282.3,
-   "ret_1w": -0.0032,
-   "ret_1m": 0.0557,
-   "ret_3m": 0.0596,
-   "ret_12m": 0.1447,
+   "price": 283.68,
+   "ret_1w": 0.0304,
+   "ret_1m": 0.0587,
+   "ret_3m": 0.0835,
+   "ret_12m": 0.1196,
    "range_52w": [
-    241.28,
-    284.81
+    245.65,
+    286.16
    ],
-   "avg_vol": 4085,
-   "pe": 26.3,
+   "avg_vol": 9290,
+   "pe": 26.4,
    "div_yield": 0.9
   },
   {
@@ -3761,17 +3761,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "RTX (Raytheon)",
-   "price": 194.89,
-   "ret_1w": -0.0072,
-   "ret_1m": 0.005,
-   "ret_3m": -0.1357,
-   "ret_12m": 0.1261,
+   "price": 199.02,
+   "ret_1w": 0.0465,
+   "ret_1m": 0.0019,
+   "ret_3m": -0.0383,
+   "ret_12m": 0.2019,
    "range_52w": [
-    166.22,
-    225.49
+    165.59,
+    224.64
    ],
-   "avg_vol": 5695680,
-   "pe": 32.3,
+   "avg_vol": 4708880,
+   "pe": 32.0,
    "div_yield": 1.47
   },
   {
@@ -3779,71 +3779,71 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Banco Santander (ADR)",
-   "price": 11.98,
-   "ret_1w": -0.0385,
-   "ret_1m": -0.0881,
-   "ret_3m": -0.1483,
-   "ret_12m": 0.1806,
+   "price": 11.81,
+   "ret_1w": 0.063,
+   "ret_1m": 0.0176,
+   "ret_3m": -0.1788,
+   "ret_12m": 0.1176,
    "range_52w": [
-    9.82,
+    10.27,
     14.87
    ],
-   "avg_vol": 8439033,
-   "pe": 11.5,
-   "div_yield": 2.36
+   "avg_vol": 7441085,
+   "pe": 10.6,
+   "div_yield": 2.44
   },
   {
    "ticker": "SAP",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "SAP (ADR)",
-   "price": 233.83,
-   "ret_1w": -0.0151,
-   "ret_1m": 0.0425,
-   "ret_3m": 0.111,
-   "ret_12m": -0.0042,
+   "price": 207.14,
+   "ret_1w": 0.0413,
+   "ret_1m": -0.1151,
+   "ret_3m": -0.0622,
+   "ret_12m": -0.1295,
    "range_52w": [
     146.38,
     244.59
    ],
-   "avg_vol": 2437390,
-   "pe": 29.3,
-   "div_yield": 1.25
+   "avg_vol": 2285771,
+   "pe": 25.3,
+   "div_yield": 1.41
   },
   {
    "ticker": "SBUX",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Starbucks",
-   "price": 108.72,
-   "ret_1w": -0.0007,
-   "ret_1m": 0.1214,
-   "ret_3m": 0.0316,
-   "ret_12m": 0.3305,
+   "price": 109.26,
+   "ret_1w": 0.0594,
+   "ret_1m": 0.0417,
+   "ret_3m": 0.0344,
+   "ret_12m": 0.3179,
    "range_52w": [
     80.34,
     109.3
    ],
-   "avg_vol": 7967742,
-   "pe": 48.1,
-   "div_yield": 2.37
+   "avg_vol": 8480604,
+   "pe": 49.7,
+   "div_yield": 2.31
   },
   {
    "ticker": "SCHB",
    "class": "equity_etf",
    "group": "broad_us",
    "name": "Schwab U.S. Broad Market ETF",
-   "price": 28.46,
-   "ret_1w": -0.0186,
-   "ret_1m": -0.028,
-   "ret_3m": -0.0385,
-   "ret_12m": 0.126,
+   "price": 28.21,
+   "ret_1w": 0.0605,
+   "ret_1m": -0.0473,
+   "ret_3m": -0.0444,
+   "ret_12m": 0.0893,
    "range_52w": [
     24.26,
     30.01
    ],
-   "avg_vol": 17443066,
-   "pe": 22.5,
+   "avg_vol": 15993219,
+   "pe": 22.3,
    "div_yield": 1.06
   },
   {
@@ -3851,17 +3851,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "Schwab U.S. Large-Cap Growth ETF",
-   "price": 33.17,
-   "ret_1w": -0.0267,
-   "ret_1m": -0.0579,
-   "ret_3m": -0.058,
-   "ret_12m": 0.0416,
+   "price": 32.93,
+   "ret_1w": 0.0786,
+   "ret_1m": -0.0645,
+   "ret_3m": -0.0756,
+   "ret_12m": 0.0126,
    "range_52w": [
     28.04,
     36.93
    ],
-   "avg_vol": 10105385,
-   "pe": 25.9,
+   "avg_vol": 13761385,
+   "pe": 25.7,
    "div_yield": 0.4
   },
   {
@@ -3869,17 +3869,17 @@
    "class": "equity_etf",
    "group": "style_size",
    "name": "Schwab U.S. Large-Cap Value ETF",
-   "price": 34.47,
-   "ret_1w": -0.0055,
-   "ret_1m": 0.0094,
-   "ret_3m": -0.0127,
-   "ret_12m": 0.2261,
+   "price": 34.09,
+   "ret_1w": 0.0441,
+   "ret_1m": -0.0254,
+   "ret_3m": -0.0074,
+   "ret_12m": 0.1833,
    "range_52w": [
-    27.75,
+    28.8,
     35.2
    ],
-   "avg_vol": 3387733,
-   "pe": 20.1,
+   "avg_vol": 3599600,
+   "pe": 19.9,
    "div_yield": 1.81
   },
   {
@@ -3887,35 +3887,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Charles Schwab",
-   "price": 92.94,
-   "ret_1w": 0.0058,
-   "ret_1m": 0.0142,
-   "ret_3m": -0.1649,
-   "ret_12m": 0.0248,
+   "price": 93.82,
+   "ret_1w": 0.0406,
+   "ret_1m": 0.0523,
+   "ret_3m": -0.1427,
+   "ret_12m": 0.0258,
    "range_52w": [
     84.8,
     113.25
    ],
-   "avg_vol": 8779504,
-   "pe": 15.9,
-   "div_yield": 1.38
+   "avg_vol": 9665100,
+   "pe": 16.0,
+   "div_yield": 1.36
   },
   {
    "ticker": "SCHX",
    "class": "equity_etf",
    "group": "broad_us",
    "name": "Schwab U.S. Large-Cap ETF",
-   "price": 29.11,
-   "ret_1w": -0.0175,
-   "ret_1m": -0.0297,
-   "ret_3m": -0.0357,
-   "ret_12m": 0.121,
+   "price": 28.83,
+   "ret_1w": 0.0638,
+   "ret_1m": -0.0482,
+   "ret_3m": -0.0437,
+   "ret_12m": 0.085,
    "range_52w": [
     24.79,
     30.7
    ],
-   "avg_vol": 14335700,
-   "pe": 22.9,
+   "avg_vol": 18806257,
+   "pe": 22.7,
    "div_yield": 1.05
   },
   {
@@ -3923,35 +3923,35 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Shell (ADR)",
-   "price": 97.71,
-   "ret_1w": -0.0039,
-   "ret_1m": -0.0766,
-   "ret_3m": 0.0704,
-   "ret_12m": 0.3421,
+   "price": 95.8,
+   "ret_1w": 0.0237,
+   "ret_1m": -0.1031,
+   "ret_3m": 0.0559,
+   "ret_12m": 0.3351,
    "range_52w": [
     67.89,
     107.83
    ],
-   "avg_vol": 5321859,
-   "pe": 8.6,
-   "div_yield": 3.15
+   "avg_vol": 4959571,
+   "pe": 8.2,
+   "div_yield": 3.26
   },
   {
    "ticker": "SHOP",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Shopify",
-   "price": 147.81,
-   "ret_1w": -0.0279,
-   "ret_1m": -0.1281,
-   "ret_3m": 0.0084,
-   "ret_12m": 0.0563,
+   "price": 136.86,
+   "ret_1w": 0.1062,
+   "ret_1m": -0.1799,
+   "ret_3m": -0.0713,
+   "ret_12m": -0.0832,
    "range_52w": [
     95.4,
     179.22
    ],
-   "avg_vol": 8197400,
-   "pe": 90.1,
+   "avg_vol": 8905390,
+   "pe": 84.0,
    "div_yield": null
   },
   {
@@ -3959,17 +3959,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "First Trust Cloud Computing ETF",
-   "price": 149.3,
-   "ret_1w": -0.0094,
-   "ret_1m": -0.0581,
-   "ret_3m": -0.0748,
-   "ret_12m": 0.1591,
+   "price": 148.1,
+   "ret_1w": 0.0848,
+   "ret_1m": -0.1154,
+   "ret_3m": -0.1043,
+   "ret_12m": 0.1533,
    "range_52w": [
     104.16,
     174.89
    ],
-   "avg_vol": 312219,
-   "pe": 25.5,
+   "avg_vol": 307238,
+   "pe": 25.3,
    "div_yield": null
   },
   {
@@ -3977,16 +3977,16 @@
    "class": "commodity",
    "group": "commodity",
    "name": "iShares Silver Trust",
-   "price": 42.39,
-   "ret_1w": -0.1194,
-   "ret_1m": -0.1771,
-   "ret_3m": -0.262,
-   "ret_12m": -0.0677,
+   "price": 38.8,
+   "ret_1w": 0.0495,
+   "ret_1m": -0.1794,
+   "ret_3m": -0.3547,
+   "ret_12m": -0.2612,
    "range_52w": [
-    42.39,
+    36.84,
     105.6
    ],
-   "avg_vol": 18717057,
+   "avg_vol": 24931595,
    "pe": null,
    "div_yield": null
   },
@@ -3995,17 +3995,17 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Super Micro Computer",
-   "price": 25.03,
-   "ret_1w": -0.1248,
-   "ret_1m": -0.2087,
-   "ret_3m": -0.3309,
-   "ret_12m": -0.266,
+   "price": 23.78,
+   "ret_1w": 0.0984,
+   "ret_1m": -0.3093,
+   "ret_3m": -0.3621,
+   "ret_12m": -0.2882,
    "range_52w": [
     20.53,
     50.17
    ],
-   "avg_vol": 47474614,
-   "pe": 5.7,
+   "avg_vol": 48700276,
+   "pe": 5.0,
    "div_yield": null
   },
   {
@@ -4013,17 +4013,17 @@
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "VanEck Semiconductor ETF",
-   "price": 461.9,
-   "ret_1w": -0.0523,
-   "ret_1m": -0.1443,
-   "ret_3m": -0.1893,
-   "ret_12m": 0.3616,
+   "price": 449.22,
+   "ret_1w": 0.1229,
+   "ret_1m": -0.2002,
+   "ret_3m": -0.193,
+   "ret_12m": 0.2767,
    "range_52w": [
-    324.09,
+    338.19,
     668.91
    ],
-   "avg_vol": 11658566,
-   "pe": 24.9,
+   "avg_vol": 13728938,
+   "pe": 24.3,
    "div_yield": 0.21
   },
   {
@@ -4031,16 +4031,16 @@
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Snowflake",
-   "price": 280.54,
-   "ret_1w": -0.0364,
-   "ret_1m": -0.0857,
-   "ret_3m": -0.1377,
-   "ret_12m": 0.1098,
+   "price": 291.21,
+   "ret_1w": 0.1428,
+   "ret_1m": -0.1183,
+   "ret_3m": -0.1214,
+   "ret_12m": 0.1556,
    "range_52w": [
     121.11,
     368.89
    ],
-   "avg_vol": 4213395,
+   "avg_vol": 4820214,
    "pe": null,
    "div_yield": null
   },
@@ -4049,35 +4049,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Southern Company",
-   "price": 94.64,
-   "ret_1w": 0.0197,
-   "ret_1m": 0.0464,
-   "ret_3m": 0.0363,
-   "ret_12m": 0.0793,
+   "price": 94.4,
+   "ret_1w": 0.0136,
+   "ret_1m": 0.0235,
+   "ret_3m": 0.0815,
+   "ret_12m": 0.0955,
    "range_52w": [
     81.4,
     96.7
    ],
-   "avg_vol": 8230695,
-   "pe": 21.4,
-   "div_yield": 3.25
+   "avg_vol": 8732828,
+   "pe": 21.6,
+   "div_yield": 3.22
   },
   {
    "ticker": "SOFI",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "SoFi Technologies",
-   "price": 14.85,
-   "ret_1w": -0.1134,
-   "ret_1m": 0.0206,
-   "ret_3m": -0.1591,
-   "ret_12m": -0.4508,
+   "price": 13.48,
+   "ret_1w": 0.0801,
+   "ret_1m": -0.2345,
+   "ret_3m": -0.2461,
+   "ret_12m": -0.5357,
    "range_52w": [
-    14.22,
-    29.72
+    12.48,
+    29.6
    ],
-   "avg_vol": 55272219,
-   "pe": 28.0,
+   "avg_vol": 50333842,
+   "pe": 24.5,
    "div_yield": null
   },
   {
@@ -4085,34 +4085,34 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Sony (ADR)",
-   "price": 27.04,
-   "ret_1w": -0.0007,
-   "ret_1m": 0.0868,
-   "ret_3m": 0.1541,
-   "ret_12m": -0.0705,
+   "price": 27.81,
+   "ret_1w": 0.0191,
+   "ret_1m": 0.0919,
+   "ret_3m": 0.1323,
+   "ret_12m": -0.0337,
    "range_52w": [
     19.32,
-    29.35
+    28.78
    ],
-   "avg_vol": 4833761,
-   "pe": 20.2,
-   "div_yield": 0.59
+   "avg_vol": 5827390,
+   "pe": 20.8,
+   "div_yield": 0.68
   },
   {
    "ticker": "SOYB",
    "class": "commodity",
    "group": "commodity",
    "name": "Teucrium Soybean Fund",
-   "price": 25.77,
-   "ret_1w": 0.0218,
-   "ret_1m": -0.0413,
-   "ret_3m": -0.0012,
-   "ret_12m": 0.0828,
+   "price": 26.35,
+   "ret_1w": 0.0305,
+   "ret_1m": 0.0092,
+   "ret_3m": -0.0327,
+   "ret_12m": 0.1227,
    "range_52w": [
     21.71,
     28.14
    ],
-   "avg_vol": 40338,
+   "avg_vol": 44500,
    "pe": null,
    "div_yield": null
   },
@@ -4121,35 +4121,35 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "S&P Global",
-   "price": 471.59,
-   "ret_1w": 0.0011,
-   "ret_1m": 0.0976,
-   "ret_3m": 0.1306,
-   "ret_12m": 0.0285,
+   "price": 462.05,
+   "ret_1w": 0.0534,
+   "ret_1m": 0.0052,
+   "ret_3m": 0.0624,
+   "ret_12m": -0.005,
    "range_52w": [
-    367.15,
-    513.34
+    366.37,
+    512.24
    ],
-   "avg_vol": 1780723,
-   "pe": 28.3,
-   "div_yield": 0.82
+   "avg_vol": 1439395,
+   "pe": 27.6,
+   "div_yield": 0.84
   },
   {
    "ticker": "SPHQ",
    "class": "equity_etf",
    "group": "factor",
    "name": "Invesco S&P 500 Quality ETF",
-   "price": 82.69,
-   "ret_1w": -0.0112,
-   "ret_1m": -0.0151,
-   "ret_3m": -0.0444,
-   "ret_12m": 0.1515,
+   "price": 82.54,
+   "ret_1w": 0.0649,
+   "ret_1m": -0.027,
+   "ret_3m": -0.0317,
+   "ret_12m": 0.1232,
    "range_52w": [
-    70.86,
+    73.16,
     89.93
    ],
-   "avg_vol": 1452190,
-   "pe": 24.6,
+   "avg_vol": 1951257,
+   "pe": 24.5,
    "div_yield": 1.05
   },
   {
@@ -4157,17 +4157,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "Invesco S&P 500 Low Volatility ETF",
-   "price": 78.37,
-   "ret_1w": 0.0069,
-   "ret_1m": 0.0543,
-   "ret_3m": 0.0368,
-   "ret_12m": 0.1155,
+   "price": 77.64,
+   "ret_1w": 0.0236,
+   "ret_1m": 0.0193,
+   "ret_3m": 0.0457,
+   "ret_12m": 0.0989,
    "range_52w": [
-    68.92,
-    78.51
+    68.79,
+    78.39
    ],
-   "avg_vol": 2635314,
-   "pe": 19.3,
+   "avg_vol": 2704590,
+   "pe": 19.1,
    "div_yield": 2.16
   },
   {
@@ -4175,17 +4175,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "Invesco S&P 500 Momentum ETF",
-   "price": 128.06,
-   "ret_1w": -0.0141,
-   "ret_1m": -0.0911,
-   "ret_3m": -0.15,
-   "ret_12m": 0.1087,
+   "price": 126.39,
+   "ret_1w": 0.0704,
+   "ret_1m": -0.1124,
+   "ret_3m": -0.1393,
+   "ret_12m": 0.0717,
    "range_52w": [
     107.5,
     161.4
    ],
-   "avg_vol": 2440052,
-   "pe": 22.9,
+   "avg_vol": 2673195,
+   "pe": 22.6,
    "div_yield": 0.81
   },
   {
@@ -4193,53 +4193,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Stryker",
-   "price": 310.72,
-   "ret_1w": -0.0461,
-   "ret_1m": 0.0545,
-   "ret_3m": -0.0593,
-   "ret_12m": -0.1276,
+   "price": 326.8,
+   "ret_1w": 0.0542,
+   "ret_1m": 0.0483,
+   "ret_3m": 0.0125,
+   "ret_12m": -0.1125,
    "range_52w": [
     268.9,
     384.17
    ],
-   "avg_vol": 3193052,
-   "pe": 33.0,
-   "div_yield": 1.14
+   "avg_vol": 3201314,
+   "pe": 34.8,
+   "div_yield": 1.08
   },
   {
    "ticker": "T",
    "class": "stock",
    "group": "large_cap_us",
    "name": "AT&T",
-   "price": 22.36,
-   "ret_1w": 0.0257,
-   "ret_1m": -0.0461,
-   "ret_3m": -0.0919,
-   "ret_12m": -0.0802,
+   "price": 23.1,
+   "ret_1w": 0.0354,
+   "ret_1m": 0.1042,
+   "ret_3m": -0.0977,
+   "ret_12m": -0.0616,
    "range_52w": [
     19.98,
     28.1
    ],
-   "avg_vol": 50036238,
-   "pe": 11.8,
-   "div_yield": 5.0
+   "avg_vol": 44580300,
+   "pe": 12.4,
+   "div_yield": 4.81
   },
   {
    "ticker": "TAN",
    "class": "equity_etf",
    "group": "industry_thematic",
    "name": "Invesco Solar ETF",
-   "price": 40.2,
-   "ret_1w": -0.1102,
-   "ret_1m": -0.0394,
-   "ret_3m": -0.1939,
-   "ret_12m": -0.1756,
+   "price": 37.22,
+   "ret_1w": 0.0957,
+   "ret_1m": -0.0962,
+   "ret_3m": -0.2176,
+   "ret_12m": -0.2187,
    "range_52w": [
-    40.2,
+    33.97,
     73.93
    ],
-   "avg_vol": 2130933,
-   "pe": 19.3,
+   "avg_vol": 2381061,
+   "pe": 17.9,
    "div_yield": null
   },
   {
@@ -4247,52 +4247,52 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Target",
-   "price": 160.32,
-   "ret_1w": -0.0268,
-   "ret_1m": 0.0466,
-   "ret_3m": 0.0588,
-   "ret_12m": 0.8749,
+   "price": 170.99,
+   "ret_1w": 0.0311,
+   "ret_1m": 0.1342,
+   "ret_3m": 0.0703,
+   "ret_12m": 0.9367,
    "range_52w": [
-    80.87,
-    168.7
+    87.43,
+    176.06
    ],
-   "avg_vol": 3775571,
-   "pe": 16.8,
-   "div_yield": 2.87
+   "avg_vol": 4804742,
+   "pe": 15.9,
+   "div_yield": 2.71
   },
   {
    "ticker": "TJX",
    "class": "stock",
    "group": "large_cap_us",
    "name": "TJX Companies",
-   "price": 131.09,
-   "ret_1w": -0.0476,
-   "ret_1m": -0.1071,
-   "ret_3m": -0.1279,
-   "ret_12m": -0.0854,
+   "price": 138.75,
+   "ret_1w": -0.0062,
+   "ret_1m": -0.0152,
+   "ret_3m": 0.0398,
+   "ret_12m": -0.0701,
    "range_52w": [
     122.41,
     167.29
    ],
-   "avg_vol": 6061180,
-   "pe": 24.9,
-   "div_yield": 1.43
+   "avg_vol": 8394000,
+   "pe": 25.2,
+   "div_yield": 1.38
   },
   {
    "ticker": "TM",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Toyota (ADR)",
-   "price": 213.85,
-   "ret_1w": -0.0213,
-   "ret_1m": 0.0989,
-   "ret_3m": 0.136,
-   "ret_12m": 0.0746,
+   "price": 212.51,
+   "ret_1w": 0.0242,
+   "ret_1m": 0.0808,
+   "ret_3m": 0.0813,
+   "ret_12m": 0.0667,
    "range_52w": [
     166.5,
     248.29
    ],
-   "avg_vol": 336847,
+   "avg_vol": 391876,
    "pe": 9.7,
    "div_yield": 2.95
   },
@@ -4301,17 +4301,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Thermo Fisher Scientific",
-   "price": 691.33,
-   "ret_1w": -0.042,
-   "ret_1m": 0.0019,
-   "ret_3m": 0.1746,
-   "ret_12m": 0.2232,
+   "price": 687.9,
+   "ret_1w": 0.0274,
+   "ret_1m": -0.03,
+   "ret_3m": 0.1156,
+   "ret_12m": 0.1797,
    "range_52w": [
     437.57,
     721.63
    ],
-   "avg_vol": 2214438,
-   "pe": 36.9,
+   "avg_vol": 1910885,
+   "pe": 36.3,
    "div_yield": 0.27
   },
   {
@@ -4319,17 +4319,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Tesla",
-   "price": 379.74,
-   "ret_1w": 0.0045,
-   "ret_1m": 0.0705,
-   "ret_3m": 0.1273,
-   "ret_12m": -0.0714,
+   "price": 413.73,
+   "ret_1w": 0.1964,
+   "ret_1m": 0.0259,
+   "ret_3m": 0.1244,
+   "ret_12m": -0.0382,
    "range_52w": [
     298.32,
     489.88
    ],
-   "avg_vol": 38988519,
-   "pe": 426.7,
+   "avg_vol": 36266861,
+   "pe": 454.6,
    "div_yield": null
   },
   {
@@ -4337,71 +4337,71 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Taiwan Semiconductor (ADR)",
-   "price": 373.45,
-   "ret_1w": -0.039,
-   "ret_1m": -0.0949,
-   "ret_3m": -0.0942,
-   "ret_12m": 0.3383,
+   "price": 365.37,
+   "ret_1w": 0.1464,
+   "ret_1m": -0.1539,
+   "ret_3m": -0.1179,
+   "ret_12m": 0.2835,
    "range_52w": [
-    272.18,
+    274.8,
     485.8
    ],
-   "avg_vol": 14710409,
-   "pe": 25.8,
-   "div_yield": 0.95
+   "avg_vol": 19218361,
+   "pe": 23.7,
+   "div_yield": 1.03
   },
   {
    "ticker": "TTE",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "TotalEnergies (ADR)",
-   "price": 89.94,
-   "ret_1w": 0.022,
-   "ret_1m": -0.0153,
-   "ret_3m": 0.0191,
-   "ret_12m": 0.4365,
+   "price": 86.15,
+   "ret_1w": 0.0112,
+   "ret_1m": -0.0838,
+   "ret_3m": -0.013,
+   "ret_12m": 0.363,
    "range_52w": [
-    61.13,
+    61.35,
     95.33
    ],
-   "avg_vol": 1517238,
-   "pe": 9.1,
-   "div_yield": 4.38
+   "avg_vol": 1226180,
+   "pe": 8.6,
+   "div_yield": 4.57
   },
   {
    "ticker": "TXN",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Texas Instruments",
-   "price": 294.21,
-   "ret_1w": -0.0051,
-   "ret_1m": 0.0693,
-   "ret_3m": 0.086,
-   "ret_12m": 0.9396,
+   "price": 284.44,
+   "ret_1w": 0.0784,
+   "ret_1m": -0.0866,
+   "ret_3m": 0.0955,
+   "ret_12m": 0.7283,
    "range_52w": [
-    150.06,
+    164.57,
     328.98
    ],
-   "avg_vol": 9222090,
-   "pe": 39.4,
-   "div_yield": 2.0
+   "avg_vol": 9665357,
+   "pe": 36.9,
+   "div_yield": 2.14
   },
   {
    "ticker": "UBER",
    "class": "stock",
    "group": "stock_high_dispersion",
    "name": "Uber",
-   "price": 69.99,
-   "ret_1w": -0.0166,
-   "ret_1m": -0.0051,
-   "ret_3m": -0.0626,
-   "ret_12m": -0.2401,
+   "price": 65.84,
+   "ret_1w": 0.0373,
+   "ret_1m": 0.0015,
+   "ret_3m": -0.1297,
+   "ret_12m": -0.2395,
    "range_52w": [
-    65.25,
+    63.47,
     92.57
    ],
-   "avg_vol": 18629342,
-   "pe": 40.9,
+   "avg_vol": 19324366,
+   "pe": 38.7,
    "div_yield": null
   },
   {
@@ -4409,52 +4409,52 @@
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "UBS Group",
-   "price": 47.61,
-   "ret_1w": -0.0276,
-   "ret_1m": -0.0015,
-   "ret_3m": -0.1012,
-   "ret_12m": 0.2768,
+   "price": 45.6,
+   "ret_1w": 0.0526,
+   "ret_1m": -0.0526,
+   "ret_3m": -0.1816,
+   "ret_12m": 0.2156,
    "range_52w": [
     35.49,
     55.72
    ],
-   "avg_vol": 1942547,
-   "pe": 15.9,
-   "div_yield": 2.28
+   "avg_vol": 1970038,
+   "pe": 15.0,
+   "div_yield": 2.41
   },
   {
    "ticker": "UL",
    "class": "stock",
    "group": "stock_non_us_adr",
    "name": "Unilever (ADR)",
-   "price": 66.81,
-   "ret_1w": 0.011,
-   "ret_1m": 0.0179,
-   "ret_3m": 0.0856,
-   "ret_12m": 0.0361,
+   "price": 65.27,
+   "ret_1w": 0.0227,
+   "ret_1m": 0.0251,
+   "ret_3m": 0.0145,
+   "ret_12m": -0.0069,
    "range_52w": [
     54.03,
     72.14
    ],
-   "avg_vol": 4119442,
-   "pe": 13.4,
-   "div_yield": 3.15
+   "avg_vol": 3802814,
+   "pe": 13.2,
+   "div_yield": 3.2
   },
   {
    "ticker": "UNG",
    "class": "commodity",
    "group": "commodity",
    "name": "United States Natural Gas Fund LP",
-   "price": 9.82,
-   "ret_1w": -0.0258,
-   "ret_1m": -0.0788,
-   "ret_3m": -0.0277,
-   "ret_12m": -0.3045,
+   "price": 9.52,
+   "ret_1w": -0.0985,
+   "ret_1m": 0.037,
+   "ret_3m": -0.0968,
+   "ret_12m": -0.3741,
    "range_52w": [
     9.0,
     16.9
    ],
-   "avg_vol": 21853076,
+   "avg_vol": 20353990,
    "pe": null,
    "div_yield": null
   },
@@ -4463,53 +4463,53 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "UnitedHealth Group",
-   "price": 412.02,
-   "ret_1w": 0.0362,
-   "ret_1m": 0.0264,
-   "ret_3m": 0.0524,
-   "ret_12m": 0.3197,
+   "price": 355.13,
+   "ret_1w": 0.045,
+   "ret_1m": -0.1357,
+   "ret_3m": -0.0824,
+   "ret_12m": 0.128,
    "range_52w": [
     255.97,
     433.68
    ],
-   "avg_vol": 4903628,
-   "pe": 23.3,
-   "div_yield": 2.28
+   "avg_vol": 7541909,
+   "pe": 20.3,
+   "div_yield": 2.61
   },
   {
    "ticker": "UNP",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Union Pacific",
-   "price": 303.71,
-   "ret_1w": 0.0226,
-   "ret_1m": 0.0508,
-   "ret_3m": 0.0214,
-   "ret_12m": 0.4032,
+   "price": 299.06,
+   "ret_1w": 0.041,
+   "ret_1m": -0.0095,
+   "ret_3m": -0.0054,
+   "ret_12m": 0.3199,
    "range_52w": [
-    216.26,
+    218.38,
     309.19
    ],
-   "avg_vol": 2830566,
-   "pe": 23.6,
-   "div_yield": 1.88
+   "avg_vol": 3103461,
+   "pe": 23.3,
+   "div_yield": 1.9
   },
   {
    "ticker": "URTH",
    "class": "equity_etf",
    "group": "global",
    "name": "iShares MSCI World ETF",
-   "price": 200.86,
-   "ret_1w": -0.0193,
-   "ret_1m": -0.0266,
-   "ret_3m": -0.0378,
-   "ret_12m": 0.1244,
+   "price": 198.25,
+   "ret_1w": 0.0577,
+   "ret_1m": -0.0467,
+   "ret_3m": -0.0506,
+   "ret_12m": 0.0885,
    "range_52w": [
     173.78,
     211.51
    ],
-   "avg_vol": 1072661,
-   "pe": 21.4,
+   "avg_vol": 1189138,
+   "pe": 21.2,
    "div_yield": 1.39
   },
   {
@@ -4517,34 +4517,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "U.S. Bancorp",
-   "price": 60.43,
-   "ret_1w": -0.0085,
-   "ret_1m": 0.0289,
-   "ret_3m": -0.0586,
-   "ret_12m": 0.3801,
+   "price": 58.68,
+   "ret_1w": 0.0469,
+   "ret_1m": -0.0323,
+   "ret_3m": -0.0382,
+   "ret_12m": 0.2333,
    "range_52w": [
-    43.79,
+    47.58,
     64.81
    ],
-   "avg_vol": 6406480,
-   "pe": 11.9,
-   "div_yield": 3.54
+   "avg_vol": 6600790,
+   "pe": 11.4,
+   "div_yield": 3.68
   },
   {
    "ticker": "USFR",
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "WisdomTree Floating Rate Treasury Fund",
-   "price": 50.5,
-   "ret_1w": 0.001,
-   "ret_1m": 0.0038,
-   "ret_3m": 0.0105,
-   "ret_12m": 0.0407,
+   "price": 50.4,
+   "ret_1w": 0.0009,
+   "ret_1m": 0.0035,
+   "ret_3m": 0.0102,
+   "ret_12m": 0.0403,
    "range_52w": [
-    48.53,
-    50.5
+    48.45,
+    50.4
    ],
-   "avg_vol": 6673504,
+   "avg_vol": 7804995,
    "pe": null,
    "div_yield": 3.71
   },
@@ -4553,17 +4553,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "iShares MSCI USA Min Vol Factor ETF",
-   "price": 103.27,
-   "ret_1w": 0.003,
-   "ret_1m": 0.0198,
-   "ret_3m": 0.0307,
-   "ret_12m": 0.1183,
+   "price": 102.23,
+   "ret_1w": 0.041,
+   "ret_1m": -0.0087,
+   "ret_3m": 0.0103,
+   "ret_12m": 0.0971,
    "range_52w": [
     90.54,
     104.5
    ],
-   "avg_vol": 2349019,
-   "pe": 22.2,
+   "avg_vol": 2728400,
+   "pe": 21.9,
    "div_yield": 1.37
   },
   {
@@ -4571,17 +4571,17 @@
    "class": "commodity",
    "group": "commodity",
    "name": "United States Oil Fund LP",
-   "price": 140.03,
-   "ret_1w": -0.0184,
-   "ret_1m": -0.1343,
-   "ret_3m": 0.0717,
-   "ret_12m": 0.964,
+   "price": 137.47,
+   "ret_1w": -0.0155,
+   "ret_1m": -0.1827,
+   "ret_3m": 0.0282,
+   "ret_12m": 0.9346,
    "range_52w": [
     66.17,
     169.53
    ],
-   "avg_vol": 5279209,
-   "pe": null,
+   "avg_vol": 4422257,
+   "pe": 41.6,
    "div_yield": null
   },
   {
@@ -4589,17 +4589,17 @@
    "class": "equity_etf",
    "group": "real_estate",
    "name": "iShares Core U.S. REIT ETF",
-   "price": 65.48,
-   "ret_1w": -0.0104,
-   "ret_1m": 0.0521,
-   "ret_3m": -0.0104,
-   "ret_12m": 0.1724,
+   "price": 64.81,
+   "ret_1w": 0.0263,
+   "ret_1m": 0.015,
+   "ret_3m": -0.0052,
+   "ret_12m": 0.1425,
    "range_52w": [
-    55.42,
+    55.55,
     69.31
    ],
-   "avg_vol": 879809,
-   "pe": 28.7,
+   "avg_vol": 1020490,
+   "pe": 28.4,
    "div_yield": 2.75
   },
   {
@@ -4607,16 +4607,16 @@
    "class": "commodity",
    "group": "commodity",
    "name": "Roundhill Uranium ETF",
-   "price": 26.42,
-   "ret_1w": -0.0492,
-   "ret_1m": -0.0476,
-   "ret_3m": -0.0777,
-   "ret_12m": -0.0306,
+   "price": 26.67,
+   "ret_1w": 0.0498,
+   "ret_1m": -0.0715,
+   "ret_3m": -0.1082,
+   "ret_12m": -0.0154,
    "range_52w": [
-    26.26,
+    25.4,
     36.75
    ],
-   "avg_vol": 2742,
+   "avg_vol": 3728,
    "pe": null,
    "div_yield": 1.55
   },
@@ -4625,17 +4625,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Visa",
-   "price": 426.46,
-   "ret_1w": 0.0121,
-   "ret_1m": 0.0612,
-   "ret_3m": 0.173,
-   "ret_12m": 0.3195,
+   "price": 428.75,
+   "ret_1w": 0.0669,
+   "ret_1m": 0.0463,
+   "ret_3m": 0.1323,
+   "ret_12m": 0.3079,
    "range_52w": [
     293.82,
     435.76
    ],
-   "avg_vol": 6995171,
-   "pe": 34.6,
+   "avg_vol": 7475909,
+   "pe": 34.8,
    "div_yield": 0.73
   },
   {
@@ -4643,16 +4643,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard 0-3 Month Treasury Bill ETF",
-   "price": 75.64,
-   "ret_1w": 0.0005,
-   "ret_1m": 0.003,
-   "ret_3m": 0.0093,
-   "ret_12m": 0.0374,
+   "price": 75.77,
+   "ret_1w": 0.0011,
+   "ret_1m": 0.0034,
+   "ret_3m": 0.0098,
+   "ret_12m": 0.0375,
    "range_52w": [
-    72.92,
-    75.64
+    73.03,
+    75.77
    ],
-   "avg_vol": 3318647,
+   "avg_vol": 4479647,
    "pe": null,
    "div_yield": 3.5
   },
@@ -4661,16 +4661,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Intermediate-Term Corporate Bond ETF",
-   "price": 78.68,
-   "ret_1w": -0.0143,
-   "ret_1m": 0.0003,
-   "ret_3m": -0.0168,
-   "ret_12m": -0.0113,
+   "price": 79.5,
+   "ret_1w": 0.0024,
+   "ret_1m": 0.0043,
+   "ret_3m": -0.0068,
+   "ret_12m": -0.0093,
    "range_52w": [
     77.63,
     81.64
    ],
-   "avg_vol": 11057161,
+   "avg_vol": 11890395,
    "pe": null,
    "div_yield": 5.01
   },
@@ -4679,16 +4679,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Long-Term Corporate Bond ETF",
-   "price": 69.14,
-   "ret_1w": -0.0263,
-   "ret_1m": -0.0043,
-   "ret_3m": -0.0175,
-   "ret_12m": -0.0418,
+   "price": 70.23,
+   "ret_1w": 0.0044,
+   "ret_1m": -0.0008,
+   "ret_3m": -0.0122,
+   "ret_12m": -0.0355,
    "range_52w": [
     67.78,
     74.2
    ],
-   "avg_vol": 5406209,
+   "avg_vol": 6127933,
    "pe": null,
    "div_yield": 5.84
   },
@@ -4697,16 +4697,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Intermediate-Term Treasury ETF",
-   "price": 57.02,
-   "ret_1w": -0.012,
-   "ret_1m": 0.0015,
-   "ret_3m": -0.0135,
-   "ret_12m": -0.0123,
+   "price": 57.62,
+   "ret_1w": -0.0009,
+   "ret_1m": 0.0056,
+   "ret_3m": 0.0002,
+   "ret_12m": -0.0059,
    "range_52w": [
     56.28,
     58.96
    ],
-   "avg_vol": 5891709,
+   "avg_vol": 6347738,
    "pe": null,
    "div_yield": 3.97
   },
@@ -4715,16 +4715,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Long-Term Treasury ETF",
-   "price": 51.06,
-   "ret_1w": -0.0291,
-   "ret_1m": -0.0024,
-   "ret_3m": -0.0159,
-   "ret_12m": -0.0575,
+   "price": 52.32,
+   "ret_1w": 0.0011,
+   "ret_1m": 0.0048,
+   "ret_3m": -0.0003,
+   "ret_12m": -0.0343,
    "range_52w": [
     49.48,
     55.84
    ],
-   "avg_vol": 3402552,
+   "avg_vol": 3115428,
    "pe": null,
    "div_yield": 4.81
   },
@@ -4733,16 +4733,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Short-Term Treasury ETF",
-   "price": 57.6,
-   "ret_1w": -0.004,
-   "ret_1m": 0.0017,
-   "ret_3m": -0.0002,
-   "ret_12m": 0.0179,
+   "price": 57.8,
+   "ret_1w": -0.001,
+   "ret_1m": 0.0024,
+   "ret_3m": 0.0049,
+   "ret_12m": 0.019,
    "range_52w": [
-    56.58,
+    56.69,
     57.89
    ],
-   "avg_vol": 5312866,
+   "avg_vol": 5482285,
    "pe": null,
    "div_yield": 3.76
   },
@@ -4751,17 +4751,17 @@
    "class": "equity_etf",
    "group": "factor",
    "name": "iShares MSCI USA Value Factor ETF",
-   "price": 184.89,
-   "ret_1w": -0.0121,
-   "ret_1m": -0.0383,
-   "ret_3m": -0.0738,
-   "ret_12m": 0.4669,
+   "price": 182.44,
+   "ret_1w": 0.0695,
+   "ret_1m": -0.0774,
+   "ret_3m": -0.0905,
+   "ret_12m": 0.3949,
    "range_52w": [
-    122.38,
+    130.79,
     204.54
    ],
-   "avg_vol": 688957,
-   "pe": 14.8,
+   "avg_vol": 521119,
+   "pe": 14.6,
    "div_yield": 1.59
   },
   {
@@ -4769,17 +4769,17 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Vertex Pharmaceuticals",
-   "price": 537.79,
-   "ret_1w": -0.0237,
-   "ret_1m": 0.0761,
-   "ret_3m": 0.0182,
-   "ret_12m": 0.2391,
+   "price": 517.73,
+   "ret_1w": 0.0053,
+   "ret_1m": -0.0412,
+   "ret_3m": -0.0492,
+   "ret_12m": 0.2165,
    "range_52w": [
-    421.03,
-    558.88
+    423.24,
+    564.12
    ],
-   "avg_vol": 1531461,
-   "pe": 34.6,
+   "avg_vol": 1706995,
+   "pe": 33.3,
    "div_yield": null
   },
   {
@@ -4787,16 +4787,16 @@
    "class": "crypto",
    "group": "crypto",
    "name": "VanEck Solana ETF",
-   "price": 9.3,
-   "ret_1w": -0.1745,
-   "ret_1m": -0.3085,
-   "ret_3m": -0.0657,
-   "ret_12m": -0.427,
+   "price": 9.22,
+   "ret_1w": 0.0511,
+   "ret_1m": -0.2896,
+   "ret_3m": -0.3121,
+   "ret_12m": -0.4066,
    "range_52w": [
     8.12,
     18.52
    ],
-   "avg_vol": 23423,
+   "avg_vol": 41080,
    "pe": null,
    "div_yield": null
   },
@@ -4805,16 +4805,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Total Inflation-Protected Securities ETF",
-   "price": 72.66,
-   "ret_1w": -0.0136,
-   "ret_1m": -0.0074,
-   "ret_3m": -0.021,
-   "ret_12m": -0.0153,
+   "price": 73.43,
+   "ret_1w": -0.0005,
+   "ret_1m": -0.0056,
+   "ret_3m": -0.0089,
+   "ret_12m": -0.0055,
    "range_52w": [
     72.1,
     75.07
    ],
-   "avg_vol": 84776,
+   "avg_vol": 81776,
    "pe": null,
    "div_yield": 3.74
   },
@@ -4823,16 +4823,16 @@
    "class": "fixed_income",
    "group": "fixed_income",
    "name": "Vanguard Emerging Markets Government Bond ETF",
-   "price": 63.03,
-   "ret_1w": -0.0181,
-   "ret_1m": -0.0048,
-   "ret_3m": -0.0279,
-   "ret_12m": -0.0098,
+   "price": 63.16,
+   "ret_1w": 0.0101,
+   "ret_1m": -0.0092,
+   "ret_3m": -0.0275,
+   "ret_12m": -0.0103,
    "range_52w": [
     62.38,
     65.81
    ],
-   "avg_vol": 569795,
+   "avg_vol": 629795,
    "pe": null,
    "div_yield": 6.07
   },
@@ -4841,34 +4841,34 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Verizon",
-   "price": 46.34,
-   "ret_1w": 0.0061,
-   "ret_1m": 0.0346,
-   "ret_3m": -0.0305,
-   "ret_12m": 0.2052,
+   "price": 47.25,
+   "ret_1w": 0.0166,
+   "ret_1m": 0.0822,
+   "ret_3m": -0.0407,
+   "ret_12m": 0.237,
    "range_52w": [
     37.12,
     50.66
    ],
-   "avg_vol": 25672609,
-   "pe": 11.8,
-   "div_yield": 6.1
+   "avg_vol": 21638780,
+   "pe": 12.0,
+   "div_yield": 5.99
   },
   {
    "ticker": "WEAT",
    "class": "commodity",
    "group": "commodity",
    "name": "Teucrium Wheat Fund",
-   "price": 21.62,
-   "ret_1w": -0.0014,
-   "ret_1m": -0.0992,
-   "ret_3m": -0.1251,
-   "ret_12m": -0.0014,
+   "price": 21.39,
+   "ret_1w": -0.0023,
+   "ret_1m": -0.0352,
+   "ret_3m": -0.2309,
+   "ret_12m": 0.0313,
    "range_52w": [
     19.88,
     28.0
    ],
-   "avg_vol": 440242,
+   "avg_vol": 342680,
    "pe": null,
    "div_yield": null
   },
@@ -4877,392 +4877,392 @@
    "class": "stock",
    "group": "large_cap_us",
    "name": "Wells Fargo",
-   "price": 84.84,
-   "ret_1w": -0.0076,
-   "ret_1m": 0.0176,
-   "ret_3m": -0.0235,
-   "ret_12m": 0.0399,
+   "price": 81.39,
+   "ret_1w": 0.0352,
+   "ret_1m": -0.0346,
+   "ret_3m": -0.0523,
+   "ret_12m": -0.0255,
    "range_52w": [
     72.57,
     94.27
    ],
-   "avg_vol": 12304847,
-   "pe": 12.1,
-   "div_yield": 2.32
+   "avg_vol": 11990957,
+   "pe": 11.5,
+   "div_yield": 2.46
   },
   {
    "ticker": "WMT",
    "class": "stock",
    "group": "large_cap_us",
    "name": "Walmart",
-   "price": 128.41,
-   "ret_1w": 0.0219,
-   "ret_1m": 0.0808,
-   "ret_3m": 0.1173,
-   "ret_12m": 0.2578,
+   "price": 130.03,
+   "ret_1w": 0.0163,
+   "ret_1m": 0.0724,
+   "ret_3m": 0.2399,
+   "ret_12m": 0.1757,
    "range_52w": [
-    99.77,
+    102.63,
     133.88
    ],
-   "avg_vol": 21624328,
-   "pe": 46.4,
-   "div_yield": 0.77
+   "avg_vol": 25662047,
+   "pe": 49.3,
+   "div_yield": 0.76
   },
   {
    "ticker": "XOM",
    "class": "stock",
    "group": "large_cap_us",
    "name": "ExxonMobil",
-   "price": 166.87,
-   "ret_1w": 0.0194,
-   "ret_1m": -0.0618,
-   "ret_3m": 0.0143,
-   "ret_12m": 0.4556,
+   "price": 161.5,
+   "ret_1w": 0.0094,
+   "ret_1m": -0.1133,
+   "ret_3m": 0.0098,
+   "ret_12m": 0.4214,
    "range_52w": [
-    111.55,
+    111.72,
     186.08
    ],
-   "avg_vol": 14186361,
-   "pe": 17.5,
-   "div_yield": 2.51
+   "avg_vol": 15912595,
+   "pe": 16.4,
+   "div_yield": 2.65
   },
   {
    "ticker": "XRPR",
    "class": "crypto",
    "group": "crypto",
    "name": "REX-Osprey XRP ETF",
-   "price": 7.78,
-   "ret_1w": -0.1258,
-   "ret_1m": -0.2661,
-   "ret_3m": -0.0489,
-   "ret_12m": -0.5592,
+   "price": 7.56,
+   "ret_1w": 0.0464,
+   "ret_1m": -0.2731,
+   "ret_3m": -0.3316,
+   "ret_12m": -0.5459,
    "range_52w": [
-    7.78,
+    7.22,
     19.1
    ],
-   "avg_vol": 27928,
+   "avg_vol": 19990,
    "pe": null,
    "div_yield": null
   }
  ],
  "news": [
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "BBC World",
    "cat": "geopolitica",
-   "title": "Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex CEO",
-   "summary": "A number of tech figures have backed an effort asking the AI chip giant to give Jensen Huang his job back.",
-   "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss"
+   "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+   "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
+   "source": "BBC World",
+   "cat": "geopolitica",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC World",
+   "cat": "geopolitica",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC World",
+   "cat": "geopolitica",
+   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+   "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC World",
+   "cat": "geopolitica",
+   "title": "Anthropic says it has found potential flaws in encryption technology",
+   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC World",
+   "cat": "geopolitica",
+   "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+   "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
    "source": "BBC Business",
    "cat": "economia",
-   "title": "Aged 16-24 and looking for work? Use our look-up to find out which areas have the most jobs",
-   "summary": "How many jobs are there where you live and in which sectors are you most likely to find an opening?",
-   "url": "https://www.bbc.co.uk/news/articles/cw3djdjk5d7ko?at_medium=RSS&at_campaign=rss"
+   "title": "How Nvidia became a money-making machine worth trillions",
+   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "BBC Business",
    "cat": "economia",
-   "title": "We couldn't afford a house alone, so we bought one with strangers",
-   "summary": "People who can't afford to get on the housing ladder are buying homes with people they don't know.",
-   "url": "https://www.bbc.co.uk/news/articles/c5742lwdyzglo?at_medium=RSS&at_campaign=rss"
+   "title": "Thames Water's lenders submit last ditch rescue plan",
+   "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+   "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
+   "source": "BBC Business",
+   "cat": "economia",
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC Business",
+   "cat": "economia",
+   "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+   "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+   "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "BBC Business",
+   "cat": "economia",
+   "title": "US issues rare warning over risks of doing business in China",
+   "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-01",
    "source": "Guardian World",
    "cat": "geopolitica",
-   "title": "Five EU states announce plans for immigration ‘return hubs’ in Rwanda",
-   "summary": "Germany, Austria, Netherlands, Denmark and Greece likely to face challenges to policy criticised as ‘grave moral failing’ Five EU member states have announced plans to set up an offshore centre in Rwanda for people with ",
-   "url": "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda"
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its di",
+   "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
+   "source": "Guardian Economy",
+   "cat": "economia",
+   "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+   "summary": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding, acc",
+   "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank"
+  },
+  {
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "Gunfire erupts in occupied West Bank settler attack",
-   "summary": "Israeli settlers opened fire in the village of al Duyuk near Jericho killing one woman and injuring several others.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/17/gunfire-erupts-in-occupied-west-bank-settler-attack?traffic_source=rss"
+   "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
+   "summary": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland.",
+   "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field",
-   "summary": "Iran reports tanker mine strikes as a drone alert in Iraq and the arrival of a US aircraft carrier raise tensions.",
-   "url": "https://www.aljazeera.com/news/2026/11/17/tankers-hit-in-strait-of-hormuz-as-drone-raises-alarm-at-iraq-gas-field?traffic_source=rss"
+   "title": "HIV infections rise in several countries as prevention funding falls",
+   "summary": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "US moves to block China’s remote access to AI chips amid Nvidia scandal",
-   "summary": "The Trump administration introduces export licence requirement for Malaysia, Thailand, Indonesia, Singapore and Brazil.",
-   "url": "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal?traffic_source=rss"
+   "title": "Why is Estonia closing all border crossings with Russia?",
+   "summary": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "Yemeni army reports 661 attacks on Houthis as group advances towards Aden",
-   "summary": "Yemen's army reports 173 Houthi fighters killed or wounded as government forces reposition to defend Aden.",
-   "url": "https://www.aljazeera.com/news/2026/11/17/yemen-army-reports-661-attacks-on-houthis-amid-houthi-push-towards-aden?traffic_source=rss"
+   "title": "Palestine solidarity on display in Turkish football",
+   "summary": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "Irish court jails man for life over Dublin knife attack that sparked riots",
-   "summary": "Three children and a woman were injured in the attack outside a central Dublin school in 2023.",
-   "url": "https://www.aljazeera.com/news/2026/11/17/irish-court-jails-man-for-life-over-dublin-knife-attack-that-sparked-riots?traffic_source=rss"
+   "title": "Israeli settlers target churches in attacks on Palestinian villages",
+   "summary": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Al Jazeera",
    "cat": "geopolitica",
-   "title": "EU countries announce migrant deportation centre in Rwanda",
-   "summary": "Germany, Austria, the Netherlands, Denmark and Greece have announced that Rwanda will be used as a deportation centre.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/17/eu-countries-announce-migrant-deportation-centre-in-rwanda?traffic_source=rss"
+   "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+   "summary": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "CNBC Economy",
    "cat": "economia",
-   "title": "Analysis: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-   "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates.",
-   "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html"
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
+   "source": "CNBC Economy",
+   "cat": "economia",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+  },
+  {
+   "date": "2026-12-01",
+   "source": "CNBC Economy",
+   "cat": "economia",
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+  },
+  {
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "NextNRG earnings missed by $0.88, revenue fell short of estimates",
+   "title": "Casey’s General Stores stock price target cut to $825 by BofA on CEFCO remodels",
    "summary": "",
-   "url": "https://www.investing.com/news/earnings/nextnrg-earnings-missed-by-088-revenue-fell-short-of-estimates-5031585"
+   "url": "https://www.investing.com/news/analyst-ratings/caseys-general-stores-stock-price-target-cut-to-825-by-bofa-on-cefco-remodels-93CH-5057879"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "Why is Advantest stock sliding today?",
+   "title": "Rubrik stock Buy rating reiterated by BTIG after solid FQ3 results",
    "summary": "",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-advantest-stock-sliding-today-93CH-5031584"
+   "url": "https://www.investing.com/news/analyst-ratings/rubrik-stock-buy-rating-reiterated-by-btig-after-solid-fq3-results-93CH-5057878"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "EMVision at Bell Potter Healthcare Conference: stroke scan push widens",
+   "title": "Oklo stock price target cut to $40 from $80 by BofA on project delay",
    "summary": "",
-   "url": "https://www.investing.com/news/transcripts/emvision-at-bell-potter-healthcare-conference-stroke-scan-push-widens-93CH-5031583"
+   "url": "https://www.investing.com/news/analyst-ratings/oklo-stock-price-target-cut-to-40-from-80-by-bofa-on-project-delay-93CH-5057877"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "Asia stocks slide as U.S. tightens AI chip curbs ahead of Nvidia results",
+   "title": "Standard Nuclear stock price target cut to $14 by BofA Securities",
    "summary": "",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-slide-as-us-tightens-ai-chip-curbs-ahead-of-nvidia-results-5031571"
+   "url": "https://www.investing.com/news/analyst-ratings/standard-nuclear-stock-price-target-cut-to-14-by-bofa-securities-93CH-5057876"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "Retailer David Jones owes at least $300 million to creditors, administrators say",
+   "title": "Earnings call transcript: Fairvest lifts FY2026 payouts as balance sheet strengthens",
    "summary": "",
-   "url": "https://www.investing.com/news/economy-news/retailer-david-jones-owes-at-least-300-million-to-creditors-administrators-say-5031570"
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-fairvest-lifts-fy2026-payouts-as-balance-sheet-strengthens-93CH-5057873"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Investing.com",
    "cat": "mercati",
-   "title": "How Trump and Xi went from tariff war to trade truce",
+   "title": "Riskified director Erez Shachar sells $516,440 in company stock",
    "summary": "",
-   "url": "https://www.investing.com/news/stock-market-news/how-trump-and-xi-went-from-tariff-war-to-trade-truce-5031569"
+   "url": "https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-516440-in-company-stock-93CH-5057872"
   },
   {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "What's dragging down the S&P 500? Apple in focus",
+   "date": "2026-12-01",
+   "source": "ECB press",
+   "cat": "banche centrali",
+   "title": "Piero Cipollone: Interview with The Banker",
    "summary": "",
-   "url": ""
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Eli Lilly is trouncing Nvidia — and the weight-loss drug trade is beating AI again",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Gene Munster Says Nvidia Could Be the Next Apple if Investors ‘Sleep Well at Night’",
+   "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "David Tepper’s Appaloosa Goes Big on SpaceX, While Slashing Alphabet Stake",
+   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Bill Ackman Adds More To Netflix In Q3; Exits Hertz, Cuts Microsoft",
+   "title": "Analysis-US investors seek protection from market falls as tech risks multiply​",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Learn Why The Bull Case For IBM Stock Could Change Following Quantum Computing Expansion",
+   "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Daniel Loeb’s Third Point Returned to Nvidia Stock Just Before Its Fall",
+   "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "A Third Outage Strikes, This Time at Chase, Big Banks. The Stocks Are Falling.",
+   "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Nvidia is not considering rehiring Jensen Huang, and Amazon's data center gets bought",
+   "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Nvidia stock valuation looks 'draconian,' even without Jensen Huang: Analyst",
+   "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "The cost of ousting a founder: Is the 'bank of Nvidia' at risk?",
+   "title": "Stocks to Watch: Anthropic, Nvidia, Rubrik",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Nvidia to report Q3 earnings amid Huang scandal",
+   "title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
    "summary": "",
    "url": ""
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-12-01",
    "source": "Yahoo",
    "cat": "mercati",
-   "title": "Delta CEO: Most airlines touting Starlink “haven’t even started yet”",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Boeing (BA) ULA Rocket Failure Halts Deployment Of 40 Broadband Satellites",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Your $300,000 in XLY Holds $125,585 in Amazon and Tesla Alone",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "JPMorgan and DBS customers can now move tokenized dollars after hours",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Much-Anticipated Nvidia Earnings, Anthropic IPO: SLS, BABA, JPM, OMER In Focus",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Why Are US Banks Reporting Outages? JPMorgan Rules Out Cyberattack, Blames Software Bug",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "What to Know About the Banking Service Outages Impacting Thousands of Customers",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Nvidia board needs 'some heavyweights,' ex-Medtronic CEO Bill George says",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "What ExxonMobil Stock's Guyana Expansion Means For Shareholders",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Sector Update: Energy Stocks Retreat Late Afternoon",
-   "summary": "",
-   "url": ""
-  },
-  {
-   "date": "2026-11-17",
-   "source": "Yahoo",
-   "cat": "mercati",
-   "title": "Could Occidental Petroleum Be The Value Stock For Your Portfolio?",
+   "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
    "summary": "",
    "url": ""
   }

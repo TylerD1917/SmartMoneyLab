@@ -1,0 +1,23 @@
+{
+ "rationale": "Manteniamo invariato il portafoglio confermando la strategia barbell. Nonostante Jensen Huang sia ancora CEO, l'indagine del Congresso su Nvidia per spionaggio cinese e i crescenti attriti USA-Cina validano la nostra scelta del periodo scorso di escludere il titolo in via definitiva, preferendo AVGO e MSFT per l'esposizione AI. I crescenti rischi geopolitici (spese militari UK record, chiusura confini Estonia-Russia, tensioni in Medio Oriente) supportano la persistenza dei nostri asset difensivi come LMT, BRK-B e GLD. LLY continua a garantire solida performance nell'healthcare. Essendo i pesi attuali perfettamente allineati ai target strategici, evitiamo trading non necessario per minimizzare i costi.",
+ "orders": [],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-01",
+ "model": "gemini"
+}

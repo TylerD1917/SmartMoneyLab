@@ -1,0 +1,23 @@
+{
+ "rationale": "Confermo senza cambi la strategia di lungo periodo: qualità e valore, ampia liquidità remunerata e copertura selettiva. Il Treasury decennale al 4,92% resta elevato, mentre il forte rimbalzo settimanale e il VIX ancora sopra 20 non giustificano inseguire il mercato. USFR mantiene rendimento e stabilità; BRK-B, IWD, CB e ACN restano il nucleo di qualità, SHEL beneficia del contesto energetico e GOOGL conserva valutazione interessante. Mantengo il modesto short TSLA come copertura contro valutazioni estreme. Pesi vicini agli obiettivi e nessuna tesi invalidata: evito costi e turnover inutili.",
+ "orders": [],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-01",
+ "model": "gpt"
+}
