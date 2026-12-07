@@ -59,13 +59,35 @@ def fetch_apewisdom(pages=2):
                 "mentions_24h_ago": (int(r["mentions_24h_ago"]) if r.get("mentions_24h_ago") else None)}
     return out
 
-def fetch_tradestie():
+def fetch_tradestie(day=None):
+    """Sentiment Tradestie di UNA giornata. Senza `date` l'API restituisce la giornata in
+    corso, che a mezzanotte UTC e' quasi vuota: il 1° dicembre 2026 il ribilancio e' girato
+    poco dopo la mezzanotte e ha visto una manciata di commenti, quindi solo 2 titoli
+    eleggibili invece di 5. Per questo si chiede sempre una giornata gia' chiusa."""
     import urllib.request
-    req = urllib.request.Request("https://tradestie.com/api/v1/apps/reddit",
-                                 headers={"User-Agent": "Mozilla/5.0 smartmoneylab-lab/1.0"})
+    url = "https://tradestie.com/api/v1/apps/reddit" + (f"?date={day}" if day else "")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 smartmoneylab-lab/1.0"})
     data = json.load(urllib.request.urlopen(req, timeout=30))
     return {r["ticker"]: {"sentiment_score": float(r.get("sentiment_score") or 0),
             "no_of_comments": int(r.get("no_of_comments") or 0), "sentiment": r.get("sentiment", "")} for r in data}
+
+
+def fetch_tradestie_giorni(oggi, giorni):
+    """Sentiment delle `giorni` giornate chiuse prima di `oggi`, aggregato: commenti sommati,
+    sentiment medio pesato per i commenti. Con giorni=1 e' la sola giornata di ieri."""
+    acc = {}
+    for k in range(1, giorni + 1):
+        day = (dt.date.fromisoformat(oggi) - dt.timedelta(days=k)).isoformat()
+        try:
+            d = fetch_tradestie(day)
+        except Exception as e:
+            print(f"[tradestie] {day} non disponibile: {e}"); continue
+        for tk, v in d.items():
+            a = acc.setdefault(tk, {"w": 0.0, "n": 0})
+            n = max(v["no_of_comments"], 1)
+            a["w"] += v["sentiment_score"] * n; a["n"] += n
+    return {tk: {"sentiment_score": a["w"] / a["n"], "no_of_comments": a["n"],
+                 "sentiment": "Bullish" if a["w"] > 0 else "Bearish"} for tk, a in acc.items()}
 
 # ---------------------------------------------------------------- COMMENTO KIMI
 def kimi_comment(month_closed, port_ret, bench_ret, kept, added, removed):
@@ -190,13 +212,28 @@ def main():
     prev_tickers = [h["ticker"] for h in prev_holdings]
     commento = prev.get("commento")                    # si aggiorna solo al ribilancio
 
-    is_rebalance = (not prev_holdings) or (last_month != ym)
+    # REBALANCE_NOW=1 forza un ribilancio fuori calendario (es. per rifare una selezione
+    # uscita incompleta). Lo storico tiene entrambe le squadre del mese, ognuna con le
+    # sue date e i suoi prezzi base, quindi la curva resta ricostruibile.
+    forzato = os.environ.get("REBALANCE_NOW") == "1"
+    is_rebalance = (not prev_holdings) or (last_month != ym) or forzato
 
     ranking = None; snap = prev_snap
     new_tickers = [h["ticker"] for h in prev_holdings]
     if is_rebalance:
-        ape, trad = (DRY_APE, DRY_TRAD) if args.dry_run else (fetch_apewisdom(), fetch_tradestie())
-        rk = build_ranking(ape, trad, prev_snap)
+        if args.dry_run:
+            ape, trad = DRY_APE, DRY_TRAD
+            rk = build_ranking(ape, trad, prev_snap)
+        else:
+            ape = fetch_apewisdom()
+            # prima la sola giornata di ieri; se non bastano TOP_N titoli eleggibili si
+            # allarga ai giorni precedenti (fino a 5) invece di pubblicare una squadra corta
+            for giorni in (1, 2, 3, 5):
+                trad = fetch_tradestie_giorni(today, giorni)
+                rk = build_ranking(ape, trad, prev_snap)
+                print(f"[tradestie] {giorni} giorno/i: {len(rk)} titoli eleggibili")
+                if len(rk) >= TOP_N:
+                    break
         if rk.empty: raise SystemExit("Nessun ticker eleggibile.")
         new_tickers = list(rk.head(TOP_N)["ticker"])
         ranking = ranking_json(rk)
@@ -236,7 +273,7 @@ def main():
         holdings = [{"ticker": tk, "weight": w, "basis_price": prices.get(tk)} for tk in new_tickers]
         bench_basis = prices.get(BENCH_TICKER)
         last_month = ym
-        if not history or history[-1]["month"] != ym:
+        if not history or history[-1]["month"] != ym or forzato:
             # data e prezzi base restano scritti nello storico: e' cio' che rende
             # ricostruibile la curva giornaliera dei mesi passati anche in futuro,
             # quando gli holdings correnti saranno un'altra squadra.
@@ -246,7 +283,7 @@ def main():
                             "bench_basis": prices.get(BENCH_TICKER)})
         current = {"as_of": price_date, "selection": new_tickers, "ranking": ranking}
         # commento sul mese appena chiuso (solo se c'era già un periodo precedente)
-        if prev_tickers and port.get("last_rebalance_month") and prev_navreb.get("port"):
+        if prev_tickers and port.get("last_rebalance_month") and prev_navreb.get("port") and not forzato:
             p_ret = cur_port / prev_navreb["port"] - 1
             b_ret = cur_bench / prev_navreb["bench"] - 1 if prev_navreb.get("bench") else 0.0
             prev_set, new_set = set(prev_tickers), set(new_tickers)
