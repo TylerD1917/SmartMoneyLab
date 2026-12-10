@@ -1,0 +1,668 @@
+{
+ "periodo": [
+  "1977-01-01",
+  "2026-06-01"
+ ],
+ "valuta": "USD",
+ "periodo_intero": {
+  "Trend following, modello preciso": {
+   "cagr": 0.11344213997687635,
+   "vol": 0.10844696296187285,
+   "sharpe": 0.6638583907966069,
+   "sortino": 1.0415296962660625,
+   "mdd": -0.20711047842731767,
+   "calmar": 0.5477373276248173,
+   "asimmetria": -0.4252519853313432,
+   "mesi": 594,
+   "inizio": "1977-01-01",
+   "fine": "2026-06-01",
+   "corr_msci": 0.06290331146602908
+  },
+  "Trend following, modello semplificato": {
+   "cagr": 0.11566802757988959,
+   "vol": 0.11276954894228905,
+   "sharpe": 0.6585328989066279,
+   "sortino": 1.012304447381414,
+   "mdd": -0.22355945518519327,
+   "calmar": 0.5173926885985294,
+   "asimmetria": -0.5604041596177836,
+   "mesi": 594,
+   "inizio": "1977-01-01",
+   "fine": "2026-06-01",
+   "corr_msci": 0.1455999257399683
+  },
+  "MSCI World": {
+   "cagr": 0.10090526669035715,
+   "vol": 0.14716490652236547,
+   "sharpe": 0.4406006607960254,
+   "sortino": 0.6368682660945439,
+   "mdd": -0.5402908876834096,
+   "calmar": 0.1867610003992588,
+   "asimmetria": -0.5934325079151468,
+   "mesi": 594,
+   "inizio": "1977-01-01",
+   "fine": "2026-06-01",
+   "corr_msci": 1.0
+  },
+  "60/40 (MSCI World + Treasury 10 anni)": {
+   "cagr": 0.0888296707453402,
+   "vol": 0.09615522028937402,
+   "sharpe": 0.49349619895871283,
+   "sortino": 0.7336384388528955,
+   "mdd": -0.31913517707947214,
+   "calmar": 0.27834496829291727,
+   "asimmetria": -0.33856830834852203,
+   "mesi": 594,
+   "inizio": "1977-01-01",
+   "fine": "2026-06-01",
+   "corr_msci": 0.9381851983259129
+  }
+ },
+ "posizioni_e_leva": {
+  "Trend following, modello preciso": {
+   "posizioni_medie": 21.27777777777778,
+   "leva_lorda_media": 3.102559936545688,
+   "costi_annui": 0.009835019688173581
+  },
+  "Trend following, modello semplificato": {
+   "posizioni_medie": 21.27777777777778,
+   "leva_lorda_media": 3.276584830790211,
+   "costi_annui": 0.004243302295850807
+  }
+ },
+ "finestre_10_anni": {
+  "n_finestre": 159,
+  "Trend following, modello preciso": {
+   "cagr_p5": 0.015608092299357735,
+   "cagr_p25": 0.05642817874015016,
+   "cagr_mediana": 0.11642282881693267,
+   "cagr_p75": 0.14954608365070954,
+   "cagr_p95": 0.23086919121669774,
+   "cagr_min": 0.007051812722331352,
+   "cagr_max": 0.2510816169945804,
+   "quota_negative": 0.0,
+   "sharpe_mediano": 0.8240178363434619,
+   "mdd_mediano": -0.14138080042216594,
+   "mdd_peggiore": -0.2071104784273181
+  },
+  "Trend following, modello semplificato": {
+   "cagr_p5": 0.023376737710902495,
+   "cagr_p25": 0.05856222172529191,
+   "cagr_mediana": 0.12938296714604203,
+   "cagr_p75": 0.15374779432143304,
+   "cagr_p95": 0.20682910544487104,
+   "cagr_min": 0.007798166478628632,
+   "cagr_max": 0.23936353167864644,
+   "quota_negative": 0.0,
+   "sharpe_mediano": 0.7877845362408157,
+   "mdd_mediano": -0.1688305898785809,
+   "mdd_peggiore": -0.22355945518519382
+  },
+  "MSCI World": {
+   "cagr_p5": 0.02168384103055357,
+   "cagr_p25": 0.06815153276183206,
+   "cagr_mediana": 0.09317113419272838,
+   "cagr_p75": 0.12900036000990445,
+   "cagr_p95": 0.1783008233519168,
+   "cagr_min": -0.02235806337985713,
+   "cagr_max": 0.19692334376360376,
+   "quota_negative": 0.03773584905660377,
+   "sharpe_mediano": 0.4367976935435231,
+   "mdd_mediano": -0.25424249674087773,
+   "mdd_peggiore": -0.5402908876834098
+  },
+  "60/40 (MSCI World + Treasury 10 anni)": {
+   "cagr_p5": 0.041712287985828135,
+   "cagr_p25": 0.0630491176007214,
+   "cagr_mediana": 0.07796895614679444,
+   "cagr_p75": 0.10912200742179146,
+   "cagr_p95": 0.15785220210216838,
+   "cagr_min": 0.0176090836339593,
+   "cagr_max": 0.16801675585459375,
+   "quota_negative": 0.0,
+   "sharpe_mediano": 0.544416298506246,
+   "mdd_mediano": -0.21015310065392068,
+   "mdd_peggiore": -0.31913517707947225
+  },
+  "Trend following, modello preciso vs MSCI World": {
+   "batte_rendimento": 0.7735849056603774,
+   "batte_sharpe": 0.7861635220125787,
+   "mdd_migliore": 0.949685534591195
+  },
+  "Trend following, modello preciso vs 60/40 (MSCI World + Treasury 10 anni)": {
+   "batte_rendimento": 0.7547169811320755,
+   "batte_sharpe": 0.7735849056603774,
+   "mdd_migliore": 0.6037735849056604
+  },
+  "Trend following, modello semplificato vs MSCI World": {
+   "batte_rendimento": 0.7421383647798742,
+   "batte_sharpe": 0.779874213836478,
+   "mdd_migliore": 0.89937106918239
+  },
+  "Trend following, modello semplificato vs 60/40 (MSCI World + Treasury 10 anni)": {
+   "batte_rendimento": 0.7484276729559748,
+   "batte_sharpe": 0.7358490566037735,
+   "mdd_migliore": 0.41509433962264153
+  }
+ },
+ "anno_di_partenza": {
+  "1977": {
+   "Trend following, modello preciso": {
+    "cagr": 0.11344213997687635,
+    "sharpe": 0.6638583907966069
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.11566802757988959,
+    "sharpe": 0.6585328989066279
+   },
+   "MSCI World": {
+    "cagr": 0.10090526669035715,
+    "sharpe": 0.4406006607960254
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.0888296707453402,
+    "sharpe": 0.49349619895871283
+   }
+  },
+  "1980": {
+   "Trend following, modello preciso": {
+    "cagr": 0.11456613711747465,
+    "sharpe": 0.7055855027391315
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.11459822069965986,
+    "sharpe": 0.6897390064511141
+   },
+   "MSCI World": {
+    "cagr": 0.10149280290853668,
+    "sharpe": 0.4532352887116396
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.09087976282187848,
+    "sharpe": 0.5301514665214405
+   }
+  },
+  "1985": {
+   "Trend following, modello preciso": {
+    "cagr": 0.09527406610999467,
+    "sharpe": 0.6289202092484695
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.10278438418050251,
+    "sharpe": 0.6802009150258304
+   },
+   "MSCI World": {
+    "cagr": 0.10061314217989636,
+    "sharpe": 0.5008770556080305
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.08814925018999098,
+    "sharpe": 0.601000908413899
+   }
+  },
+  "1990": {
+   "Trend following, modello preciso": {
+    "cagr": 0.08581733517256218,
+    "sharpe": 0.626945606768755
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.09003124053952072,
+    "sharpe": 0.6341756764436982
+   },
+   "MSCI World": {
+    "cagr": 0.07900081115643065,
+    "sharpe": 0.4017892576470992
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.07094445764269008,
+    "sharpe": 0.4908909810608711
+   }
+  },
+  "1995": {
+   "Trend following, modello preciso": {
+    "cagr": 0.07873012069340835,
+    "sharpe": 0.5885331949638111
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.08678279293138558,
+    "sharpe": 0.6425808051002871
+   },
+   "MSCI World": {
+    "cagr": 0.08587351422360845,
+    "sharpe": 0.4652554970349963
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.07359283984032872,
+    "sharpe": 0.5616564798303858
+   }
+  },
+  "2000": {
+   "Trend following, modello preciso": {
+    "cagr": 0.06427795329693664,
+    "sharpe": 0.4943906582213529
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.0767067434453812,
+    "sharpe": 0.5903352504828817
+   },
+   "MSCI World": {
+    "cagr": 0.06599314392766975,
+    "sharpe": 0.36866432429503404
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.059187782009404444,
+    "sharpe": 0.459311130127869
+   }
+  },
+  "2005": {
+   "Trend following, modello preciso": {
+    "cagr": 0.0565512614288024,
+    "sharpe": 0.4512091629661127
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.05870553880832308,
+    "sharpe": 0.4610178475237054
+   },
+   "MSCI World": {
+    "cagr": 0.08820908052813592,
+    "sharpe": 0.5172348626129755
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.06791447862007893,
+    "sharpe": 0.5628457560343495
+   }
+  },
+  "2010": {
+   "Trend following, modello preciso": {
+    "cagr": 0.036960940164755485,
+    "sharpe": 0.27753373243144225
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.045597951621894284,
+    "sharpe": 0.3554225665271464
+   },
+   "MSCI World": {
+    "cagr": 0.10973281858512962,
+    "sharpe": 0.6913980569321437
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.07774133451877385,
+    "sharpe": 0.7198814779278113
+   }
+  },
+  "2013": {
+   "Trend following, modello preciso": {
+    "cagr": 0.032974440102489844,
+    "sharpe": 0.20269016311318475
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.05250845952513572,
+    "sharpe": 0.3900750275788179
+   },
+   "MSCI World": {
+    "cagr": 0.11891342603989541,
+    "sharpe": 0.7501509041699821
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.07651430508162416,
+    "sharpe": 0.6635146950363362
+   }
+  },
+  "2016": {
+   "Trend following, modello preciso": {
+    "cagr": 0.03530136924261518,
+    "sharpe": 0.17400027329746837
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.037834078046215636,
+    "sharpe": 0.19653332129715717
+   },
+   "MSCI World": {
+    "cagr": 0.12545086616488366,
+    "sharpe": 0.7243205177977543
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.08064176060741124,
+    "sharpe": 0.618199575199165
+   }
+  },
+  "2020": {
+   "Trend following, modello preciso": {
+    "cagr": 0.06448218905216208,
+    "sharpe": 0.3853243134591852
+   },
+   "Trend following, modello semplificato": {
+    "cagr": 0.07471802924937876,
+    "sharpe": 0.48650666030113127
+   },
+   "MSCI World": {
+    "cagr": 0.13327922050645769,
+    "sharpe": 0.6660214621529825
+   },
+   "60/40 (MSCI World + Treasury 10 anni)": {
+    "cagr": 0.07984993509730454,
+    "sharpe": 0.48613063767391185
+   }
+  }
+ },
+ "anni_peggiori_msci": {
+  "2008": {
+   "Trend following, modello preciso": 0.2462618007076871,
+   "Trend following, modello semplificato": 0.1819103897162262,
+   "MSCI World": -0.4071258784279915,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.20174874008659804
+  },
+  "2002": {
+   "Trend following, modello preciso": 0.10338930150065417,
+   "Trend following, modello semplificato": 0.19652260371829255,
+   "MSCI World": -0.19886095348748412,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.06348010756902178
+  },
+  "2022": {
+   "Trend following, modello preciso": 0.1540510796004455,
+   "Trend following, modello semplificato": 0.15755872962770479,
+   "MSCI World": -0.1814157967644332,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.17159340977216986
+  },
+  "1990": {
+   "Trend following, modello preciso": 0.10531866667071599,
+   "Trend following, modello semplificato": -0.015560617228862372,
+   "MSCI World": -0.17017760787894942,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.07442573644231198
+  },
+  "2001": {
+   "Trend following, modello preciso": 0.08599941386150456,
+   "Trend following, modello semplificato": 0.17973771309240538,
+   "MSCI World": -0.16823919154627354,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.07898445184223535
+  },
+  "2000": {
+   "Trend following, modello preciso": 0.13586776810194778,
+   "Trend following, modello semplificato": 0.1446813584621205,
+   "MSCI World": -0.13178351660739784,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.018631400999641445
+  },
+  "2018": {
+   "Trend following, modello preciso": -0.01019213617673187,
+   "Trend following, modello semplificato": -0.06769549125704521,
+   "MSCI World": -0.08711496542770425,
+   "60/40 (MSCI World + Treasury 10 anni)": -0.048825122840920776
+  },
+  "2011": {
+   "Trend following, modello preciso": 0.10327168413933774,
+   "Trend following, modello semplificato": -0.01608924371869147,
+   "MSCI World": -0.055403286014039654,
+   "60/40 (MSCI World + Treasury 10 anni)": 0.03256009830244211
+  }
+ },
+ "mesi_peggiori_msci_5pct": {
+  "Trend following, modello preciso": 0.017545274356254168,
+  "Trend following, modello semplificato": 0.003014740171273044,
+  "MSCI World": -0.09744138174831021,
+  "60/40 (MSCI World + Treasury 10 anni)": -0.05541847982416108
+ },
+ "anni_negativi": {
+  "Trend following, modello preciso": 9,
+  "Trend following, modello semplificato": 10,
+  "MSCI World": 11,
+  "60/40 (MSCI World + Treasury 10 anni)": 9
+ },
+ "n_anni": 49,
+ "correlazione_per_periodo": {
+  "Trend following, modello preciso": {
+   "1977-1999": 0.329251643705636,
+   "2000-2012": -0.18006480983400733,
+   "2013-2026": -0.22090908527813144
+  },
+  "Trend following, modello semplificato": {
+   "1977-1999": 0.39301804284293845,
+   "2000-2012": -0.13607514481157332,
+   "2013-2026": -0.03261595363540175
+  },
+  "60/40 (MSCI World + Treasury 10 anni)": {
+   "1977-1999": 0.9350661370958201,
+   "2000-2012": 0.9462488121667765,
+   "2013-2026": 0.9532756391554401
+  }
+ },
+ "correlazione_36m_range": {
+  "Trend following, modello preciso": [
+   -0.6575019554519839,
+   0.8407537885587434
+  ],
+  "Trend following, modello semplificato": [
+   -0.667137567243698,
+   0.7890112854216997
+  ]
+ },
+ "scomposizione": {
+  "Trend following, modello preciso": {
+   "1977-1999": {
+    "tbill": 0.06923969207231981,
+    "totale": 0.1675982149610797,
+    "trend_netto": 0.0983585228887599,
+    "sharpe": 0.8321884504523399,
+    "cagr": 0.17291020847142002
+   },
+   "2000-2012": {
+    "tbill": 0.020931777037779528,
+    "totale": 0.09846031730639027,
+    "trend_netto": 0.07752854026861075,
+    "sharpe": 0.7936317172797398,
+    "cagr": 0.09778989473647393
+   },
+   "2013-2026": {
+    "tbill": 0.017576062441559095,
+    "totale": 0.036990043283434,
+    "trend_netto": 0.019413980841874904,
+    "sharpe": 0.2026901631131847,
+    "cagr": 0.032974440102489844
+   }
+  },
+  "Trend following, modello semplificato": {
+   "1977-1999": {
+    "tbill": 0.06923969207231981,
+    "totale": 0.15896807069377833,
+    "trend_netto": 0.08972837862145855,
+    "sharpe": 0.7291355133561626,
+    "cagr": 0.1623093590022775
+   },
+   "2000-2012": {
+    "tbill": 0.020931777037779528,
+    "totale": 0.1034507223258406,
+    "trend_netto": 0.08251894528806106,
+    "sharpe": 0.7872051129095088,
+    "cagr": 0.10242475565665465
+   },
+   "2013-2026": {
+    "tbill": 0.017576062441559095,
+    "totale": 0.05609724711604018,
+    "trend_netto": 0.03852118467448108,
+    "sharpe": 0.3900750275788179,
+    "cagr": 0.05250845952513572
+   }
+  }
+ },
+ "classi": {
+  "Trend following, modello preciso": {
+   "tutte": {
+    "cagr": 0.11344213997687635,
+    "vol": 0.10844696296187285,
+    "sharpe": 0.6638583907966069,
+    "sortino": 1.0415296962660625,
+    "mdd": -0.20711047842731767,
+    "calmar": 0.5477373276248173,
+    "asimmetria": -0.4252519853313432,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "azioni": {
+    "cagr": 0.06801395249497677,
+    "vol": 0.11628933128826521,
+    "sharpe": 0.262880822793512,
+    "sortino": 0.3538359963944377,
+    "mdd": -0.3402569086869879,
+    "calmar": 0.19988999711257813,
+    "asimmetria": -1.5855034709408002,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "obbligazioni": {
+    "cagr": 0.0728446530299256,
+    "vol": 0.09917383688186948,
+    "sharpe": 0.332725734816347,
+    "sortino": 0.5162847097053462,
+    "mdd": -0.3511914381377639,
+    "calmar": 0.20742149471579774,
+    "asimmetria": 0.1754274071108286,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "valute": {
+    "cagr": 0.11162847078266869,
+    "vol": 0.12259908823130002,
+    "sharpe": 0.587773720098171,
+    "sortino": 1.024477090888158,
+    "mdd": -0.2674169891876317,
+    "calmar": 0.4174322324164123,
+    "asimmetria": 0.5629396144662653,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "materie_prime": {
+    "cagr": 0.05597681473440641,
+    "vol": 0.10042973912132176,
+    "sharpe": 0.17219908120224503,
+    "sortino": 0.26178830045426366,
+    "mdd": -0.4622167839808561,
+    "calmar": 0.12110511057669605,
+    "asimmetria": 0.3276748169832359,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   }
+  },
+  "Trend following, modello semplificato": {
+   "tutte": {
+    "cagr": 0.11566802757988959,
+    "vol": 0.11276954894228905,
+    "sharpe": 0.6585328989066279,
+    "sortino": 1.012304447381414,
+    "mdd": -0.22355945518519327,
+    "calmar": 0.5173926885985294,
+    "asimmetria": -0.5604041596177836,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "azioni": {
+    "cagr": 0.07628399934885333,
+    "vol": 0.11909816989629347,
+    "sharpe": 0.3250163522087304,
+    "sortino": 0.4371282395838548,
+    "mdd": -0.37735515530982244,
+    "calmar": 0.20215438500163424,
+    "asimmetria": -1.5533906301889664,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "obbligazioni": {
+    "cagr": 0.06466224254471253,
+    "vol": 0.10444274632467809,
+    "sharpe": 0.24738406899128126,
+    "sortino": 0.3661800844686288,
+    "mdd": -0.37625019028334605,
+    "calmar": 0.17185969393401973,
+    "asimmetria": -0.25136042830193683,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "valute": {
+    "cagr": 0.10748347249261014,
+    "vol": 0.12237834629286948,
+    "sharpe": 0.5575723911265827,
+    "sortino": 0.9414212874960415,
+    "mdd": -0.26168360236928123,
+    "calmar": 0.41073827904941557,
+    "asimmetria": 0.4201838401776916,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "materie_prime": {
+    "cagr": 0.0700608289338458,
+    "vol": 0.1025380526737328,
+    "sharpe": 0.3014917650427113,
+    "sortino": 0.4605795363018491,
+    "mdd": -0.27044402398145595,
+    "calmar": 0.2590585212511473,
+    "asimmetria": 0.020217068072963435,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   }
+  }
+ },
+ "varianti": {
+  "Trend following, modello preciso": {
+   "senza_scaling_volatilita": {
+    "cagr": 0.09086583062228581,
+    "vol": 0.10083554760507003,
+    "sharpe": 0.4994604752602846,
+    "sortino": 0.784177033259473,
+    "mdd": -0.24323270993686763,
+    "calmar": 0.3735757030617738,
+    "asimmetria": -0.17484928283471382,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "vol_15": {
+    "cagr": 0.14240138323198992,
+    "vol": 0.1541226888762871,
+    "sharpe": 0.67426887237735,
+    "sortino": 1.0666677493009946,
+    "mdd": -0.3243122062241668,
+    "calmar": 0.4390873377536741,
+    "asimmetria": -0.4259282790654664,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01",
+    "leva_lorda_media": 4.171974682621172
+   }
+  },
+  "Trend following, modello semplificato": {
+   "senza_scaling_volatilita": {
+    "cagr": 0.09996225682119242,
+    "vol": 0.10268123999839265,
+    "sharpe": 0.5728656357093652,
+    "sortino": 0.914731606094681,
+    "mdd": -0.23633762617295606,
+    "calmar": 0.42296378464950085,
+    "asimmetria": -0.08693303934322504,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01"
+   },
+   "vol_15": {
+    "cagr": 0.1427259681884412,
+    "vol": 0.15528040910279295,
+    "sharpe": 0.6710758580164166,
+    "sortino": 1.0414381844203031,
+    "mdd": -0.2753917104246164,
+    "calmar": 0.5182653027877173,
+    "asimmetria": -0.5013774310348875,
+    "mesi": 594,
+    "inizio": "1977-01-01",
+    "fine": "2026-06-01",
+    "leva_lorda_media": 4.328165235025217
+   }
+  }
+ }
+}

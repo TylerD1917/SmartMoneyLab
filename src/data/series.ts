@@ -51,6 +51,18 @@ export const SERIES: Record<string, SeriesMeta> = {
   },
 };
 
+// Collana di approfondimento sul trend following (dicembre 2026)
+SERIES["trend-following"] = {
+  slug: "trend-following",
+  title: "Trend following: deep dive e analisi quantitativa",
+  shortLabel: "Trend following",
+  description:
+    "Cinque capitoli sul trend following (time series momentum): cosa dice " +
+    "la ricerca, il nostro modello e il suo backtest, cosa serve per " +
+    "applicarlo davvero, se si puo' replicare con i prodotti di un broker " +
+    "italiano e il confronto con i fondi e gli ETF che lo fanno di mestiere.",
+};
+
 export function getSeriesMeta(slug: string | undefined): SeriesMeta | null {
   if (!slug) return null;
   return SERIES[slug] ?? null;
