@@ -14,7 +14,7 @@ const allPosts = await getCollection("posts", ({ data }) => !data.draft);
 const BASI = "le-basi";
 const cronologici = allPosts
   .filter((p) => p.data.category !== BASI)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0));
 const episodiBasi = allPosts
   .filter((p) => p.data.category === BASI)
   .sort((a, b) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999));

@@ -8,7 +8,7 @@ export const prerender = true;
 
 export async function GET(context) {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
-  posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0));
 
   return rss({
     title: "SmartMoneyLab",

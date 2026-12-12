@@ -4,7 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const allTools = await getCollection("tools", ({ data }) => !data.draft);
 const tools = allTools.sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0)
 );
 
 const fmt = new Intl.DateTimeFormat("it-IT", {

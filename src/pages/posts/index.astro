@@ -35,7 +35,7 @@ const blocchi = CATEGORY_ORDER.map((slug) => {
   const ordinati =
     slug === BASI
       ? [...tutti].sort((a, b) => (a.data.seriesOrder ?? 999) - (b.data.seriesOrder ?? 999))
-      : [...tutti].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+      : [...tutti].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0));
   return {
     meta: CATEGORIES[slug],
     href: destinazione(slug),

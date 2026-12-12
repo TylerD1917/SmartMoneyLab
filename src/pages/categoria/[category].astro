@@ -25,7 +25,7 @@ const canonical =
 const allPosts = await getCollection("posts", ({ data }) => !data.draft);
 const categoryPosts = allPosts
   .filter((p) => p.data.category === category)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0));
 
 const fmt = new Intl.DateTimeFormat("it-IT", {
   day: "numeric",
