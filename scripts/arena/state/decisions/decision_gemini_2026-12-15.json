@@ -1,0 +1,64 @@
+{
+ "rationale": "Confermiamo l'impostazione barbell, validata dalla debolezza di Nvidia (scandalo e blocco export) da cui siamo provvidenzialmente usciti. Di fronte all'ondata di attacchi hacker globali e blackout (incluso MSFT, che però riteniamo in ipervenduto e manteniamo), la cybersecurity diventa un megatrend inevitabile. Inseriamo quindi CIBR (10%), finanziando l'operazione attraverso il trim metodico al 10% delle posizioni che si sono apprezzate maggiormente, sbilanciando i pesi (AVGO, META, LLY, LMT). In questo modo consolidiamo i profitti, abbassiamo il rischio di concentrazione e introduciamo un asset che funge sia da driver di crescita sia da copertura sistemica per i nostri titoli tecnologici.",
+ "orders": [
+  {
+   "ticker": "CIBR",
+   "action": "open",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Le crescenti minacce informatiche e i recenti blackout di sistema rendono la cybersecurity un settore growth ad altissimo potenziale e un'ottima copertura."
+  },
+  {
+   "ticker": "AVGO",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Presa di profitto parziale dopo la recente sovraperformance per ribilanciare l'esposizione al comparto hardware AI."
+  },
+  {
+   "ticker": "META",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Ribilanciamento tattico del peso per liberare liquidita' verso nuovi temi tech, confermando la view positiva di lungo periodo."
+  },
+  {
+   "ticker": "LLY",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Riduzione metodica dell'esposizione per ristabilire l'equilibrio del portafoglio, capitalizzando sui forti guadagni pregressi nel settore healthcare."
+  },
+  {
+   "ticker": "LMT",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Ricalibratura del peso difensivo al 10% per evitare un'eccessiva concentrazione, mantenendo intatta l'allocazione value/defense."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-15",
+ "model": "gemini"
+}

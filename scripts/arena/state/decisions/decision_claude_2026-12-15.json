@@ -1,0 +1,56 @@
+{
+ "rationale": "Resto fedele alla linea difensiva value/qualita' tenuta da ottobre: nessun ribaltamento, solo rifiniture. Il pacchetto conferma rallentamento (PPI headline negativo, Cina debole, salari UK fermi, VIX 25, selloff diffuso) ma anche discesa dei rendimenti (10Y 4.87 da 5.31 di ottobre). Tre aggiustamenti: 1) riduco FENY, il greggio cede (-7% sett.) con distensione Russia-Ucraina e domanda cinese fiacca: la tesi energia-value e' indebolita; 2) chiudo BMY, single-name in rottura (-15% 1m) mentre mantengo l'esposizione healthcare via FHLC, piu' diversificata; 3) reintroduco duration governativa intermedia (VGIT) come l'avevo giudicata corretta il 3/11 su EDV: con crescita in frenata i Treasury tornano a fare da ammortizzatore, senza il rischio convexity dei trentennali. Mantengo BRK-B, CB, IWD, RSP, FSTA, GLD, USFR e ~14% di liquidita'.",
+ "orders": [
+  {
+   "ticker": "FENY",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.06,
+   "thesis": "Taglio a meta' l'energia: WTI -7% in settimana, segnali di pace in Ucraina e domanda cinese debole riducono il premio di rischio; resto long perche' valutazioni e cash flow restano attraenti, ma con peso dimezzato."
+  },
+  {
+   "ticker": "BMY",
+   "action": "close",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.0,
+   "thesis": "Chiudo il single-name farmaceutico: nonostante PE 12 e dividendo 4.6%, il titolo e' in rottura (-15% in un mese) e preferisco esprimere il tema healthcare con FHLC, meno idiosincratico."
+  },
+  {
+   "ticker": "FHLC",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Rafforzo l'healthcare diversificato con i proventi di BMY: settore difensivo con utili stabili e valutazioni ragionevoli in un contesto di rallentamento macro."
+  },
+  {
+   "ticker": "VGIT",
+   "action": "open",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.1,
+   "thesis": "Treasury intermedi: con crescita in frenata e 10Y gia' sceso a 4.87, i prezzi dei governativi salgono e offrono copertura al rischio azionario con volatilita' molto inferiore ai lunghissimi."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-15",
+ "model": "claude"
+}

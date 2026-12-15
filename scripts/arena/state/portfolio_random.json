@@ -112,6 +112,17 @@
    "log": [
     "RIFIUTATA: 20 posizioni > max 10 (portafoglio invariato)"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "action": "settle",
+   "ok": false,
+   "n_orders": 10,
+   "borrow_fee": 0.0,
+   "nav": 97019.34,
+   "log": [
+    "RIFIUTATA: 19 posizioni > max 10 (portafoglio invariato)"
+   ]
   }
  ],
  "created": "2026-09-17"

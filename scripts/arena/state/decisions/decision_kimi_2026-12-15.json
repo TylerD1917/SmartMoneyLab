@@ -1,0 +1,64 @@
+{
+ "rationale": "Cambio di regime esplicito: la reflazione che guidava il portafoglio da ottobre si e' spenta. PPI headline -0,1%, greggio -7,4%, 10Y dal 5,12% al 4,87%, Cina debole, disoccupazione UK in salita, VIX +15%: il mercato ora prezza uno growth scare, non inflazione. Coerentemente copro lo short VGLT (stop disciplinato, precedente ITB; la view di lungo su inflazione core resta), dimezzo FENY e DBC lasciando un nucleo per il rischio geopolitico, e ruoto sul difensivo: aumento FHLC, apro FUTY che beneficia di rendimenti in calo. Confermo IWD (value che sovraperforma nel risk-off), ITA e USFR come zavorra. Cassa ~30%.",
+ "orders": [
+  {
+   "ticker": "VGLT",
+   "action": "close",
+   "side": "short",
+   "attesa": "ribasso",
+   "target_weight": 0.0,
+   "thesis": "View di lungo sui Treasury ancora di ribasso (core PPI +0,4%, inflazione non domata), ma il mercato prezza crescita debole e i rendimenti scendono: chiudo lo short in perdita per disciplina, come fatto con ITB, pronto a rientrare a rendimenti piu' alti."
+  },
+  {
+   "ticker": "FENY",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.06,
+   "thesis": "Energetico economico (PE 13,7, yield 2,3%) con trend di 12 mesi intatto: mantengo un nucleo come copertura geopolitica e mi attendo recupero nel medio, ma dimezzo la size perche' growth scare, Cina debole e passi verso la pace in Ucraina pesano sul greggio nel breve."
+  },
+  {
+   "ticker": "DBC",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.04,
+   "thesis": "Commodity diversificate: il gas naturale tiene (+8% 1w) e il 12m resta +29%; riduco l'esposizione a energia e metalli per momentum negativo generalizzato, mantenendo solo opzionalita' real-asset minima."
+  },
+  {
+   "ticker": "FHLC",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.17,
+   "thesis": "Healthcare e' la mia posizione migliore: +4,8% a 3 mesi contro SPX -8%, utili resilienti in uno scenario di crescita debole. Aumento il peso dell'equity difensivo di qualita' nel nuovo regime."
+  },
+  {
+   "ticker": "FUTY",
+   "action": "open",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.05,
+   "thesis": "Le utility beneficiano direttamente di rendimenti in calo e della rotazione verso qualita' difensiva: yield 2,7%, PE 17,4. Apertura coerente col regime di growth scare e con la chiusura dello short duration."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-15",
+ "model": "kimi"
+}
