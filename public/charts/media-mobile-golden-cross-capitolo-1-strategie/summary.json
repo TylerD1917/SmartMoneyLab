@@ -1,0 +1,51 @@
+{
+ "golden_cross": 50,
+ "death_cross": 50,
+ "21g": {
+  "dopo_golden": 0.019763298758292493,
+  "dopo_golden_pos": 0.68,
+  "dopo_death": 0.004022093425403808,
+  "dopo_death_pos": 0.5,
+  "qualsiasi": 0.009647649015367769,
+  "qualsiasi_pos": 0.6284639346251871
+ },
+ "63g": {
+  "dopo_golden": 0.047548391317914135,
+  "dopo_golden_pos": 0.74,
+  "dopo_death": 0.04067465931906856,
+  "dopo_death_pos": 0.62,
+  "qualsiasi": 0.029195354641240342,
+  "qualsiasi_pos": 0.6801880293390606
+ },
+ "126g": {
+  "dopo_golden": 0.07491641448955665,
+  "dopo_golden_pos": 0.74,
+  "dopo_death": 0.06430559661312002,
+  "dopo_death_pos": 0.64,
+  "qualsiasi": 0.05846878146072239,
+  "qualsiasi_pos": 0.7149995937271472
+ },
+ "252g": {
+  "dopo_golden": 0.14358491144769772,
+  "dopo_golden_pos": 0.8,
+  "dopo_death": 0.0923367153161336,
+  "dopo_death_pos": 0.68,
+  "qualsiasi": 0.12114859753159934,
+  "qualsiasi_pos": 0.7524093433518458
+ },
+ "death_cross_calo_ulteriore_10pct_12m": 0.36,
+ "death_cross_calo_ulteriore_mediano_12m": -0.07766259109654372,
+ "esempio_2018_2023": {
+  "golden_cross": [
+   "2019-04-01",
+   "2020-07-09",
+   "2023-02-02"
+  ],
+  "death_cross": [
+   "2018-12-07",
+   "2020-03-30",
+   "2022-03-14"
+  ]
+ },
+ "media10_uscite_1999_2026": 20
+}

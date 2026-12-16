@@ -67,3 +67,15 @@ export function getSeriesMeta(slug: string | undefined): SeriesMeta | null {
   if (!slug) return null;
   return SERIES[slug] ?? null;
 }
+
+// Collana sul trend following long-only: media mobile a 10 mesi e golden cross (dicembre 2026)
+SERIES["trend-long-only"] = {
+  slug: "trend-long-only",
+  title: "Media mobile e golden cross: il trend following con un solo ETF",
+  shortLabel: "Media mobile e golden cross",
+  description:
+    "Cinque capitoli sulle due regole di trend following long-only piu' famose, " +
+    "la media mobile a 10 mesi e la golden cross 50/200: cosa dice la ricerca, " +
+    "il test su decine di indici, la versione con gli ETF a leva e un caso reale " +
+    "per un risparmiatore italiano con tasse e costi.",
+};
