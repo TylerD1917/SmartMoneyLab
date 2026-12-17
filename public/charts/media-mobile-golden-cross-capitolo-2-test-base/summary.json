@@ -1,0 +1,40 @@
+{
+ "multipli_finali": {
+  "Comprare e tenere": 11309.803277305053,
+  "Media mobile 10 mesi": 8771.346589394174,
+  "Golden cross 50/200": 10078.076426983554
+ },
+ "finestre_10a_mensili": {
+  "n": 1053,
+  "ma_batte": 0.409306742640076,
+  "gc_batte": 0.3865147198480532,
+  "ma_min": -9.219903977097132,
+  "ma_max": 10.23268236061009,
+  "ma_min_fine": "1942-06-30",
+  "ma_max_fine": "2009-02-28"
+ },
+ "azioni": {
+  "n": 39,
+  "ma_batte": 0.23076923076923078,
+  "ma_diff_mediana": -2.2715437867420003,
+  "ma_mdd_migliore": 0.9487179487179487,
+  "ma_mdd_mediana": -0.5340967053823392,
+  "bh_mdd_mediana": -0.7342865177902429,
+  "gc_batte": 0.07692307692307693,
+  "gc_diff_mediana": -2.4988189945606587,
+  "migliori": {
+   "C": 1.69,
+   "DBK_DE": 2.44,
+   "NOK": 2.83,
+   "BAYN_DE": 3.22,
+   "XRX": 5.2
+  },
+  "peggiori": {
+   "CVX": -5.55,
+   "AAPL": -5.27,
+   "META": -5.2,
+   "MSFT": -5.09,
+   "JPM": -4.93
+  }
+ }
+}
