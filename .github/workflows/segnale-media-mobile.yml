@@ -1,11 +1,17 @@
 name: Segnale media mobile 10 mesi (Lab)
 
 # Ogni sera dal lunedi' al venerdi' dopo la chiusura USA: aggiorna il segnale provvisorio
-# e, l'ultimo giorno di borsa del mese, il segnale ufficiale.
+# e, l'ultimo giorno di borsa del mese, il segnale ufficiale. Se un segnale ufficiale cambia,
+# invia l'avviso email agli iscritti MailerLite.
 on:
   schedule:
     - cron: "30 22 * * 1-5"
   workflow_dispatch:
+    inputs:
+      prova_email:
+        description: "Invia un'email di prova al solo gruppo MailerLite 'Test'"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,3 +51,9 @@ jobs:
               sleep 5
             done
           fi
+
+      - name: Avviso email se cambia un segnale
+        env:
+          MAILERLITE_API_KEY: ${{ secrets.MAILERLITE_API_KEY }}
+          PROVA: ${{ inputs.prova_email && '1' || '0' }}
+        run: python scripts/lab/avviso_segnale_email.py
