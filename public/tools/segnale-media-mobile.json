@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T13:03+00:00",
+ "aggiornato": "2026-12-18T13:07+00:00",
  "regola": "media mobile 10 mesi",
  "indici": [
   {
@@ -1731,11 +1731,11 @@
    "provvisorio": {
     "data": "2026-12-18",
     "segnale": 0,
-    "prezzo": 4610.04,
-    "media": 4750.46,
-    "distanza": -2.96,
+    "prezzo": 4609.19,
+    "media": 4750.38,
+    "distanza": -2.97,
     "soglia": 4766.07,
-    "distanza_soglia": -3.27,
+    "distanza_soglia": -3.29,
     "nel_mese_corrente": true
    },
    "statistiche": {
@@ -2534,8 +2534,8 @@
     },
     {
      "d": "2026-12-18",
-     "p": 4610.04,
-     "sma": 4750.46,
+     "p": 4609.19,
+     "sma": 4750.38,
      "s": 0,
      "provvisorio": true
     }
