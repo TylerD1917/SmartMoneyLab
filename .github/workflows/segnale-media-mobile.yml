@@ -45,9 +45,10 @@ jobs:
             echo "Nessuna modifica."
           else
             git commit -m "chore(lab): aggiorna segnale media mobile $(date -u +%Y-%m-%d)"
+            # se nel frattempo qualcuno ha modificato il file, vince la versione appena calcolata
             for i in 1 2 3 4 5; do
               git push && break
-              git pull --rebase
+              git pull --rebase -X theirs
               sleep 5
             done
           fi
