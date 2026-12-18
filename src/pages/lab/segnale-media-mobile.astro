@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Disclaimer from "../../components/Disclaimer.astro";
+import SegnaleMediaMobile from "../../components/interactive/SegnaleMediaMobile.jsx";
+---
+<BaseLayout
+  title="Segnale media mobile 10 mesi: S&P 500, Nasdaq-100 e MSCI World"
+  description="Il segnale della media mobile a 10 mesi su S&P 500, Nasdaq-100 e MSCI World, aggiornato ogni sera: segnale ufficiale di fine mese, segnale provvisorio e storico dal 1990."
+>
+  <div class="mx-auto max-w-5xl px-4">
+    <article class="prose prose-slate mx-auto max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wide text-blue-700">Lab · segnale in diretta</p>
+      <h1 class="not-prose mb-1 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">Segnale media mobile 10 mesi</h1>
+      <p class="lead">
+        La regola che abbiamo studiato nella collana <a href="/serie/trend-long-only/">Media mobile e golden cross</a>,
+        applicata ogni mese a tre indici: <strong>S&P 500</strong>, <strong>Nasdaq-100</strong> e <strong>MSCI World</strong>.
+        Se l'indice chiude il mese sopra la media dei suoi ultimi 10 prezzi di fine mese, la regola è investita per il mese
+        successivo; se chiude sotto, è in liquidità.
+      </p>
+    </article>
+
+    <SegnaleMediaMobile client:load />
+
+    <article class="prose prose-slate mx-auto mt-6 max-w-3xl">
+      <h2>Come leggere il segnale</h2>
+      <p>
+        Il <strong>segnale ufficiale</strong> è quello deciso alla chiusura dell'ultimo giorno di borsa del mese, ed è quello
+        usato in tutti i nostri test: vale per tutto il mese successivo. La <strong>distanza</strong> indica di quanto
+        l'indice era sopra o sotto la sua media a fine mese: più è vicina a zero, più il segnale è fragile.
+      </p>
+      <p>
+        Il <strong>segnale provvisorio</strong> usa l'ultima chiusura disponibile, come se il mese finisse oggi, e indica
+        la soglia di prezzo che a fine mese farebbe cambiare il segnale. Serve solo a capire se un cambio si avvicina:
+        <strong>non è un segnale operativo</strong>. Nei test la regola guarda solo la chiusura di fine mese, e reagire
+        prima significa applicare un'altra strategia, mai verificata.
+      </p>
+      <p>
+        I prezzi sono quelli degli <strong>indici di prezzo in dollari</strong> forniti da Yahoo Finance (per l'MSCI World,
+        l'indice MSCI World in dollari), senza dividendi. Quando la distanza dalla media è di pochi centesimi di punto,
+        fonti diverse possono dare segnali diversi. La pagina si aggiorna ogni sera dopo la chiusura della borsa americana.
+      </p>
+
+      <h2>Cosa dicono i nostri test</h2>
+      <p>
+        Dal 1990 la regola è uscita dal mercato circa 0,7 volte l'anno. Da sola rende poco meno dell'indice con perdite
+        molto più contenute; con un ETF a leva 2x, su periodi di 10 anni, ha fatto meglio dell'indice comprato e tenuto
+        nella maggior parte dei casi anche dopo costi e tasse italiane, ma solo nei decenni che contenevano un grande
+        mercato ribassista. Tutti i dettagli sono nei cinque capitoli della
+        <a href="/serie/trend-long-only/">collana</a>, in particolare nel
+        <a href="/posts/media-mobile-golden-cross-capitolo-4-fineco/">capitolo 4</a> sul caso reale con Fineco.
+      </p>
+
+      <h2>Cosa NON è</h2>
+      <p>
+        Non è una raccomandazione di investimento né un servizio di segnali operativi. È l'applicazione trasparente di una
+        regola pubblica, studiata nella letteratura dal 2007, che mostriamo in diretta perché i lettori possano seguirla
+        e verificarla. Prima di usare qualunque strategia, e in particolare gli ETF a leva, valuta il tuo profilo di
+        rischio, l'orizzonte e le conseguenze fiscali.
+      </p>
+    </article>
+
+    <div class="mx-auto max-w-3xl">
+      <Disclaimer />
+    </div>
+  </div>
+</BaseLayout>

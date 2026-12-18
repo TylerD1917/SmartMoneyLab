@@ -1,0 +1,2545 @@
+{
+ "aggiornato": "2026-12-18T09:09+00:00",
+ "regola": "media mobile 10 mesi",
+ "indici": [
+  {
+   "chiave": "sp500",
+   "nome": "S&P 500",
+   "ticker": "^GSPC",
+   "ufficiale": {
+    "data": "2026-11-30",
+    "segnale": 0,
+    "prezzo": 7344.73,
+    "media": 7344.8,
+    "distanza": -0.0,
+    "dal": "2026-11-30"
+   },
+   "provvisorio": {
+    "data": "2026-12-17",
+    "segnale": 0,
+    "prezzo": 7196.6,
+    "media": 7376.57,
+    "distanza": -2.44,
+    "soglia": 7396.57,
+    "distanza_soglia": -2.7,
+    "nel_mese_corrente": true
+   },
+   "statistiche": {
+    "dal": "1990-01-31",
+    "uscite": 26,
+    "tempo_investito": 76.3,
+    "uscite_anno": 0.7
+   },
+   "nuovo_cambio": false,
+   "periodi": [
+    {
+     "stato": "liquidita",
+     "dal": "2026-11-30",
+     "al": null,
+     "in_corso": true,
+     "mesi": 1,
+     "var_indice": -2.0
+    },
+    {
+     "stato": "investito",
+     "dal": "2026-04-30",
+     "al": "2026-11-30",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": 1.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2026-03-31",
+     "al": "2026-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 10.4
+    },
+    {
+     "stato": "investito",
+     "dal": "2025-05-30",
+     "al": "2026-03-31",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": 10.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2025-03-31",
+     "al": "2025-05-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 5.3
+    },
+    {
+     "stato": "investito",
+     "dal": "2023-11-30",
+     "al": "2025-03-31",
+     "in_corso": false,
+     "mesi": 16,
+     "var_indice": 22.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2023-10-31",
+     "al": "2023-11-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 8.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2023-01-31",
+     "al": "2023-10-31",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": 2.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-12-30",
+     "al": "2023-01-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 6.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2022-11-30",
+     "al": "2022-12-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -5.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-04-29",
+     "al": "2022-11-30",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": -1.3
+    },
+    {
+     "stato": "investito",
+     "dal": "2022-03-31",
+     "al": "2022-04-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -8.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-02-28",
+     "al": "2022-03-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 3.6
+    },
+    {
+     "stato": "investito",
+     "dal": "2020-05-29",
+     "al": "2022-02-28",
+     "in_corso": false,
+     "mesi": 21,
+     "var_indice": 43.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2020-02-28",
+     "al": "2020-05-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 3.0
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-06-28",
+     "al": "2020-02-28",
+     "in_corso": false,
+     "mesi": 8,
+     "var_indice": 0.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2019-05-31",
+     "al": "2019-06-28",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 6.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-02-28",
+     "al": "2019-05-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -1.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2018-12-31",
+     "al": "2019-02-28",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 11.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2018-11-30",
+     "al": "2018-12-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -9.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2018-10-31",
+     "al": "2018-11-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 1.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2016-03-31",
+     "al": "2018-10-31",
+     "in_corso": false,
+     "mesi": 31,
+     "var_indice": 31.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2015-12-31",
+     "al": "2016-03-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 0.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2015-10-30",
+     "al": "2015-12-31",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": -1.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2015-08-31",
+     "al": "2015-10-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 5.4
+    },
+    {
+     "stato": "investito",
+     "dal": "2012-01-31",
+     "al": "2015-08-31",
+     "in_corso": false,
+     "mesi": 43,
+     "var_indice": 50.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2011-08-31",
+     "al": "2012-01-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 7.7
+    },
+    {
+     "stato": "investito",
+     "dal": "2010-09-30",
+     "al": "2011-08-31",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": 6.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2010-08-31",
+     "al": "2010-09-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 8.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2010-07-30",
+     "al": "2010-08-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -4.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2010-05-28",
+     "al": "2010-07-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 1.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2009-06-30",
+     "al": "2010-05-28",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": 18.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2007-11-30",
+     "al": "2009-06-30",
+     "in_corso": false,
+     "mesi": 19,
+     "var_indice": -37.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2004-10-29",
+     "al": "2007-11-30",
+     "in_corso": false,
+     "mesi": 37,
+     "var_indice": 31.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2004-07-30",
+     "al": "2004-10-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 2.6
+    },
+    {
+     "stato": "investito",
+     "dal": "2003-04-30",
+     "al": "2004-07-30",
+     "in_corso": false,
+     "mesi": 15,
+     "var_indice": 20.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2002-04-30",
+     "al": "2003-04-30",
+     "in_corso": false,
+     "mesi": 12,
+     "var_indice": -14.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2002-03-28",
+     "al": "2002-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -6.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2000-09-29",
+     "al": "2002-03-28",
+     "in_corso": false,
+     "mesi": 18,
+     "var_indice": -20.1
+    },
+    {
+     "stato": "investito",
+     "dal": "1999-10-29",
+     "al": "2000-09-29",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": 5.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1999-09-30",
+     "al": "1999-10-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 6.3
+    },
+    {
+     "stato": "investito",
+     "dal": "1998-10-30",
+     "al": "1999-09-30",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": 16.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1998-08-31",
+     "al": "1998-10-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 14.8
+    },
+    {
+     "stato": "investito",
+     "dal": "1994-12-30",
+     "al": "1998-08-31",
+     "in_corso": false,
+     "mesi": 44,
+     "var_indice": 108.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1994-11-30",
+     "al": "1994-12-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 1.2
+    },
+    {
+     "stato": "investito",
+     "dal": "1994-08-31",
+     "al": "1994-11-30",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -4.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1994-03-31",
+     "al": "1994-08-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 6.7
+    },
+    {
+     "stato": "investito",
+     "dal": "1991-12-31",
+     "al": "1994-03-31",
+     "in_corso": false,
+     "mesi": 27,
+     "var_indice": 6.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1991-11-29",
+     "al": "1991-12-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 11.2
+    },
+    {
+     "stato": "investito",
+     "dal": "1991-01-31",
+     "al": "1991-11-29",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": 9.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1990-08-31",
+     "al": "1991-01-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 6.6
+    },
+    {
+     "stato": "investito",
+     "dal": "1990-05-31",
+     "al": "1990-08-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -10.7
+    }
+   ],
+   "grafico": [
+    {
+     "d": "2021-12-31",
+     "p": 4766.18,
+     "sma": 4381.97,
+     "s": 1
+    },
+    {
+     "d": "2022-01-31",
+     "p": 4515.55,
+     "sma": 4436.24,
+     "s": 1
+    },
+    {
+     "d": "2022-02-28",
+     "p": 4373.94,
+     "sma": 4455.51,
+     "s": 0
+    },
+    {
+     "d": "2022-03-31",
+     "p": 4530.41,
+     "sma": 4488.14,
+     "s": 1
+    },
+    {
+     "d": "2022-04-29",
+     "p": 4131.93,
+     "sma": 4471.59,
+     "s": 0
+    },
+    {
+     "d": "2022-05-31",
+     "p": 4132.15,
+     "sma": 4445.28,
+     "s": 0
+    },
+    {
+     "d": "2022-06-30",
+     "p": 3785.38,
+     "sma": 4371.55,
+     "s": 0
+    },
+    {
+     "d": "2022-07-29",
+     "p": 4130.29,
+     "sma": 4353.82,
+     "s": 0
+    },
+    {
+     "d": "2022-08-31",
+     "p": 3955.0,
+     "sma": 4288.78,
+     "s": 0
+    },
+    {
+     "d": "2022-09-30",
+     "p": 3585.62,
+     "sma": 4190.65,
+     "s": 0
+    },
+    {
+     "d": "2022-10-31",
+     "p": 3871.98,
+     "sma": 4101.23,
+     "s": 0
+    },
+    {
+     "d": "2022-11-30",
+     "p": 4080.11,
+     "sma": 4057.68,
+     "s": 1
+    },
+    {
+     "d": "2022-12-30",
+     "p": 3839.5,
+     "sma": 4004.24,
+     "s": 0
+    },
+    {
+     "d": "2023-01-31",
+     "p": 4076.6,
+     "sma": 3958.86,
+     "s": 1
+    },
+    {
+     "d": "2023-02-28",
+     "p": 3970.15,
+     "sma": 3942.68,
+     "s": 1
+    },
+    {
+     "d": "2023-03-31",
+     "p": 4109.31,
+     "sma": 3940.39,
+     "s": 1
+    },
+    {
+     "d": "2023-04-28",
+     "p": 4169.48,
+     "sma": 3978.8,
+     "s": 1
+    },
+    {
+     "d": "2023-05-31",
+     "p": 4179.83,
+     "sma": 3983.76,
+     "s": 1
+    },
+    {
+     "d": "2023-06-30",
+     "p": 4450.38,
+     "sma": 4033.3,
+     "s": 1
+    },
+    {
+     "d": "2023-07-31",
+     "p": 4588.96,
+     "sma": 4133.63,
+     "s": 1
+    },
+    {
+     "d": "2023-08-31",
+     "p": 4507.66,
+     "sma": 4197.2,
+     "s": 1
+    },
+    {
+     "d": "2023-09-29",
+     "p": 4288.05,
+     "sma": 4217.99,
+     "s": 1
+    },
+    {
+     "d": "2023-10-31",
+     "p": 4193.8,
+     "sma": 4253.42,
+     "s": 0
+    },
+    {
+     "d": "2023-11-30",
+     "p": 4567.8,
+     "sma": 4302.54,
+     "s": 1
+    },
+    {
+     "d": "2023-12-29",
+     "p": 4769.83,
+     "sma": 4382.51,
+     "s": 1
+    },
+    {
+     "d": "2024-01-31",
+     "p": 4845.65,
+     "sma": 4456.14,
+     "s": 1
+    },
+    {
+     "d": "2024-02-29",
+     "p": 5096.27,
+     "sma": 4548.82,
+     "s": 1
+    },
+    {
+     "d": "2024-03-28",
+     "p": 5254.35,
+     "sma": 4656.27,
+     "s": 1
+    },
+    {
+     "d": "2024-04-30",
+     "p": 5035.69,
+     "sma": 4714.81,
+     "s": 1
+    },
+    {
+     "d": "2024-05-31",
+     "p": 5277.51,
+     "sma": 4783.66,
+     "s": 1
+    },
+    {
+     "d": "2024-06-28",
+     "p": 5460.48,
+     "sma": 4878.94,
+     "s": 1
+    },
+    {
+     "d": "2024-07-31",
+     "p": 5522.3,
+     "sma": 5002.37,
+     "s": 1
+    },
+    {
+     "d": "2024-08-30",
+     "p": 5648.4,
+     "sma": 5147.83,
+     "s": 1
+    },
+    {
+     "d": "2024-09-30",
+     "p": 5762.48,
+     "sma": 5267.3,
+     "s": 1
+    },
+    {
+     "d": "2024-10-31",
+     "p": 5705.45,
+     "sma": 5360.86,
+     "s": 1
+    },
+    {
+     "d": "2024-11-29",
+     "p": 6032.38,
+     "sma": 5479.53,
+     "s": 1
+    },
+    {
+     "d": "2024-12-31",
+     "p": 5881.63,
+     "sma": 5558.07,
+     "s": 1
+    },
+    {
+     "d": "2025-01-31",
+     "p": 6040.53,
+     "sma": 5636.68,
+     "s": 1
+    },
+    {
+     "d": "2025-02-28",
+     "p": 5954.5,
+     "sma": 5728.57,
+     "s": 1
+    },
+    {
+     "d": "2025-03-31",
+     "p": 5611.85,
+     "sma": 5762.0,
+     "s": 0
+    },
+    {
+     "d": "2025-04-30",
+     "p": 5569.06,
+     "sma": 5772.86,
+     "s": 0
+    },
+    {
+     "d": "2025-05-30",
+     "p": 5911.69,
+     "sma": 5811.8,
+     "s": 1
+    },
+    {
+     "d": "2025-06-30",
+     "p": 6204.95,
+     "sma": 5867.45,
+     "s": 1
+    },
+    {
+     "d": "2025-07-31",
+     "p": 6339.39,
+     "sma": 5925.14,
+     "s": 1
+    },
+    {
+     "d": "2025-08-29",
+     "p": 6460.26,
+     "sma": 6000.62,
+     "s": 1
+    },
+    {
+     "d": "2025-09-30",
+     "p": 6688.46,
+     "sma": 6066.23,
+     "s": 1
+    },
+    {
+     "d": "2025-10-31",
+     "p": 6840.2,
+     "sma": 6162.09,
+     "s": 1
+    },
+    {
+     "d": "2025-11-28",
+     "p": 6849.09,
+     "sma": 6242.95,
+     "s": 1
+    },
+    {
+     "d": "2025-12-31",
+     "p": 6845.5,
+     "sma": 6332.05,
+     "s": 1
+    },
+    {
+     "d": "2026-01-30",
+     "p": 6939.03,
+     "sma": 6464.76,
+     "s": 1
+    },
+    {
+     "d": "2026-02-27",
+     "p": 6878.88,
+     "sma": 6595.74,
+     "s": 1
+    },
+    {
+     "d": "2026-03-31",
+     "p": 6528.52,
+     "sma": 6657.43,
+     "s": 0
+    },
+    {
+     "d": "2026-04-30",
+     "p": 7209.01,
+     "sma": 6757.83,
+     "s": 1
+    },
+    {
+     "d": "2026-05-29",
+     "p": 7580.06,
+     "sma": 6881.9,
+     "s": 1
+    },
+    {
+     "d": "2026-06-30",
+     "p": 7499.36,
+     "sma": 6985.81,
+     "s": 1
+    },
+    {
+     "d": "2026-07-31",
+     "p": 7489.72,
+     "sma": 7065.94,
+     "s": 1
+    },
+    {
+     "d": "2026-08-31",
+     "p": 7686.14,
+     "sma": 7150.53,
+     "s": 1
+    },
+    {
+     "d": "2026-09-30",
+     "p": 7651.54,
+     "sma": 7230.78,
+     "s": 1
+    },
+    {
+     "d": "2026-10-30",
+     "p": 7580.07,
+     "sma": 7304.23,
+     "s": 1
+    },
+    {
+     "d": "2026-11-30",
+     "p": 7344.73,
+     "sma": 7344.8,
+     "s": 0
+    },
+    {
+     "d": "2026-12-17",
+     "p": 7196.6,
+     "sma": 7376.57,
+     "s": 0,
+     "provvisorio": true
+    }
+   ]
+  },
+  {
+   "chiave": "nasdaq100",
+   "nome": "Nasdaq-100",
+   "ticker": "^NDX",
+   "ufficiale": {
+    "data": "2026-11-30",
+    "segnale": 0,
+    "prezzo": 27065.43,
+    "media": 28035.18,
+    "distanza": -3.46,
+    "dal": "2026-11-30"
+   },
+   "provvisorio": {
+    "data": "2026-12-17",
+    "segnale": 0,
+    "prezzo": 27406.29,
+    "media": 28279.81,
+    "distanza": -3.09,
+    "soglia": 28376.87,
+    "distanza_soglia": -3.42,
+    "nel_mese_corrente": true
+   },
+   "statistiche": {
+    "dal": "1990-01-31",
+    "uscite": 31,
+    "tempo_investito": 74.3,
+    "uscite_anno": 0.84
+   },
+   "nuovo_cambio": false,
+   "periodi": [
+    {
+     "stato": "liquidita",
+     "dal": "2026-11-30",
+     "al": null,
+     "in_corso": true,
+     "mesi": 1,
+     "var_indice": 1.3
+    },
+    {
+     "stato": "investito",
+     "dal": "2026-04-30",
+     "al": "2026-11-30",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": -1.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2026-03-31",
+     "al": "2026-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 15.6
+    },
+    {
+     "stato": "investito",
+     "dal": "2025-05-30",
+     "al": "2026-03-31",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": 11.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2025-03-31",
+     "al": "2025-05-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 10.7
+    },
+    {
+     "stato": "investito",
+     "dal": "2023-01-31",
+     "al": "2025-03-31",
+     "in_corso": false,
+     "mesi": 26,
+     "var_indice": 59.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-01-31",
+     "al": "2023-01-31",
+     "in_corso": false,
+     "mesi": 12,
+     "var_indice": -18.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2020-04-30",
+     "al": "2022-01-31",
+     "in_corso": false,
+     "mesi": 21,
+     "var_indice": 65.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2020-03-31",
+     "al": "2020-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 15.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-06-28",
+     "al": "2020-03-31",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": 1.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2019-05-31",
+     "al": "2019-06-28",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.6
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-02-28",
+     "al": "2019-05-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 0.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2018-10-31",
+     "al": "2019-02-28",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 1.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2016-07-29",
+     "al": "2018-10-31",
+     "in_corso": false,
+     "mesi": 27,
+     "var_indice": 47.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2016-06-30",
+     "al": "2016-07-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2016-05-31",
+     "al": "2016-06-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -2.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2016-04-29",
+     "al": "2016-05-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 4.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2016-03-31",
+     "al": "2016-04-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -3.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2016-01-29",
+     "al": "2016-03-31",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 4.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2015-10-30",
+     "al": "2016-01-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -8.0
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2015-08-31",
+     "al": "2015-10-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 8.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2013-01-31",
+     "al": "2015-08-31",
+     "in_corso": false,
+     "mesi": 31,
+     "var_indice": 56.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2012-10-31",
+     "al": "2013-01-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 3.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2012-01-31",
+     "al": "2012-10-31",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": 7.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2011-11-30",
+     "al": "2012-01-31",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 7.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2011-10-31",
+     "al": "2011-11-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -2.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2011-08-31",
+     "al": "2011-10-31",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 5.3
+    },
+    {
+     "stato": "investito",
+     "dal": "2010-09-30",
+     "al": "2011-08-31",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": 12.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2010-08-31",
+     "al": "2010-09-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 13.0
+    },
+    {
+     "stato": "investito",
+     "dal": "2010-07-30",
+     "al": "2010-08-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -5.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2010-06-30",
+     "al": "2010-07-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2009-05-29",
+     "al": "2010-06-30",
+     "in_corso": false,
+     "mesi": 13,
+     "var_indice": 21.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2008-06-30",
+     "al": "2009-05-29",
+     "in_corso": false,
+     "mesi": 11,
+     "var_indice": -21.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2008-05-30",
+     "al": "2008-06-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -9.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2008-01-31",
+     "al": "2008-05-30",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 10.4
+    },
+    {
+     "stato": "investito",
+     "dal": "2006-09-29",
+     "al": "2008-01-31",
+     "in_corso": false,
+     "mesi": 16,
+     "var_indice": 11.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2006-05-31",
+     "al": "2006-09-29",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 4.7
+    },
+    {
+     "stato": "investito",
+     "dal": "2005-07-29",
+     "al": "2006-05-31",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": -1.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2005-06-30",
+     "al": "2005-07-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2005-05-31",
+     "al": "2005-06-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -3.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2005-03-31",
+     "al": "2005-05-31",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 4.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2004-10-29",
+     "al": "2005-03-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": -0.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2004-07-30",
+     "al": "2004-10-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 6.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2004-05-28",
+     "al": "2004-07-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": -4.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2004-04-30",
+     "al": "2004-05-28",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 4.6
+    },
+    {
+     "stato": "investito",
+     "dal": "2003-02-28",
+     "al": "2004-04-30",
+     "in_corso": false,
+     "mesi": 14,
+     "var_indice": 38.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2000-09-29",
+     "al": "2003-02-28",
+     "in_corso": false,
+     "mesi": 29,
+     "var_indice": -71.7
+    },
+    {
+     "stato": "investito",
+     "dal": "2000-06-30",
+     "al": "2000-09-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -5.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2000-05-31",
+     "al": "2000-06-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 13.2
+    },
+    {
+     "stato": "investito",
+     "dal": "1998-09-30",
+     "al": "2000-05-31",
+     "in_corso": false,
+     "mesi": 20,
+     "var_indice": 147.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1998-08-31",
+     "al": "1998-09-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 18.0
+    },
+    {
+     "stato": "investito",
+     "dal": "1998-01-30",
+     "al": "1998-08-31",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": 6.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1997-12-31",
+     "al": "1998-01-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 8.1
+    },
+    {
+     "stato": "investito",
+     "dal": "1994-08-31",
+     "al": "1997-12-31",
+     "in_corso": false,
+     "mesi": 40,
+     "var_indice": 149.0
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1994-03-31",
+     "al": "1994-08-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 3.9
+    },
+    {
+     "stato": "investito",
+     "dal": "1993-08-31",
+     "al": "1994-03-31",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": 2.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1993-07-30",
+     "al": "1993-08-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 5.6
+    },
+    {
+     "stato": "investito",
+     "dal": "1992-10-30",
+     "al": "1993-07-30",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": 7.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1992-06-30",
+     "al": "1992-10-30",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 9.3
+    },
+    {
+     "stato": "investito",
+     "dal": "1991-01-31",
+     "al": "1992-06-30",
+     "in_corso": false,
+     "mesi": 17,
+     "var_indice": 29.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1990-08-31",
+     "al": "1991-01-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 20.0
+    },
+    {
+     "stato": "investito",
+     "dal": "1990-05-31",
+     "al": "1990-08-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -18.0
+    }
+   ],
+   "grafico": [
+    {
+     "d": "2021-12-31",
+     "p": 16320.08,
+     "sma": 14873.2,
+     "s": 1
+    },
+    {
+     "d": "2022-01-31",
+     "p": 14930.05,
+     "sma": 15057.06,
+     "s": 0
+    },
+    {
+     "d": "2022-02-28",
+     "p": 14237.81,
+     "sma": 15094.77,
+     "s": 0
+    },
+    {
+     "d": "2022-03-31",
+     "p": 14838.49,
+     "sma": 15209.96,
+     "s": 0
+    },
+    {
+     "d": "2022-04-29",
+     "p": 12854.8,
+     "sma": 15039.96,
+     "s": 0
+    },
+    {
+     "d": "2022-05-31",
+     "p": 12642.1,
+     "sma": 14808.18,
+     "s": 0
+    },
+    {
+     "d": "2022-06-30",
+     "p": 11503.72,
+     "sma": 14400.31,
+     "s": 0
+    },
+    {
+     "d": "2022-07-29",
+     "p": 12947.97,
+     "sma": 14226.14,
+     "s": 0
+    },
+    {
+     "d": "2022-08-31",
+     "p": 12272.03,
+     "sma": 13868.3,
+     "s": 0
+    },
+    {
+     "d": "2022-09-30",
+     "p": 10971.22,
+     "sma": 13351.83,
+     "s": 0
+    },
+    {
+     "d": "2022-10-31",
+     "p": 11405.57,
+     "sma": 12860.38,
+     "s": 0
+    },
+    {
+     "d": "2022-11-30",
+     "p": 12030.06,
+     "sma": 12570.38,
+     "s": 0
+    },
+    {
+     "d": "2022-12-30",
+     "p": 10939.76,
+     "sma": 12240.57,
+     "s": 0
+    },
+    {
+     "d": "2023-01-31",
+     "p": 12101.93,
+     "sma": 11966.92,
+     "s": 1
+    },
+    {
+     "d": "2023-02-28",
+     "p": 12042.12,
+     "sma": 11885.65,
+     "s": 1
+    },
+    {
+     "d": "2023-03-31",
+     "p": 13181.35,
+     "sma": 11939.57,
+     "s": 1
+    },
+    {
+     "d": "2023-04-28",
+     "p": 13245.99,
+     "sma": 12113.8,
+     "s": 1
+    },
+    {
+     "d": "2023-05-31",
+     "p": 14254.09,
+     "sma": 12244.41,
+     "s": 1
+    },
+    {
+     "d": "2023-06-30",
+     "p": 15179.21,
+     "sma": 12535.13,
+     "s": 1
+    },
+    {
+     "d": "2023-07-31",
+     "p": 15757.0,
+     "sma": 13013.71,
+     "s": 1
+    },
+    {
+     "d": "2023-08-31",
+     "p": 15501.07,
+     "sma": 13423.26,
+     "s": 1
+    },
+    {
+     "d": "2023-09-29",
+     "p": 14715.24,
+     "sma": 13691.78,
+     "s": 1
+    },
+    {
+     "d": "2023-10-31",
+     "p": 14409.78,
+     "sma": 14038.78,
+     "s": 1
+    },
+    {
+     "d": "2023-11-30",
+     "p": 15947.87,
+     "sma": 14423.37,
+     "s": 1
+    },
+    {
+     "d": "2023-12-29",
+     "p": 16825.93,
+     "sma": 14901.75,
+     "s": 1
+    },
+    {
+     "d": "2024-01-31",
+     "p": 17137.24,
+     "sma": 15297.34,
+     "s": 1
+    },
+    {
+     "d": "2024-02-29",
+     "p": 18043.85,
+     "sma": 15777.13,
+     "s": 1
+    },
+    {
+     "d": "2024-03-28",
+     "p": 18254.69,
+     "sma": 16177.19,
+     "s": 1
+    },
+    {
+     "d": "2024-04-30",
+     "p": 17440.69,
+     "sma": 16403.34,
+     "s": 1
+    },
+    {
+     "d": "2024-05-31",
+     "p": 18536.65,
+     "sma": 16681.3,
+     "s": 1
+    },
+    {
+     "d": "2024-06-28",
+     "p": 19682.87,
+     "sma": 17099.48,
+     "s": 1
+    },
+    {
+     "d": "2024-07-31",
+     "p": 19362.43,
+     "sma": 17564.2,
+     "s": 1
+    },
+    {
+     "d": "2024-08-30",
+     "p": 19574.64,
+     "sma": 18080.69,
+     "s": 1
+    },
+    {
+     "d": "2024-09-30",
+     "p": 20060.69,
+     "sma": 18491.97,
+     "s": 1
+    },
+    {
+     "d": "2024-10-31",
+     "p": 19890.42,
+     "sma": 18798.42,
+     "s": 1
+    },
+    {
+     "d": "2024-11-29",
+     "p": 20930.37,
+     "sma": 19177.73,
+     "s": 1
+    },
+    {
+     "d": "2024-12-31",
+     "p": 21012.17,
+     "sma": 19474.56,
+     "s": 1
+    },
+    {
+     "d": "2025-01-31",
+     "p": 21478.05,
+     "sma": 19796.9,
+     "s": 1
+    },
+    {
+     "d": "2025-02-28",
+     "p": 20884.41,
+     "sma": 20141.27,
+     "s": 1
+    },
+    {
+     "d": "2025-03-31",
+     "p": 19278.45,
+     "sma": 20215.45,
+     "s": 0
+    },
+    {
+     "d": "2025-04-30",
+     "p": 19571.02,
+     "sma": 20204.26,
+     "s": 0
+    },
+    {
+     "d": "2025-05-30",
+     "p": 21340.99,
+     "sma": 20402.12,
+     "s": 1
+    },
+    {
+     "d": "2025-06-30",
+     "p": 22679.01,
+     "sma": 20712.56,
+     "s": 1
+    },
+    {
+     "d": "2025-07-31",
+     "p": 23218.12,
+     "sma": 21028.3,
+     "s": 1
+    },
+    {
+     "d": "2025-08-29",
+     "p": 23415.42,
+     "sma": 21380.8,
+     "s": 1
+    },
+    {
+     "d": "2025-09-30",
+     "p": 24679.99,
+     "sma": 21755.76,
+     "s": 1
+    },
+    {
+     "d": "2025-10-31",
+     "p": 25858.13,
+     "sma": 22240.36,
+     "s": 1
+    },
+    {
+     "d": "2025-11-28",
+     "p": 25434.89,
+     "sma": 22636.04,
+     "s": 1
+    },
+    {
+     "d": "2025-12-31",
+     "p": 25249.85,
+     "sma": 23072.59,
+     "s": 1
+    },
+    {
+     "d": "2026-01-30",
+     "p": 25552.39,
+     "sma": 23699.98,
+     "s": 1
+    },
+    {
+     "d": "2026-02-27",
+     "p": 24960.04,
+     "sma": 24238.88,
+     "s": 1
+    },
+    {
+     "d": "2026-03-31",
+     "p": 23740.19,
+     "sma": 24478.8,
+     "s": 0
+    },
+    {
+     "d": "2026-04-30",
+     "p": 27452.12,
+     "sma": 24956.11,
+     "s": 1
+    },
+    {
+     "d": "2026-05-29",
+     "p": 30333.18,
+     "sma": 25667.62,
+     "s": 1
+    },
+    {
+     "d": "2026-06-30",
+     "p": 30276.35,
+     "sma": 26353.71,
+     "s": 1
+    },
+    {
+     "d": "2026-07-31",
+     "p": 28274.2,
+     "sma": 26713.13,
+     "s": 1
+    },
+    {
+     "d": "2026-08-31",
+     "p": 29456.97,
+     "sma": 27073.02,
+     "s": 1
+    },
+    {
+     "d": "2026-09-30",
+     "p": 30408.5,
+     "sma": 27570.38,
+     "s": 1
+    },
+    {
+     "d": "2026-10-30",
+     "p": 28384.85,
+     "sma": 27883.88,
+     "s": 1
+    },
+    {
+     "d": "2026-11-30",
+     "p": 27065.43,
+     "sma": 28035.18,
+     "s": 0
+    },
+    {
+     "d": "2026-12-17",
+     "p": 27406.29,
+     "sma": 28279.81,
+     "s": 0,
+     "provvisorio": true
+    }
+   ]
+  },
+  {
+   "chiave": "msciworld",
+   "nome": "MSCI World",
+   "ticker": "^990100-USD-STRD",
+   "ufficiale": {
+    "data": "2026-11-30",
+    "segnale": 0,
+    "prezzo": 4704.6,
+    "media": 4745.14,
+    "distanza": -0.85,
+    "dal": "2026-11-30"
+   },
+   "provvisorio": {
+    "data": "2026-12-18",
+    "segnale": 0,
+    "prezzo": 4608.0,
+    "media": 4750.26,
+    "distanza": -2.99,
+    "soglia": 4766.07,
+    "distanza_soglia": -3.32,
+    "nel_mese_corrente": true
+   },
+   "statistiche": {
+    "dal": "1990-01-31",
+    "uscite": 27,
+    "tempo_investito": 71.1,
+    "uscite_anno": 0.73
+   },
+   "nuovo_cambio": false,
+   "periodi": [
+    {
+     "stato": "liquidita",
+     "dal": "2026-11-30",
+     "al": null,
+     "in_corso": true,
+     "mesi": 1,
+     "var_indice": -2.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2026-04-30",
+     "al": "2026-11-30",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": 0.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2026-03-31",
+     "al": "2026-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 9.4
+    },
+    {
+     "stato": "investito",
+     "dal": "2025-05-30",
+     "al": "2026-03-31",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": 10.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2025-03-31",
+     "al": "2025-05-30",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 6.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2023-11-30",
+     "al": "2025-03-31",
+     "in_corso": false,
+     "mesi": 16,
+     "var_indice": 20.0
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2023-10-31",
+     "al": "2023-11-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 9.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2023-01-31",
+     "al": "2023-10-31",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": -0.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-12-30",
+     "al": "2023-01-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.0
+    },
+    {
+     "stato": "investito",
+     "dal": "2022-11-30",
+     "al": "2022-12-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -4.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2022-01-31",
+     "al": "2022-11-30",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": -11.1
+    },
+    {
+     "stato": "investito",
+     "dal": "2020-06-30",
+     "al": "2022-01-31",
+     "in_corso": false,
+     "mesi": 19,
+     "var_indice": 38.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2020-02-28",
+     "al": "2020-06-30",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 2.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-06-28",
+     "al": "2020-02-28",
+     "in_corso": false,
+     "mesi": 8,
+     "var_indice": -1.7
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2019-05-31",
+     "al": "2019-06-28",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 6.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2019-02-28",
+     "al": "2019-05-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -1.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2018-10-31",
+     "al": "2019-02-28",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 3.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2016-04-29",
+     "al": "2018-10-31",
+     "in_corso": false,
+     "mesi": 30,
+     "var_indice": 21.0
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2015-08-31",
+     "al": "2016-04-29",
+     "in_corso": false,
+     "mesi": 8,
+     "var_indice": 1.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2015-02-27",
+     "al": "2015-08-31",
+     "in_corso": false,
+     "mesi": 6,
+     "var_indice": -7.2
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2014-12-31",
+     "al": "2015-02-27",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 3.7
+    },
+    {
+     "stato": "investito",
+     "dal": "2012-06-29",
+     "al": "2014-12-31",
+     "in_corso": false,
+     "mesi": 30,
+     "var_indice": 38.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2012-05-31",
+     "al": "2012-06-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 4.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2012-02-29",
+     "al": "2012-05-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -9.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2011-07-29",
+     "al": "2012-02-29",
+     "in_corso": false,
+     "mesi": 7,
+     "var_indice": -0.8
+    },
+    {
+     "stato": "investito",
+     "dal": "2010-09-30",
+     "al": "2011-07-29",
+     "in_corso": false,
+     "mesi": 10,
+     "var_indice": 10.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2010-05-28",
+     "al": "2010-09-30",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 9.2
+    },
+    {
+     "stato": "investito",
+     "dal": "2009-05-29",
+     "al": "2010-05-28",
+     "in_corso": false,
+     "mesi": 12,
+     "var_indice": 11.4
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2007-12-31",
+     "al": "2009-05-29",
+     "in_corso": false,
+     "mesi": 17,
+     "var_indice": -38.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2004-10-29",
+     "al": "2007-12-31",
+     "in_corso": false,
+     "mesi": 38,
+     "var_indice": 48.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2004-07-30",
+     "al": "2004-10-29",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 5.0
+    },
+    {
+     "stato": "investito",
+     "dal": "2003-04-30",
+     "al": "2004-07-30",
+     "in_corso": false,
+     "mesi": 15,
+     "var_indice": 25.1
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2002-04-30",
+     "al": "2003-04-30",
+     "in_corso": false,
+     "mesi": 12,
+     "var_indice": -15.9
+    },
+    {
+     "stato": "investito",
+     "dal": "2002-03-29",
+     "al": "2002-04-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -3.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2000-09-29",
+     "al": "2002-03-29",
+     "in_corso": false,
+     "mesi": 18,
+     "var_indice": -23.5
+    },
+    {
+     "stato": "investito",
+     "dal": "2000-08-31",
+     "al": "2000-09-29",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -4.5
+    },
+    {
+     "stato": "liquidita",
+     "dal": "2000-07-31",
+     "al": "2000-08-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 3.4
+    },
+    {
+     "stato": "investito",
+     "dal": "1998-11-30",
+     "al": "2000-07-31",
+     "in_corso": false,
+     "mesi": 20,
+     "var_indice": 18.8
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1998-08-31",
+     "al": "1998-11-30",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": 15.4
+    },
+    {
+     "stato": "investito",
+     "dal": "1996-08-30",
+     "al": "1998-08-31",
+     "in_corso": false,
+     "mesi": 24,
+     "var_indice": 26.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1996-07-31",
+     "al": "1996-08-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 2.6
+    },
+    {
+     "stato": "investito",
+     "dal": "1995-03-31",
+     "al": "1996-07-31",
+     "in_corso": false,
+     "mesi": 16,
+     "var_indice": 16.9
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1994-11-30",
+     "al": "1995-03-31",
+     "in_corso": false,
+     "mesi": 4,
+     "var_indice": 4.2
+    },
+    {
+     "stato": "investito",
+     "dal": "1993-02-26",
+     "al": "1994-11-30",
+     "in_corso": false,
+     "mesi": 21,
+     "var_indice": 20.3
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1992-06-30",
+     "al": "1993-02-26",
+     "in_corso": false,
+     "mesi": 8,
+     "var_indice": 2.7
+    },
+    {
+     "stato": "investito",
+     "dal": "1992-05-29",
+     "al": "1992-06-30",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -3.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1992-03-31",
+     "al": "1992-05-29",
+     "in_corso": false,
+     "mesi": 2,
+     "var_indice": 5.0
+    },
+    {
+     "stato": "investito",
+     "dal": "1991-12-31",
+     "al": "1992-03-31",
+     "in_corso": false,
+     "mesi": 3,
+     "var_indice": -8.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1991-11-29",
+     "al": "1991-12-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": 7.1
+    },
+    {
+     "stato": "investito",
+     "dal": "1991-02-28",
+     "al": "1991-11-29",
+     "in_corso": false,
+     "mesi": 9,
+     "var_indice": -4.0
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1990-08-31",
+     "al": "1991-02-28",
+     "in_corso": false,
+     "mesi": 6,
+     "var_indice": 9.8
+    },
+    {
+     "stato": "investito",
+     "dal": "1990-07-31",
+     "al": "1990-08-31",
+     "in_corso": false,
+     "mesi": 1,
+     "var_indice": -9.6
+    },
+    {
+     "stato": "liquidita",
+     "dal": "1990-02-28",
+     "al": "1990-07-31",
+     "in_corso": false,
+     "mesi": 5,
+     "var_indice": 1.6
+    }
+   ],
+   "grafico": [
+    {
+     "d": "2021-12-31",
+     "p": 3231.7,
+     "sma": 3047.25,
+     "s": 1
+    },
+    {
+     "d": "2022-01-31",
+     "p": 3059.1,
+     "sma": 3071.99,
+     "s": 0
+    },
+    {
+     "d": "2022-02-28",
+     "p": 2978.0,
+     "sma": 3075.91,
+     "s": 0
+    },
+    {
+     "d": "2022-03-31",
+     "p": 3053.1,
+     "sma": 3083.29,
+     "s": 0
+    },
+    {
+     "d": "2022-04-29",
+     "p": 2795.6,
+     "sma": 3061.13,
+     "s": 0
+    },
+    {
+     "d": "2022-05-31",
+     "p": 2791.0,
+     "sma": 3033.3,
+     "s": 0
+    },
+    {
+     "d": "2022-06-30",
+     "p": 2546.2,
+     "sma": 2973.78,
+     "s": 0
+    },
+    {
+     "d": "2022-07-29",
+     "p": 2746.4,
+     "sma": 2947.76,
+     "s": 0
+    },
+    {
+     "d": "2022-08-31",
+     "p": 2627.3,
+     "sma": 2893.02,
+     "s": 0
+    },
+    {
+     "d": "2022-09-30",
+     "p": 2378.7,
+     "sma": 2820.71,
+     "s": 0
+    },
+    {
+     "d": "2022-10-31",
+     "p": 2547.7,
+     "sma": 2752.31,
+     "s": 0
+    },
+    {
+     "d": "2022-11-30",
+     "p": 2720.9,
+     "sma": 2718.49,
+     "s": 1
+    },
+    {
+     "d": "2022-12-30",
+     "p": 2602.7,
+     "sma": 2680.96,
+     "s": 0
+    },
+    {
+     "d": "2023-01-31",
+     "p": 2785.0,
+     "sma": 2654.15,
+     "s": 1
+    },
+    {
+     "d": "2023-02-28",
+     "p": 2714.6,
+     "sma": 2646.05,
+     "s": 1
+    },
+    {
+     "d": "2023-03-31",
+     "p": 2791.4,
+     "sma": 2646.09,
+     "s": 1
+    },
+    {
+     "d": "2023-04-28",
+     "p": 2835.9,
+     "sma": 2675.06,
+     "s": 1
+    },
+    {
+     "d": "2023-05-31",
+     "p": 2800.6,
+     "sma": 2680.48,
+     "s": 1
+    },
+    {
+     "d": "2023-06-30",
+     "p": 2966.7,
+     "sma": 2714.42,
+     "s": 1
+    },
+    {
+     "d": "2023-07-31",
+     "p": 3064.3,
+     "sma": 2782.98,
+     "s": 1
+    },
+    {
+     "d": "2023-08-31",
+     "p": 2986.0,
+     "sma": 2826.81,
+     "s": 1
+    },
+    {
+     "d": "2023-09-29",
+     "p": 2853.2,
+     "sma": 2840.04,
+     "s": 1
+    },
+    {
+     "d": "2023-10-31",
+     "p": 2768.6,
+     "sma": 2856.63,
+     "s": 0
+    },
+    {
+     "d": "2023-11-30",
+     "p": 3023.6,
+     "sma": 2880.49,
+     "s": 1
+    },
+    {
+     "d": "2023-12-29",
+     "p": 3169.2,
+     "sma": 2925.95,
+     "s": 1
+    },
+    {
+     "d": "2024-01-31",
+     "p": 3205.3,
+     "sma": 2967.34,
+     "s": 1
+    },
+    {
+     "d": "2024-02-29",
+     "p": 3337.2,
+     "sma": 3017.47,
+     "s": 1
+    },
+    {
+     "d": "2024-03-28",
+     "p": 3436.8,
+     "sma": 3081.09,
+     "s": 1
+    },
+    {
+     "d": "2024-04-30",
+     "p": 3305.3,
+     "sma": 3114.95,
+     "s": 1
+    },
+    {
+     "d": "2024-05-31",
+     "p": 3445.2,
+     "sma": 3153.04,
+     "s": 1
+    },
+    {
+     "d": "2024-06-28",
+     "p": 3511.8,
+     "sma": 3205.62,
+     "s": 1
+    },
+    {
+     "d": "2024-07-31",
+     "p": 3571.6,
+     "sma": 3277.46,
+     "s": 1
+    },
+    {
+     "d": "2024-08-30",
+     "p": 3661.2,
+     "sma": 3366.72,
+     "s": 1
+    },
+    {
+     "d": "2024-09-30",
+     "p": 3723.0,
+     "sma": 3436.66,
+     "s": 1
+    },
+    {
+     "d": "2024-10-31",
+     "p": 3647.1,
+     "sma": 3484.45,
+     "s": 1
+    },
+    {
+     "d": "2024-11-29",
+     "p": 3810.1,
+     "sma": 3544.93,
+     "s": 1
+    },
+    {
+     "d": "2024-12-31",
+     "p": 3707.8,
+     "sma": 3581.99,
+     "s": 1
+    },
+    {
+     "d": "2025-01-31",
+     "p": 3836.6,
+     "sma": 3621.97,
+     "s": 1
+    },
+    {
+     "d": "2025-02-28",
+     "p": 3805.3,
+     "sma": 3671.97,
+     "s": 1
+    },
+    {
+     "d": "2025-03-31",
+     "p": 3628.6,
+     "sma": 3690.31,
+     "s": 0
+    },
+    {
+     "d": "2025-04-30",
+     "p": 3655.5,
+     "sma": 3704.68,
+     "s": 0
+    },
+    {
+     "d": "2025-05-30",
+     "p": 3863.5,
+     "sma": 3733.87,
+     "s": 1
+    },
+    {
+     "d": "2025-06-30",
+     "p": 4026.4,
+     "sma": 3770.39,
+     "s": 1
+    },
+    {
+     "d": "2025-07-31",
+     "p": 4076.0,
+     "sma": 3805.69,
+     "s": 1
+    },
+    {
+     "d": "2025-08-29",
+     "p": 4177.7,
+     "sma": 3858.75,
+     "s": 1
+    },
+    {
+     "d": "2025-09-30",
+     "p": 4306.7,
+     "sma": 3908.41,
+     "s": 1
+    },
+    {
+     "d": "2025-10-31",
+     "p": 4390.4,
+     "sma": 3976.67,
+     "s": 1
+    },
+    {
+     "d": "2025-11-28",
+     "p": 4398.4,
+     "sma": 4032.85,
+     "s": 1
+    },
+    {
+     "d": "2025-12-31",
+     "p": 4430.4,
+     "sma": 4095.36,
+     "s": 1
+    },
+    {
+     "d": "2026-01-30",
+     "p": 4527.6,
+     "sma": 4185.26,
+     "s": 1
+    },
+    {
+     "d": "2026-02-27",
+     "p": 4556.8,
+     "sma": 4275.39,
+     "s": 1
+    },
+    {
+     "d": "2026-03-31",
+     "p": 4258.3,
+     "sma": 4314.87,
+     "s": 0
+    },
+    {
+     "d": "2026-04-30",
+     "p": 4660.7,
+     "sma": 4378.3,
+     "s": 1
+    },
+    {
+     "d": "2026-05-29",
+     "p": 4864.6,
+     "sma": 4457.16,
+     "s": 1
+    },
+    {
+     "d": "2026-06-30",
+     "p": 4825.5,
+     "sma": 4521.94,
+     "s": 1
+    },
+    {
+     "d": "2026-07-31",
+     "p": 4847.9,
+     "sma": 4576.06,
+     "s": 1
+    },
+    {
+     "d": "2026-08-31",
+     "p": 4967.9,
+     "sma": 4633.81,
+     "s": 1
+    },
+    {
+     "d": "2026-09-30",
+     "p": 4902.7,
+     "sma": 4684.24,
+     "s": 1
+    },
+    {
+     "d": "2026-10-30",
+     "p": 4862.4,
+     "sma": 4727.44,
+     "s": 1
+    },
+    {
+     "d": "2026-11-30",
+     "p": 4704.6,
+     "sma": 4745.14,
+     "s": 0
+    },
+    {
+     "d": "2026-12-18",
+     "p": 4608.0,
+     "sma": 4750.26,
+     "s": 0,
+     "provvisorio": true
+    }
+   ]
+  }
+ ]
+}
