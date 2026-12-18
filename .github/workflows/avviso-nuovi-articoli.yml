@@ -1,0 +1,56 @@
+name: Avviso nuovi articoli (newsletter)
+
+# Quando arriva su main un articolo nuovo o modificato, e ogni mattina (per gli articoli con data futura),
+# invia una campagna MailerLite agli iscritti per gli articoli non ancora notificati.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/content/posts/**"
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+    inputs:
+      prova_email:
+        description: "Invia l'ultimo articolo come prova al solo gruppo MailerLite 'Test'"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avviso-nuovi-articoli
+  cancel-in-progress: false
+
+jobs:
+  avviso:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Invia l'avviso per i nuovi articoli
+        env:
+          MAILERLITE_API_KEY: ${{ secrets.MAILERLITE_API_KEY }}
+          PROVA: ${{ inputs.prova_email && '1' || '0' }}
+        run: python scripts/lab/avviso_nuovi_articoli.py
+
+      - name: Salva l'elenco degli articoli notificati
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/lab/state/articoli_notificati.json
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica."
+          else
+            git commit -m "chore(newsletter): articoli notificati $(date -u +%Y-%m-%d)"
+            for i in 1 2 3 4 5; do
+              git push && break
+              git pull --rebase -X theirs
+              sleep 5
+            done
+          fi
