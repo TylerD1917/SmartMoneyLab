@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T13:07+00:00",
+ "aggiornato": "2026-12-19T01:28+00:00",
  "regola": "media mobile 10 mesi",
  "indici": [
   {
@@ -15,13 +15,13 @@
     "dal": "2026-11-30"
    },
    "provvisorio": {
-    "data": "2026-12-17",
+    "data": "2026-12-18",
     "segnale": 0,
-    "prezzo": 7196.6,
-    "media": 7376.57,
-    "distanza": -2.44,
+    "prezzo": 7301.33,
+    "media": 7387.05,
+    "distanza": -1.16,
     "soglia": 7396.57,
-    "distanza_soglia": -2.7,
+    "distanza_soglia": -1.29,
     "nel_mese_corrente": true
    },
    "statistiche": {
@@ -38,7 +38,7 @@
      "al": null,
      "in_corso": true,
      "mesi": 1,
-     "var_indice": -2.0
+     "var_indice": -0.6
     },
     {
      "stato": "investito",
@@ -811,9 +811,9 @@
      "s": 0
     },
     {
-     "d": "2026-12-17",
-     "p": 7196.6,
-     "sma": 7376.57,
+     "d": "2026-12-18",
+     "p": 7301.33,
+     "sma": 7387.05,
      "s": 0,
      "provvisorio": true
     }
@@ -832,13 +832,13 @@
     "dal": "2026-11-30"
    },
    "provvisorio": {
-    "data": "2026-12-17",
+    "data": "2026-12-18",
     "segnale": 0,
-    "prezzo": 27406.29,
-    "media": 28279.81,
-    "distanza": -3.09,
+    "prezzo": 27826.76,
+    "media": 28321.85,
+    "distanza": -1.75,
     "soglia": 28376.87,
-    "distanza_soglia": -3.42,
+    "distanza_soglia": -1.94,
     "nel_mese_corrente": true
    },
    "statistiche": {
@@ -855,7 +855,7 @@
      "al": null,
      "in_corso": true,
      "mesi": 1,
-     "var_indice": 1.3
+     "var_indice": 2.8
     },
     {
      "stato": "investito",
@@ -1708,9 +1708,9 @@
      "s": 0
     },
     {
-     "d": "2026-12-17",
-     "p": 27406.29,
-     "sma": 28279.81,
+     "d": "2026-12-18",
+     "p": 27826.76,
+     "sma": 28321.85,
      "s": 0,
      "provvisorio": true
     }
@@ -1731,11 +1731,11 @@
    "provvisorio": {
     "data": "2026-12-18",
     "segnale": 0,
-    "prezzo": 4609.19,
-    "media": 4750.38,
-    "distanza": -2.97,
+    "prezzo": 4662.01,
+    "media": 4755.66,
+    "distanza": -1.97,
     "soglia": 4766.07,
-    "distanza_soglia": -3.29,
+    "distanza_soglia": -2.18,
     "nel_mese_corrente": true
    },
    "statistiche": {
@@ -1752,7 +1752,7 @@
      "al": null,
      "in_corso": true,
      "mesi": 1,
-     "var_indice": -2.0
+     "var_indice": -0.9
     },
     {
      "stato": "investito",
@@ -2534,8 +2534,8 @@
     },
     {
      "d": "2026-12-18",
-     "p": 4609.19,
-     "sma": 4750.38,
+     "p": 4662.01,
+     "sma": 4755.66,
      "s": 0,
      "provvisorio": true
     }
