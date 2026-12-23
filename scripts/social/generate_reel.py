@@ -90,13 +90,32 @@ WATERMARK_COLOR = "#dbeafe"  # bianco molto leggermente bluastro
 LOGO_COLOR = "#ffffff"
 
 
+VALUTA = "€"   # cambiabile da riga di comando con --valuta (es. "$" per titoli americani)
+
+
 def _format_eur(value: float) -> str:
-    """Formatta un valore in euro 'pretty'."""
+    """Formatta un valore monetario 'pretty' nella valuta VALUTA."""
     if abs(value) >= 1_000_000:
-        return f"€{value/1_000_000:.1f}M"
+        return f"{VALUTA}{value/1_000_000:.1f}M".replace(".", ",")
     if abs(value) >= 1_000:
-        return f"€{value/1_000:.0f}k"
-    return f"€{value:.0f}"
+        return f"{VALUTA}{value/1_000:.0f}k"
+    return f"{VALUTA}{value:.0f}"
+
+
+def _format_multiplo(value: float) -> str:
+    """Formatta una crescita come multiplo del capitale iniziale ("499x").
+
+    Si usa con --absolute quando la serie parte da 1: su orizzonti lunghi il
+    multiplo e' molto piu' leggibile della percentuale ("499x" invece di
+    "+49.848%") e, a differenza della percentuale, convive con la scala
+    logaritmica, che e' quella che fa vedere le differenze anche nei primi
+    decenni invece di schiacciarle sullo zero.
+    """
+    if abs(value) >= 1000:
+        return f"{value:,.0f}x".replace(",", ".")
+    if abs(value) >= 10 or float(value).is_integer():
+        return f"{value:.0f}x"
+    return f"{value:.1f}x".replace(".", ",")
 
 
 MESI_IT = ["gen", "feb", "mar", "apr", "mag", "giu",
@@ -218,6 +237,8 @@ def generate_reel(
     from_returns: bool = False,
     return_seed_value: float = 1000.0,
     percentage: bool = True,
+    come_multiplo: bool = False,
+    drawdown_panel: bool = False,
     rebase: bool = True,
     elapsed: bool = False,
     counter_label: str = "",
@@ -276,11 +297,20 @@ def generate_reel(
 
     if len(columns) != len(labels):
         raise ValueError("columns e labels devono avere stessa lunghezza")
-    if len(columns) > len(COLORS):
-        raise ValueError(f"Massimo {len(COLORS)} curve supportate")
+    # Il tetto vale sulla palette di default. Se i colori sono passati a mano
+    # (es. una rampa ordinata per una scala di leva) il limite e' quanti ne
+    # sono stati forniti, non quanti ne ha la palette.
+    disponibili = len(colors) if colors else len(COLORS)
+    if len(columns) > disponibili:
+        raise ValueError(
+            f"Massimo {disponibili} curve supportate "
+            f"({'colori passati con --colors' if colors else 'palette di default'})"
+        )
 
     # ---- Carico il CSV ---- #
     df = pd.read_csv(csv_path, parse_dates=[0], index_col=0)
+    # pandas recenti leggono le date in secondi: l'interpolazione piu' sotto lavora in nanosecondi
+    df.index = pd.DatetimeIndex(df.index).as_unit("ns")
     # dropna(how="all") e non how="any": una serie puo' finire prima delle
     # altre (una coorte che esaurisce il capitale, un concorrente che esce).
     # In quel caso la curva si interrompe invece di troncare tutto il reel.
@@ -299,6 +329,10 @@ def generate_reel(
 
     if initial_capital is None:
         initial_capital = float(df.iloc[0].max())
+
+    # NAV conservato prima dell'eventuale conversione in percentuale: il
+    # drawdown va calcolato sul capitale, non sulla variazione dal primo punto.
+    df_nav = df.copy()
 
     # Modalita' percentuale: converte i NAV in variazione % dal primo punto.
     # Utile per reel dove il "quanto" e' meglio raccontato dal cambio (+251%)
@@ -321,6 +355,8 @@ def generate_reel(
         new_index = pd.to_datetime(np.interp(xd, xi, t_ns).astype("int64"))
         df = pd.DataFrame({c: _pchip_upsample(df[c].values, n_out) for c in columns},
                           index=new_index)
+        df_nav = pd.DataFrame({c: _pchip_upsample(df_nav[c].values, n_out) for c in columns},
+                              index=new_index)
 
     # ---- Setup figura ---- #
     fig = plt.figure(figsize=(WIDTH_PX / DPI, HEIGHT_PX / DPI), dpi=DPI,
@@ -331,7 +367,17 @@ def generate_reel(
     # Layout: titolo in alto, grafico al centro, watermark in basso.
     # Lascio piu' margine a destra (era 5%, ora 14%) per ospitare le
     # etichette dei valori finali animati che seguono ogni curva.
-    ax = fig.add_axes([0.10, 0.22, 0.76, 0.50])
+    if drawdown_panel:
+        # Il 9:16 lascia molto sfondo sotto al grafico: ci sta un pannello
+        # "underwater" con la perdita dal massimo precedente, sincronizzato
+        # con la curva principale. Serve nei confronti dove il punto non e'
+        # solo quanto si guadagna ma quanto si scende per arrivarci.
+        ax = fig.add_axes([0.10, 0.395, 0.76, 0.335])
+        ax_dd = fig.add_axes([0.10, 0.165, 0.76, 0.175])
+        ax_dd.set_facecolor(BG_COLOR)
+    else:
+        ax = fig.add_axes([0.10, 0.22, 0.76, 0.50])
+        ax_dd = None
     ax.set_facecolor(BG_COLOR)
 
     # Logo "SML" in alto a destra (come slide IG)
@@ -392,16 +438,27 @@ def generate_reel(
         # In modalita' 'anni trascorsi' le date sull'asse x sono fittizie:
         # nascondo le etichette per non far leggere anni di calendario fuorvianti.
         ax.tick_params(axis="x", labelbottom=False)
+        if ax_dd is not None:
+            ax_dd.tick_params(axis="x", labelbottom=False)
     else:
         # Le date ISO per esteso si sovrapponevano fra loro su una serie
         # breve: poche tacche e formato corto, scelto in base alla durata.
         _giorni = (df.index[-1] - df.index[0]).days
-        ax.xaxis.set_major_locator(MaxNLocator(nbins=4, prune="both"))
-        ax.xaxis.set_major_formatter(FuncFormatter(
+        # Con il pannello drawdown le date stanno sotto a quello, non in mezzo.
+        _ax_date = ax_dd if ax_dd is not None else ax
+        _ax_date.xaxis.set_major_locator(MaxNLocator(nbins=4, prune="both"))
+        _ax_date.xaxis.set_major_formatter(FuncFormatter(
             lambda v, _: _data_breve(mdates.num2date(v), _giorni)))
+        if ax_dd is not None:
+            ax.tick_params(axis="x", labelbottom=False)
     _dec = _decimali_pct(float(df[columns].max().max()) - float(df[columns].min().min())) \
         if percentage else 0
-    _y_formatter = (lambda v: _format_pct(v, _dec)) if percentage else _format_eur
+    if percentage:
+        _y_formatter = lambda v: _format_pct(v, _dec)
+    elif come_multiplo:
+        _y_formatter = _format_multiplo
+    else:
+        _y_formatter = _format_eur
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _y_formatter(v)))
     if percentage:
         # Linea 0% di riferimento (piu' visibile della griglia)
@@ -427,6 +484,32 @@ def generate_reel(
                        markeredgecolor=BG_COLOR, markeredgewidth=2.0,
                        linestyle="None", zorder=6)
         dots.append(dot)
+
+    # ---- Pannello drawdown ---- #
+    dd_lines = []
+    dd_df = None
+    if ax_dd is not None:
+        dd_df = (df_nav[columns] / df_nav[columns].cummax() - 1.0) * 100.0
+        ax_dd.set_xlim(df.index[0], df.index[-1])
+        _dd_min = float(dd_df.min().min())
+        ax_dd.set_ylim(_dd_min * 1.15 if _dd_min < 0 else -1.0, 3.0)
+        ax_dd.axhline(0, color=FG_COLOR, lw=1.0, alpha=0.5)
+        ax_dd.tick_params(colors=FG_COLOR, labelsize=12)
+        for _sn, _sp in ax_dd.spines.items():
+            _sp.set_visible(_sn in ("left", "bottom"))
+            _sp.set_color(WATERMARK_COLOR)
+            _sp.set_alpha(0.7)
+        ax_dd.grid(True, color=GRID_COLOR, linestyle="--", linewidth=0.7,
+                   alpha=GRID_ALPHA)
+        ax_dd.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
+        ax_dd.yaxis.set_major_locator(MaxNLocator(nbins=3))
+        ax_dd.text(0.0, 1.04, "perdita dal massimo precedente",
+                   transform=ax_dd.transAxes, color=FG_COLOR, fontsize=15,
+                   fontweight="bold", ha="left", va="bottom")
+        for i, col in enumerate(columns):
+            _dl, = ax_dd.plot([], [], color=palette[i % len(palette)], lw=2.2,
+                              solid_capstyle="round")
+            dd_lines.append(_dl)
 
     # Legenda statica in basso al grafico
     handles = [plt.Line2D([], [], color=palette[i % len(palette)], lw=5, label=labels[i])
@@ -455,6 +538,8 @@ def generate_reel(
     # posizione della punta della curva fra due punti consecutivi.
     x_num = mdates.date2num(df.index.to_pydatetime())
     y_cols = {col: df[col].values.astype(float) for col in columns}
+    dd_cols = ({col: dd_df[col].values.astype(float) for col in columns}
+               if dd_df is not None else {})
     # Ultimo punto valido di ogni serie: dopo quello la curva si ferma
     # invece di inseguire la testa su valori inesistenti.
     ultimi_validi = {c: int(np.flatnonzero(~np.isnan(v))[-1])
@@ -476,7 +561,16 @@ def generate_reel(
         return _ease(raw) if smooth else raw
 
     # distanza minima fra due etichette finali, in unita' dell'asse y
-    gap_etichette = (y_max - y_min) * 0.038
+    # Il distanziamento delle etichette va fatto nello spazio in cui l'occhio
+    # misura le distanze. Su scala logaritmica uno scarto lineare fisso e'
+    # enorme in basso e invisibile in alto: con nove curve ravvicinate (es. una
+    # scala di leva) le etichette dei valori alti finivano una sull'altra.
+    _log_labels = bool(log_scale) and y_min > 0
+    if _log_labels:
+        _lo_lbl, _hi_lbl = np.log10(y_min), np.log10(y_max)
+    else:
+        _lo_lbl, _hi_lbl = y_min, y_max
+    gap_etichette = (_hi_lbl - _lo_lbl) * 0.038
 
     def animate(frame: int):
         p = progress_at_frame(frame)
@@ -512,6 +606,16 @@ def generate_reel(
                 lines[i].set_data(xs, ys)
                 teste.append((x_t, y_head))
                 dots[i].set_data([x_t], [y_head])
+                if dd_lines:
+                    dv = dd_cols[col]
+                    if i0 >= fine:
+                        dd_lines[i].set_data(x_num[: fine + 1], dv[: fine + 1])
+                    else:
+                        d_head = dv[i0]
+                        if frac > 0 and i0 < n_points - 1:
+                            d_head = dv[i0] + (dv[i0 + 1] - dv[i0]) * frac
+                        dd_lines[i].set_data(np.append(x_num[: i0 + 1], x_head),
+                                             np.append(dv[: i0 + 1], d_head))
             head_ts = pd.Timestamp(mdates.num2date(x_head)).tz_localize(None)
         else:
             k = max(1, min(n_points, int(p * n_points))) if p < 1 else n_points
@@ -519,6 +623,8 @@ def generate_reel(
             for i, col in enumerate(columns):
                 y = df[col].values[:k]
                 lines[i].set_data(x, y)
+                if dd_lines:
+                    dd_lines[i].set_data(df.index[:k], dd_df[col].values[:k])
                 buoni = np.flatnonzero(~np.isnan(y))
                 if len(buoni):
                     j = int(buoni[-1]); x, y = x[: j + 1], y[: j + 1]
@@ -529,7 +635,13 @@ def generate_reel(
             head_ts = pd.Timestamp(x[-1])
         # Etichette finali: testo sul valore vero, posizione distanziata.
         if teste:
-            y_testi = _spread([t[1] for t in teste], gap_etichette, y_min, y_max)
+            _vals = [t[1] for t in teste]
+            if _log_labels:
+                _sicuri = [v if v > 0 else y_min for v in _vals]
+                y_testi = [10 ** v for v in _spread(
+                    [np.log10(v) for v in _sicuri], gap_etichette, _lo_lbl, _hi_lbl)]
+            else:
+                y_testi = _spread(_vals, gap_etichette, _lo_lbl, _hi_lbl)
             for i, (x_t, y_t) in enumerate(teste):
                 end_labels[i].set_position((x_t, y_testi[i]))
                 end_labels[i].set_text(f"  {_y_formatter(y_t)}")
@@ -558,7 +670,7 @@ def generate_reel(
             year_txt.set_text(_data_breve(head_ts, 0))
         else:
             year_txt.set_text(str(head_ts.year))
-        return lines + end_labels + dots + [year_txt]
+        return lines + dd_lines + end_labels + dots + [year_txt]
 
     print(f"[reel] Generazione {n_frames} frame ({duration_seconds}s @ {out_fps}fps"
           f"{', smooth' if smooth else ''})…")
@@ -635,6 +747,13 @@ def main():
                         help="Durata in secondi (default 15)")
     parser.add_argument("--no-log", action="store_true",
                         help="Disabilita scala log Y")
+    parser.add_argument("--drawdown", action="store_true",
+                        help="Aggiunge sotto al grafico un pannello con la "
+                             "perdita dal massimo precedente di ogni curva.")
+    parser.add_argument("--multiplo", action="store_true",
+                        help="Con --absolute, formatta i valori come multiplo "
+                             "del capitale iniziale (499x) invece che in euro. "
+                             "Da usare con un CSV che parte da 1.")
     parser.add_argument("--percentage", action="store_true",
                         help="Mostra le curve come variazione %% dal punto iniziale "
                              "(disabilita automaticamente la scala log)")
@@ -679,7 +798,11 @@ def main():
     parser.add_argument("--out", default=None,
                         help="Path output esplicito (default social/<slug>/reel_animato.mp4). "
                              "Utile per generare varianti affiancate senza sovrascrivere.")
+    parser.add_argument("--valuta", default="€",
+                        help="Simbolo della valuta per i valori assoluti (default €).")
     args = parser.parse_args()
+    global VALUTA
+    VALUTA = args.valuta
 
     repo_root = Path(__file__).resolve().parent.parent.parent
     out_dir = repo_root / "social" / args.slug
@@ -699,6 +822,8 @@ def main():
         from_returns=args.from_returns,
         return_seed_value=args.seed,
         percentage=not args.absolute,
+        come_multiplo=args.multiplo,
+        drawdown_panel=args.drawdown,
         rebase=not args.pct_levels,
         elapsed=args.elapsed,
         counter_label=args.counter_label,

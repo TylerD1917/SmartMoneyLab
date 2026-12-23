@@ -1,0 +1,144 @@
+{
+ "slug": "trend-following-collana",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "Trend following:",
+    "la strategia che guadagna",
+    "quando la borsa crolla"
+   ],
+   "accent_lines": [
+    2
+   ],
+   "subtitle": "Cinque capitoli, cinquant'anni di dati: future, certificati Fineco e fondi reali. Cosa funziona davvero."
+  },
+  {
+   "type": "bullets",
+   "title": "Come funziona",
+   "bullets": [
+    "Compra ciò che sale e vende allo scoperto ciò che scende.",
+    "Su decine di mercati: azioni, obbligazioni, valute, materie prime.",
+    "Guarda le tendenze di 1, 3 e 12 mesi e dà a ogni mercato lo stesso rischio.",
+    "È la strategia dei grandi fondi \"managed futures\"."
+   ]
+  },
+  {
+   "type": "ranking",
+   "title": "I sei anni peggiori della borsa",
+   "kicker": "Rendimento del trend following nell'anno. Sotto, quanto ha fatto l'MSCI World.",
+   "rows": [
+    {
+     "pos": "1",
+     "name": "2008",
+     "value": "+24,6%",
+     "tag": "MSCI World −40,7%",
+     "accent": true
+    },
+    {
+     "pos": "2",
+     "name": "2002",
+     "value": "+10,3%",
+     "tag": "MSCI World −19,9%"
+    },
+    {
+     "pos": "3",
+     "name": "2022",
+     "value": "+15,4%",
+     "tag": "MSCI World −18,1%"
+    },
+    {
+     "pos": "4",
+     "name": "1990",
+     "value": "+10,5%",
+     "tag": "MSCI World −17,0%"
+    },
+    {
+     "pos": "5",
+     "name": "2001",
+     "value": "+8,6%",
+     "tag": "MSCI World −16,8%"
+    },
+    {
+     "pos": "6",
+     "name": "2000",
+     "value": "+13,6%",
+     "tag": "MSCI World −13,2%"
+    }
+   ],
+   "note": "Nostro modello, in dollari, al lordo dei costi."
+  },
+  {
+   "type": "compare",
+   "kicker": "Crollo massimo dal 1977:",
+   "left": {
+    "num": "−54%",
+    "label": "solo MSCI World"
+   },
+   "right": {
+    "num": "−38%",
+    "label": "con 30% di trend"
+   },
+   "punch": [
+    "Rendimento simile,",
+    "10,6% contro 10,1% l'anno.",
+    "Crolli molto più leggeri."
+   ],
+   "punch_accent": [
+    2
+   ]
+  },
+  {
+   "type": "number",
+   "kicker": "Ma i fondi reali di trend following, dal 2014:",
+   "number": "3,7%",
+   "note": "l'anno, contro l'11% della borsa",
+   "box": [
+    "Nei mercati senza crolli",
+    "costa caro.",
+    "È un'assicurazione, non un motore."
+   ],
+   "box_accent": [
+    2
+   ]
+  },
+  {
+   "type": "number_light",
+   "kicker": "Lo stesso sistema fatto con i certificati Fineco, dal 2000:",
+   "number": "1%",
+   "note": "l'anno, contro il 7,5% con i future (in euro)",
+   "box": [
+    "Spread, costi di finanziamento",
+    "e leva giornaliera",
+    "si mangiano quasi tutto."
+   ],
+   "box_accent": [
+    2
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Cosa ci portiamo a casa",
+   "bullets": [
+    "Serve a diversificare il portafoglio, non a battere la borsa.",
+    "Fatto bene richiede i future e almeno 100-250.000 dollari.",
+    "Con i prodotti per il risparmiatore il vantaggio quasi sparisce.",
+    "La versione semplice, con un solo ETF, è nella nostra collana sulla media mobile."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    "La collana completa",
+    "su smartmoneylab.it"
+   ],
+   "bullets": [
+    "5 capitoli, 50 anni di dati",
+    "Future, certificati Fineco e fondi reali",
+    "Ricerca, non un consiglio"
+   ],
+   "button": "Link in bio →",
+   "handle": "@smartmoneylab_it"
+  }
+ ]
+}

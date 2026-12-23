@@ -71,9 +71,11 @@ export default function OilRegimeSimulator() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [lookup, setLookup] = useState(null);
-  // Default: prezzo attuale WTI reale ~65$, variazione recente flat.
-  const [price, setPrice] = useState(65);
-  const [change, setChange] = useState(0);
+  // Default: WTI a meta dicembre 2026 (77,7 $ nominali, circa 77 $ ai prezzi
+  // di aprile 2026 del panel) e variazione a 3 mesi circa -15% (FRED DCOILWTICO).
+  // Da riallineare quando si aggiorna lo strumento.
+  const [price, setPrice] = useState(77);
+  const [change, setChange] = useState(-15);
 
   useEffect(() => {
     fetch(LOOKUP_URL)

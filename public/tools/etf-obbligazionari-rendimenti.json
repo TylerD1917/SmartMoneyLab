@@ -1,5 +1,5 @@
 {
- "generato": "2026-10-14",
+ "generato": "2026-12-23",
  "articolo": "/posts/quanto-rendono-etf-obbligazionari/",
  "orizzonti": [
   5,
@@ -51,8 +51,8 @@
     "max": 15.95
    },
    "rendimento": {
-    "valore": 5.19,
-    "data": "2026-10-09",
+    "valore": 4.97,
+    "data": "2026-12-21",
     "scarto_vs_serie_storica": 0.0,
     "fonte": "Treasury constant maturity 7 e 10 anni, FRED",
     "link": "https://fred.stlouisfed.org/series/DGS10"
@@ -375,8 +375,8 @@
     "max": 15.78
    },
    "rendimento": {
-    "valore": 5.65,
-    "data": "2026-10-09",
+    "valore": 5.44,
+    "data": "2026-12-21",
     "scarto_vs_serie_storica": 0.0,
     "fonte": "Treasury constant maturity 20 anni, FRED",
     "link": "https://fred.stlouisfed.org/series/DGS20"
@@ -699,8 +699,8 @@
     "max": 15.44
    },
    "rendimento": {
-    "valore": 4.09,
-    "data": "2026-10-13",
+    "valore": 3.84,
+    "data": "2026-12-21",
     "scarto_vs_serie_storica": 0.07,
     "fonte": "Curva dei rendimenti area euro, tutti gli emittenti, 10 anni, BCE",
     "link": "https://data.ecb.europa.eu/data/datasets/YC"
@@ -1023,8 +1023,8 @@
     "max": 21.44
    },
    "rendimento": {
-    "valore": 4.36,
-    "data": "2026-09",
+    "valore": 4.5,
+    "data": "2026-11",
     "scarto_vs_serie_storica": 0.0,
     "fonte": "Tasso d'interesse a lungo termine per l'Italia, BCE",
     "link": "https://data.ecb.europa.eu/data/datasets/IRS"

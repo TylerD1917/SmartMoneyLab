@@ -254,14 +254,17 @@ def render_chart(s):
     blk, y = _lines_block(title, MARGIN, 220, 52, WHITE, bold=True)
     parts.append(blk)
     y += 20
-    card_y, card_h = y, 1080 - y - (80 if s.get("caption") else 0)
+    # La didascalia andava su una riga sola e sbordava a destra senza avvisare.
+    righe_cap = wrap(s["caption"], 38, False) if s.get("caption") else []
+    card_y, card_h = y, 1080 - y - (len(righe_cap) * 48 + 32 if righe_cap else 0)
     parts.append(f'<rect x="70" y="{card_y}" width="940" height="{card_h}" rx="20" fill="{WHITE}"/>')
     chart_path = ROOT / s["chart"]
     b64 = base64.b64encode(chart_path.read_bytes()).decode()
     parts.append(f'<image x="90" y="{card_y+20}" width="900" height="{card_h-40}" '
                  f'href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid meet"/>')
-    if s.get("caption"):
-        parts.append(T(MARGIN, card_y + card_h + 55, s["caption"], 38, AMBER))
+    if righe_cap:
+        blk_cap, _ = _lines_block(righe_cap, MARGIN, card_y + card_h + 55, 38, AMBER)
+        parts.append(blk_cap)
     return "".join(parts)
 
 
@@ -364,14 +367,26 @@ def render_ranking(s):
     for i, r in enumerate(righe):
         col = AMBER if r.get("accent") else (MUTE if r.get("dim") else WHITE)
         if i:
-            ly = y - passo // 2 - 18
+            # Se la riga precedente ha l'etichetta, la linea va sotto quella,
+            # non a meta' strada: con molte righe il passo si accorcia e il
+            # tratto finirebbe dentro il testo.
+            ly = (y - passo + 58) if righe[i - 1].get("tag") else (y - passo // 2 - 18)
             parts.append(f'<line x1="{MARGIN}" y1="{ly}" x2="{W-MARGIN}" y2="{ly}" '
                          f'stroke="#3b4d80" stroke-width="2"/>')
         x = MARGIN
         if r.get("pos"):
-            parts.append(T(x, y, str(r["pos"]), 44, AMBER if r.get("accent") else MUTE, bold=True))
-            x += 64
-        parts.append(T(x, y, r["name"], 48, col, bold=True))
+            testo_pos = str(r["pos"])
+            parts.append(T(x, y, testo_pos, 44, AMBER if r.get("accent") else MUTE, bold=True))
+            # larghezza misurata, non fissa: "1" e "1982" non occupano uguale
+            x += _font(True, 44).getlength(testo_pos) + 24
+        # Il nome non deve mai arrivare addosso al valore a destra: se lo
+        # spazio non basta rimpicciolisco, come si fa gia' per i numeroni.
+        larg_val = _font(True, 48).getlength(r["value"])
+        spazio = (W - MARGIN - larg_val - 28) - x
+        corpo = 48
+        while corpo > 30 and _font(True, corpo).getlength(r["name"]) > spazio:
+            corpo -= 2
+        parts.append(T(x, y, r["name"], corpo, col, bold=True))
         if r.get("tag"):
             parts.append(T(x, y + 36, r["tag"], 28, MUTE, italic=True))
         parts.append(T(W - MARGIN, y, r["value"], 48, col, bold=True, anchor="end"))
