@@ -1,0 +1,65 @@
+{
+ "rationale": "Confermo le mosse e correggo la coerenza formale: la chiusura di DBC non e' una scommessa direzionale al ribasso ma una riallocazione di relative value — il paniere conserva upside moderato via energia, ma zavorrato da metalli/agri deboli; esprimo il premio geopolitico sull'oil via FENY, veicolo piu' puro e remunerativo. Attesa su DBC: rialzo modesto, inferiore alle alternative. Resto coerente col pivot difensivo del 15/12: healthcare, value, T-bill. Fatti nuovi: 10Y al 5,04% (niente duration), escalation Cuba/Taiwan che favorisce energia e difesa (CVX/XOM in breakout). Aumento FENY e ITA, apro MO. Fuori da semi/AI: warning Nadella ed Eisman.",
+ "orders": [
+  {
+   "ticker": "DBC",
+   "action": "close",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.0,
+   "thesis": "Riallocazione di relative value, non bet di ribasso: il paniere conserva upside moderato grazie alla componente energetica, ma metalli (DBB -18% 3m) e agricoli in downtrend ne limitano il potenziale; preferisco FENY, espressione piu' pura e remunerativa del premio geopolitico sul greggio."
+  },
+  {
+   "ticker": "FENY",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.08,
+   "thesis": "Cambiato rispetto al trim del 15/12: l'escalation USA-Cuba e il rischio Taiwan ripristinano premio geopolitico sul greggio; WTI stabilizzato a ~81 e major in breakout (CVX +6%, XOM +5% 1w), valutazioni e cedole solide."
+  },
+  {
+   "ticker": "ITA",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.08,
+   "thesis": "La difesa e' beneficiaria diretta dell'escalation multi-fronte (Cuba, Taiwan, Sudan-Etiopia, Libia); momentum confermato (1m +10%, 3m +8%) e flussi di bilancio militari in crescita."
+  },
+  {
+   "ticker": "MO",
+   "action": "open",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.05,
+   "thesis": "Difensivo con pricing power, PE 16, cedola 5,7%, momentum forte (12m +43%, 3m +14%): aggiunge partecipazione all'upside con profilo low-beta coerente col portafoglio."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "hard",
+   "n_flags": 1,
+   "flags": [
+    {
+     "order_index": 0,
+     "ticker": "DBC",
+     "side": "long",
+     "check": "attesa_vs_side",
+     "severity": "hard",
+     "detail": "attesa \"ribasso\" implica side short, l'ordine dice long"
+    }
+   ]
+  },
+  "ri_domanda": true,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-29",
+ "model": "kimi"
+}

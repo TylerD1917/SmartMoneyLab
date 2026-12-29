@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-15",
- "updated": "2026-12-22T03:21:47.983922",
- "ultima_sessione": "2026-12-21",
+ "as_of": "2026-12-29",
+ "updated": "2026-12-29T04:21:54.130923",
+ "ultima_sessione": "2026-12-28",
  "rules": {
   "capital": 100000,
   "max_positions": 10,
@@ -21,77 +21,77 @@
   {
    "id": "gpt",
    "type": "model",
-   "nav": 102634.71,
-   "ret_total": 0.0263,
-   "vol_ann": 0.1073,
+   "nav": 104235.72,
+   "ret_total": 0.0424,
+   "vol_ann": 0.1054,
    "max_dd": -0.0562,
-   "sharpe": 1.05
+   "sharpe": 1.538
   },
   {
    "id": "gemini",
    "type": "model",
-   "nav": 101045.9,
-   "ret_total": 0.0105,
-   "vol_ann": 0.1771,
+   "nav": 102549.94,
+   "ret_total": 0.0255,
+   "vol_ann": 0.1729,
    "max_dd": -0.1057,
-   "sharpe": 0.137
-  },
-  {
-   "id": "kimi",
-   "type": "model",
-   "nav": 97569.41,
-   "ret_total": -0.0243,
-   "vol_ann": 0.0742,
-   "max_dd": -0.0573,
-   "sharpe": -1.215
+   "sharpe": 0.441
   },
   {
    "id": "SP500",
    "type": "benchmark",
-   "nav": 97537.02,
-   "ret_total": -0.0246,
-   "vol_ann": 0.2158,
+   "nav": 98475.31,
+   "ret_total": -0.0152,
+   "vol_ann": 0.2107,
    "max_dd": -0.1161,
-   "sharpe": -0.532
+   "sharpe": -0.348
+  },
+  {
+   "id": "kimi",
+   "type": "model",
+   "nav": 98320.97,
+   "ret_total": -0.0168,
+   "vol_ann": 0.0728,
+   "max_dd": -0.0573,
+   "sharpe": -0.787
   },
   {
    "id": "ACWI",
    "type": "benchmark",
-   "nav": 95886.05,
-   "ret_total": -0.0411,
-   "vol_ann": 0.2084,
+   "nav": 96609.35,
+   "ret_total": -0.0339,
+   "vol_ann": 0.2038,
    "max_dd": -0.1209,
-   "sharpe": -0.893
+   "sharpe": -0.727
   },
   {
    "id": "random",
    "type": "control",
-   "nav": 95531.98,
-   "ret_total": -0.0447,
-   "vol_ann": 0.1038,
+   "nav": 95742.41,
+   "ret_total": -0.0426,
+   "vol_ann": 0.1014,
    "max_dd": -0.0315,
-   "sharpe": 0.999
+   "sharpe": 1.043
   },
   {
    "id": "claude",
    "type": "model",
-   "nav": 92848.94,
-   "ret_total": -0.0715,
-   "vol_ann": 0.0937,
+   "nav": 93980.37,
+   "ret_total": -0.0602,
+   "vol_ann": 0.0925,
    "max_dd": -0.0861,
-   "sharpe": -2.844
+   "sharpe": -2.244
   }
  ],
  "positions": {
   "gpt": {
    "cash": 13324.27,
-   "equity": 100557.38,
+   "equity": 104089.4,
    "positions": [
     {
      "ticker": "USFR",
      "qty": 495.15,
-     "px": 50.46,
-     "weight": 0.2485,
+     "px": 50.35,
+     "weight": 0.2395,
      "side": "long",
      "name": "WisdomTree Floating Rate Treasury Fund",
      "thesis": "La duration minima limita il rischio tassi dopo il rialzo Fed, offrendo nel contempo un rendimento del 3,75%. Il peso elevato stabilizza il portafoglio e conserva capacità di acquisto.",
@@ -101,8 +101,8 @@
     {
      "ticker": "BRK-B",
      "qty": 28.86,
-     "px": 553.63,
-     "weight": 0.1589,
+     "px": 589.19,
+     "weight": 0.1633,
      "side": "long",
      "name": "Berkshire Hathaway",
      "thesis": "Valutazione contenuta a 13,1 volte gli utili, attività diversificate e ampia liquidità offrono qualità difensiva. Il 15% ne fa il principale pilastro azionario senza concentrazione eccessiva.",
@@ -112,8 +112,8 @@
     {
      "ticker": "IWD",
      "qty": 47.78,
-     "px": 243.17,
-     "weight": 0.1155,
+     "px": 255.89,
+     "weight": 0.1175,
      "side": "long",
      "name": "iShares Russell 1000 Value ETF",
      "thesis": "Il value statunitense tratta a multipli inferiori al mercato e ha mostrato migliore tenuta del growth. Il peso fornisce diversificazione ampia in un regime di tassi elevati.",
@@ -123,8 +123,8 @@
     {
      "ticker": "SHEL",
      "qty": 104.49,
-     "px": 90.6,
-     "weight": 0.0941,
+     "px": 98.52,
+     "weight": 0.0989,
      "side": "long",
      "name": "Shell (ADR)",
      "thesis": "Con petrolio sopra 100, Shell beneficia di robusti flussi di cassa ma quota ancora a 10,9 volte gli utili con dividendo del 3,16%. Limito il peso perché il greggio ha già corso molto.",
@@ -134,8 +134,8 @@
     {
      "ticker": "CB",
      "qty": 29.28,
-     "px": 349.3,
-     "weight": 0.1017,
+     "px": 363.79,
+     "weight": 0.1023,
      "side": "long",
      "name": "Chubb",
      "thesis": "Chubb combina multiplo di 12,1, disciplina assicurativa e beneficio dai maggiori rendimenti sul portafoglio obbligazionario. È una componente difensiva poco correlata alla tecnologia.",
@@ -145,8 +145,8 @@
     {
      "ticker": "ACN",
      "qty": 44.21,
-     "px": 227.14,
-     "weight": 0.0999,
+     "px": 227.42,
+     "weight": 0.0966,
      "side": "long",
      "name": "Accenture",
      "thesis": "ACN resta una società di qualità e mi attendo apprezzamento nel lungo periodo, ma il rialzo del 54% in tre mesi ha portato il peso oltre il livello strategico. Ridimensiono all’11% per cristallizzare parte dei guadagni e contenere la concentrazione.",
@@ -156,19 +156,19 @@
     {
      "ticker": "GOOGL",
      "qty": 37.89,
-     "px": 265.41,
-     "weight": 0.1,
+     "px": 290.16,
+     "weight": 0.1056,
      "side": "long",
      "name": "Alphabet (Google)",
      "thesis": "Il ribasso trimestrale ha compresso GOOGL a 13,9 volte gli utili, valutazione attraente per un'attività di elevata qualità e scala. L'aumento al 10% sfrutta la debolezza attuale mantenendo un peso disciplinato e coerente con la tesi già rafforzata a novembre.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     },
     {
      "ticker": "TSLA",
      "qty": -13.96,
-     "px": 367.97,
-     "weight": -0.0511,
+     "px": 385.83,
+     "weight": -0.0518,
      "side": "short",
      "name": "Tesla",
      "thesis": "Il multiplo di 334,7 incorpora aspettative eccezionali mentre NHTSA richiede prove sulla legalità del Cybercab. Una posizione piccola copre il rischio di compressione dei multipli growth.",
@@ -178,25 +178,25 @@
    ]
   },
   "gemini": {
-   "cash": 1324.67,
-   "equity": 96247.26,
+   "cash": 138.69,
+   "equity": 102507.62,
    "positions": [
     {
      "ticker": "XOM",
-     "qty": 60.42,
-     "px": 148.57,
-     "weight": 0.0933,
+     "qty": 88.94,
+     "px": 161.4,
+     "weight": 0.14,
      "side": "long",
      "name": "ExxonMobil",
-     "thesis": "Riportiamo il peso al target strategico per fungere da scudo contro possibili shock energetici. Prospettiva di rialzo intatta.",
-     "dal": "2026-11-17",
-     "mossa": "invariata"
+     "thesis": "Il potenziale impatto delle tensioni geopolitiche globali sulle catene di approvvigionamento favorisce un rialzo dei prezzi energetici.",
+     "dal": "2026-12-29",
+     "mossa": "di questo periodo"
     },
     {
      "ticker": "JPM",
      "qty": 29.81,
-     "px": 290.41,
-     "weight": 0.0899,
+     "px": 311.42,
+     "weight": 0.0906,
      "side": "long",
      "name": "JPMorgan Chase",
      "thesis": "I fondamentali restano eccellenti nonostante i recenti outage tecnici. Riduciamo di poco per puro ribilanciamento, mantenendo attese di rialzo.",
@@ -206,8 +206,8 @@
     {
      "ticker": "BRK-B",
      "qty": 18.6,
-     "px": 553.63,
-     "weight": 0.107,
+     "px": 589.19,
+     "weight": 0.1069,
      "side": "long",
      "name": "Berkshire Hathaway",
      "thesis": "Costituisce una base difensiva solida e ha performato bene; effettuiamo un lieve alleggerimento puramente per ribilanciamento tattico.",
@@ -216,103 +216,103 @@
     },
     {
      "ticker": "MSFT",
-     "qty": 21.41,
-     "px": 428.47,
-     "weight": 0.0953,
+     "qty": 11.05,
+     "px": 463.73,
+     "weight": 0.05,
      "side": "long",
      "name": "Microsoft",
-     "thesis": "Conferma la sua leadership strutturale nel cloud e nell'integrazione AI commerciale. Aumentiamo marginalmente puntando a un rialzo continuo.",
-     "dal": "2026-11-17",
-     "mossa": "invariata"
+     "thesis": "Riduciamo la posizione in risposta agli avvertimenti del CEO sul raffreddamento degli investimenti AI, pur mantenendo un'esposizione di base.",
+     "dal": "2026-12-29",
+     "mossa": "di questo periodo"
     },
     {
      "ticker": "AVGO",
-     "qty": 27.35,
-     "px": 351.94,
-     "weight": 0.1,
+     "qty": 12.69,
+     "px": 404.12,
+     "weight": 0.05,
      "side": "long",
      "name": "Broadcom",
-     "thesis": "Presa di profitto parziale dopo la recente sovraperformance per ribilanciare l'esposizione al comparto hardware AI.",
-     "dal": "2026-12-15",
+     "thesis": "Dimezziamo l'esposizione per i crescenti rischi su Taiwan e i segnali di rallentamento della spesa AI globale.",
+     "dal": "2026-12-29",
      "mossa": "di questo periodo"
     },
     {
      "ticker": "META",
      "qty": 14.41,
-     "px": 668.21,
-     "weight": 0.1,
+     "px": 729.11,
+     "weight": 0.1025,
      "side": "long",
      "name": "Meta Platforms",
      "thesis": "Ribilanciamento tattico del peso per liberare liquidita' verso nuovi temi tech, confermando la view positiva di lungo periodo.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     },
     {
      "ticker": "LLY",
      "qty": 7.12,
-     "px": 1351.79,
-     "weight": 0.1,
+     "px": 1346.24,
+     "weight": 0.0935,
      "side": "long",
      "name": "Eli Lilly",
      "thesis": "Riduzione metodica dell'esposizione per ristabilire l'equilibrio del portafoglio, capitalizzando sui forti guadagni pregressi nel settore healthcare.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     },
     {
      "ticker": "LMT",
-     "qty": 15.97,
-     "px": 602.91,
-     "weight": 0.1,
+     "qty": 23.02,
+     "px": 623.61,
+     "weight": 0.14,
      "side": "long",
      "name": "Lockheed Martin",
-     "thesis": "Ricalibratura del peso difensivo al 10% per evitare un'eccessiva concentrazione, mantenendo intatta l'allocazione value/defense.",
-     "dal": "2026-12-15",
+     "thesis": "Incrementiamo in ottica tattica e strategica visti i raid USA a Cuba e le parole di Trump che prospettano un allargamento del conflitto.",
+     "dal": "2026-12-29",
      "mossa": "di questo periodo"
     },
     {
      "ticker": "GLD",
-     "qty": 28.6,
-     "px": 338.61,
-     "weight": 0.1006,
+     "qty": 37.39,
+     "px": 329.02,
+     "weight": 0.12,
      "side": "long",
      "name": "SPDR Gold Shares",
-     "thesis": "L'oro ha corretto ma rimane un hedge indispensabile contro inflazione ed escalation geopolitica; accumuliamo per ripristinare il peso iniziale.",
-     "dal": "2026-11-03",
-     "mossa": "invariata"
+     "thesis": "Aumentiamo il peso del bene rifugio per eccellenza per proteggere il portafoglio dall'estrema incertezza geopolitica odierna.",
+     "dal": "2026-12-29",
+     "mossa": "di questo periodo"
     },
     {
      "ticker": "CIBR",
      "qty": 90.49,
-     "px": 106.39,
-     "weight": 0.1,
+     "px": 119.03,
+     "weight": 0.1051,
      "side": "long",
      "name": "First Trust NASDAQ Cybersecurity ETF",
      "thesis": "Le crescenti minacce informatiche e i recenti blackout di sistema rendono la cybersecurity un settore growth ad altissimo potenziale e un'ottima copertura.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     }
    ]
   },
   "claude": {
    "cash": 11979.06,
-   "equity": 91311.01,
+   "equity": 93771.67,
    "positions": [
     {
      "ticker": "FENY",
      "qty": 174.74,
-     "px": 31.36,
-     "weight": 0.06,
+     "px": 33.97,
+     "weight": 0.0633,
      "side": "long",
      "name": "Fidelity MSCI Energy Index ETF",
-     "thesis": "Taglio a meta' l'energia: WTI -7% in settimana, segnali di pace in Ucraina e domanda cinese debole riducono il premio di rischio; resto long perche' valutazioni e cash flow restano attraenti, ma con peso dimezzato.",
-     "dal": "2026-12-15",
+     "thesis": "Energia USA a PE 15 con dividendi, momentum relativo forte (+4% settimana, +41% 12m) e premio geopolitico con WTI a 81 dopo gli attacchi a Cuba: riporto il peso al livello pre-trim attendendomi prezzi piu' alti.",
+     "dal": "2026-12-29",
      "mossa": "di questo periodo"
     },
     {
      "ticker": "USFR",
      "qty": 94.74,
-     "px": 50.46,
-     "weight": 0.0524,
+     "px": 50.35,
+     "weight": 0.0509,
      "side": "long",
      "name": "WisdomTree Floating Rate Treasury Fund",
      "thesis": "Con il 13 settimane al 4.15% e il 10Y in discesa il parcheggio monetario rende meno e pesa sul rendimento relativo: dimezzo per finanziare beta azionario, mantenendo una quota di liquidita' difensiva a NAV stabile.",
@@ -322,8 +322,8 @@
     {
      "ticker": "IWD",
      "qty": 39.82,
-     "px": 243.17,
-     "weight": 0.106,
+     "px": 255.89,
+     "weight": 0.1087,
      "side": "long",
      "name": "iShares Russell 1000 Value ETF",
      "thesis": "Large value a PE 20.7 batte il growth a PE 29 quando i tassi reali salgono; core azionario con beta contenuto rispetto a QQQ.",
@@ -333,8 +333,8 @@
     {
      "ticker": "BRK-B",
      "qty": 17.31,
-     "px": 553.63,
-     "weight": 0.105,
+     "px": 589.19,
+     "weight": 0.1088,
      "side": "long",
      "name": "Berkshire Hathaway",
      "thesis": "PE 13 e enorme liquidita' che rende di piu' con tassi al 4-5%: qualita' difensiva che beneficia proprio dello scenario di rialzi.",
@@ -344,8 +344,8 @@
     {
      "ticker": "CB",
      "qty": 20.5,
-     "px": 349.3,
-     "weight": 0.0784,
+     "px": 363.79,
+     "weight": 0.0795,
      "side": "long",
      "name": "Chubb",
      "thesis": "Assicurazione a PE 12.1: float investito a tassi piu' alti e pricing power tariffario, esposizione finanziaria senza il rischio credito delle banche.",
@@ -355,8 +355,8 @@
     {
      "ticker": "GLD",
      "qty": 14.38,
-     "px": 338.61,
-     "weight": 0.0533,
+     "px": 329.02,
+     "weight": 0.0504,
      "side": "long",
      "name": "SPDR Gold Shares",
      "thesis": "Mantengo l'oro come assicurazione contro stress fiscale e geopolitico e mi attendo una ripresa nel medio periodo, ma riduco il peso dopo la rottura del trend (-19% in 3 mesi) che segnala una digestione prolungata.",
@@ -366,19 +366,19 @@
     {
      "ticker": "FHLC",
      "qty": 107.54,
-     "px": 84.93,
-     "weight": 0.1,
+     "px": 87.07,
+     "weight": 0.0999,
      "side": "long",
      "name": "Fidelity MSCI Health Care Index ETF",
      "thesis": "Rafforzo l'healthcare diversificato con i proventi di BMY: settore difensivo con utili stabili e valutazioni ragionevoli in un contesto di rallentamento macro.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     },
     {
      "ticker": "FSTA",
      "qty": 118.45,
-     "px": 56.44,
-     "weight": 0.0732,
+     "px": 56.87,
+     "weight": 0.0718,
      "side": "long",
      "name": "Fidelity MSCI Consumer Staples Index ETF",
      "thesis": "Gli staples beneficiano della fuga dalla crescita AI e offrono flussi stabili con VIX in risalita a 21; coerente con il mio bias value/difensivo.",
@@ -388,8 +388,8 @@
     {
      "ticker": "RSP",
      "qty": 61.41,
-     "px": 208.83,
-     "weight": 0.1405,
+     "px": 217.72,
+     "weight": 0.1426,
      "side": "long",
      "name": "Invesco S&P 500 Equal Weight ETF",
      "thesis": "S&P equipesato a PE 19.9 contro 23-27 degli indici cap-weighted: partecipo all'allargamento del rally (VIX -21%) senza concentrarmi sulle megacap AI, coerente con il mio stile value/qualita'.",
@@ -399,47 +399,36 @@
     {
      "ticker": "VGIT",
      "qty": 158.15,
-     "px": 57.75,
-     "weight": 0.1,
+     "px": 57.16,
+     "weight": 0.0964,
      "side": "long",
      "name": "Vanguard Intermediate-Term Treasury ETF",
      "thesis": "Treasury intermedi: con crescita in frenata e 10Y gia' sceso a 4.87, i prezzi dei governativi salgono e offrono copertura al rischio azionario con volatilita' molto inferiore ai lunghissimi.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     }
    ]
   },
   "kimi": {
-   "cash": 27330.26,
-   "equity": 96281.96,
+   "cash": 22016.28,
+   "equity": 98128.07,
    "positions": [
     {
      "ticker": "FENY",
-     "qty": 184.26,
-     "px": 31.36,
-     "weight": 0.06,
+     "qty": 231.12,
+     "px": 33.97,
+     "weight": 0.08,
      "side": "long",
      "name": "Fidelity MSCI Energy Index ETF",
-     "thesis": "Energetico economico (PE 13,7, yield 2,3%) con trend di 12 mesi intatto: mantengo un nucleo come copertura geopolitica e mi attendo recupero nel medio, ma dimezzo la size perche' growth scare, Cina debole e passi verso la pace in Ucraina pesano sul greggio nel breve.",
-     "dal": "2026-12-15",
-     "mossa": "di questo periodo"
-    },
-    {
-     "ticker": "DBC",
-     "qty": 135.46,
-     "px": 28.44,
-     "weight": 0.04,
-     "side": "long",
-     "name": "Invesco DB Commodity Index Tracking Fund",
-     "thesis": "Commodity diversificate: il gas naturale tiene (+8% 1w) e il 12m resta +29%; riduco l'esposizione a energia e metalli per momentum negativo generalizzato, mantenendo solo opzionalita' real-asset minima.",
-     "dal": "2026-12-15",
+     "thesis": "Cambiato rispetto al trim del 15/12: l'escalation USA-Cuba e il rischio Taiwan ripristinano premio geopolitico sul greggio; WTI stabilizzato a ~81 e major in breakout (CVX +6%, XOM +5% 1w), valutazioni e cedole solide.",
+     "dal": "2026-12-29",
      "mossa": "di questo periodo"
     },
     {
      "ticker": "IWD",
      "qty": 54.2,
-     "px": 243.17,
-     "weight": 0.1369,
+     "px": 255.89,
+     "weight": 0.1413,
      "side": "long",
      "name": "iShares Russell 1000 Value ETF",
      "thesis": "Rotazione value confermata: IWD positivo mentre IWF perde il 3.6% settimanale. Con midterms imminenti e VIX in rialzo, il rifugio resta nei titoli a basso multiplo e mi aspetto ulteriore sovraperformance.",
@@ -449,19 +438,19 @@
     {
      "ticker": "FHLC",
      "qty": 192.78,
-     "px": 84.93,
-     "weight": 0.17,
+     "px": 87.07,
+     "weight": 0.1711,
      "side": "long",
      "name": "Fidelity MSCI Health Care Index ETF",
      "thesis": "Healthcare e' la mia posizione migliore: +4,8% a 3 mesi contro SPX -8%, utili resilienti in uno scenario di crescita debole. Aumento il peso dell'equity difensivo di qualita' nel nuovo regime.",
      "dal": "2026-12-15",
-     "mossa": "di questo periodo"
+     "mossa": "invariata"
     },
     {
      "ticker": "USFR",
      "qty": 394.65,
-     "px": 50.46,
-     "weight": 0.2068,
+     "px": 50.35,
+     "weight": 0.2025,
      "side": "long",
      "name": "WisdomTree Floating Rate Treasury Fund",
      "thesis": "I T-bill floaters rendono ~3.7% senza rischio duration mentre la Fed stringe: parcheggio qui il cash liberato dalla riduzione degli short per carry positivo e stabilita'.",
@@ -470,24 +459,35 @@
     },
     {
      "ticker": "ITA",
-     "qty": 69.48,
-     "px": 72.53,
-     "weight": 0.0523,
+     "qty": 103.96,
+     "px": 75.52,
+     "weight": 0.08,
      "side": "long",
      "name": "iShares U.S. Aerospace & Defense ETF",
-     "thesis": "Spesa per la difesa UK oltre il picco della guerra fredda, chiusura dei confini Russia-Estonia e riarmo europeo: ciclo pluriennale della difesa, diversificante rispetto a energia/sanita'/value; entro dopo un -6% a 3 mesi.",
-     "dal": "2026-12-01",
-     "mossa": "invariata"
+     "thesis": "La difesa e' beneficiaria diretta dell'escalation multi-fronte (Cuba, Taiwan, Sudan-Etiopia, Libia); momentum confermato (1m +10%, 3m +8%) e flussi di bilancio militari in crescita.",
+     "dal": "2026-12-29",
+     "mossa": "di questo periodo"
     },
     {
      "ticker": "FUTY",
      "qty": 88.49,
-     "px": 54.42,
-     "weight": 0.05,
+     "px": 56.25,
+     "weight": 0.0507,
      "side": "long",
      "name": "Fidelity MSCI Utilities Index ETF",
      "thesis": "Le utility beneficiano direttamente di rendimenti in calo e della rotazione verso qualita' difensiva: yield 2,7%, PE 17,4. Apertura coerente col regime di growth scare e con la chiusura dello short duration.",
      "dal": "2026-12-15",
+     "mossa": "invariata"
+    },
+    {
+     "ticker": "MO",
+     "qty": 63.27,
+     "px": 77.56,
+     "weight": 0.05,
+     "side": "long",
+     "name": "Altria",
+     "thesis": "Difensivo con pricing power, PE 16, cedola 5,7%, momentum forte (12m +43%, 3m +14%): aggiunge partecipazione all'upside con profilo low-beta coerente col portafoglio.",
+     "dal": "2026-12-29",
      "mossa": "di questo periodo"
     }
    ]
@@ -495,157 +495,120 @@
  },
  "decisions": {
   "gpt": {
-   "rationale": "Confermo la strategia di lungo periodo: qualità e valore, liquidità remunerata e copertura selettiva. Non cambia la tesi fondamentale; aumento gradualmente GOOGL dopo il calo del 22,5% in tre mesi, che ha portato il multiplo a 13,9 volte gli utili, senza inseguire il resto della tecnologia. VIX a 25, tasso decennale al 4,87%, inflazione core ancora sostenuta e debolezza cinese giustificano il mantenimento di ampia liquidità in USFR e cash. Restano invariati i titoli value/quality e lo short TSLA, la cui valutazione estrema non è compensata dalla pur positiva approvazione europea della guida autonoma.",
-   "orders": [
-    {
-     "ticker": "GOOGL",
-     "action": "increase",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Il ribasso trimestrale ha compresso GOOGL a 13,9 volte gli utili, valutazione attraente per un'attività di elevata qualità e scala. L'aumento al 10% sfrutta la debolezza attuale mantenendo un peso disciplinato e coerente con la tesi già rafforzata a novembre.",
-     "name": "Alphabet (Google)"
-    }
-   ]
+   "rationale": "Confermo senza cambi la strategia di lungo periodo: qualità e valore, liquidità remunerata e copertura selettiva. Il Treasury decennale al 5,04%, il VIX basso e i rischi geopolitici suggeriscono di mantenere prudenza senza inseguire il rialzo. GOOGL resta interessante a 15,2 volte gli utili nonostante i rischi tecnologici; BRK-B, IWD, CB e ACN bilanciano qualità e valore, mentre SHEL offre esposizione energetica utile nello scenario geopolitico. Mantengo USFR come riserva remunerata e lo short TSLA come copertura contro valutazioni estreme. Pesi vicini agli obiettivi e costi di transazione sconsigliano movimenti.",
+   "orders": []
   },
   "gemini": {
-   "rationale": "Confermiamo l'impostazione barbell, validata dalla debolezza di Nvidia (scandalo e blocco export) da cui siamo provvidenzialmente usciti. Di fronte all'ondata di attacchi hacker globali e blackout (incluso MSFT, che però riteniamo in ipervenduto e manteniamo), la cybersecurity diventa un megatrend inevitabile. Inseriamo quindi CIBR (10%), finanziando l'operazione attraverso il trim metodico al 10% delle posizioni che si sono apprezzate maggiormente, sbilanciando i pesi (AVGO, META, LLY, LMT). In questo modo consolidiamo i profitti, abbassiamo il rischio di concentrazione e introduciamo un asset che funge sia da driver di crescita sia da copertura sistemica per i nostri titoli tecnologici.",
+   "rationale": "Manteniamo l'approccio barbell ma riduciamo l'esposizione al tech/AI. Le dichiarazioni di Nadella sul rallentamento della spesa AI e le tensioni su Taiwan sollevate da Trump ci spingono a dimezzare MSFT e AVGO rispetto al passato. Di contro, l'escalation geopolitica con i raid USA a Cuba favorisce il comparto difesa (LMT) ed energia (XOM), che incrementiamo in modo deciso per catturare il premio al rischio. Manteniamo invariata la protezione cyber (CIBR) contro le ritorsioni e aumentiamo l'oro (GLD) come bene rifugio.",
    "orders": [
     {
-     "ticker": "CIBR",
-     "action": "open",
+     "ticker": "MSFT",
+     "action": "trim",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Le crescenti minacce informatiche e i recenti blackout di sistema rendono la cybersecurity un settore growth ad altissimo potenziale e un'ottima copertura.",
-     "name": "First Trust NASDAQ Cybersecurity ETF"
+     "target_weight": 0.05,
+     "thesis": "Riduciamo la posizione in risposta agli avvertimenti del CEO sul raffreddamento degli investimenti AI, pur mantenendo un'esposizione di base.",
+     "name": "Microsoft"
     },
     {
      "ticker": "AVGO",
      "action": "trim",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Presa di profitto parziale dopo la recente sovraperformance per ribilanciare l'esposizione al comparto hardware AI.",
+     "target_weight": 0.05,
+     "thesis": "Dimezziamo l'esposizione per i crescenti rischi su Taiwan e i segnali di rallentamento della spesa AI globale.",
      "name": "Broadcom"
     },
     {
-     "ticker": "META",
-     "action": "trim",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Ribilanciamento tattico del peso per liberare liquidita' verso nuovi temi tech, confermando la view positiva di lungo periodo.",
-     "name": "Meta Platforms"
-    },
-    {
-     "ticker": "LLY",
-     "action": "trim",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Riduzione metodica dell'esposizione per ristabilire l'equilibrio del portafoglio, capitalizzando sui forti guadagni pregressi nel settore healthcare.",
-     "name": "Eli Lilly"
-    },
-    {
      "ticker": "LMT",
-     "action": "trim",
+     "action": "increase",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Ricalibratura del peso difensivo al 10% per evitare un'eccessiva concentrazione, mantenendo intatta l'allocazione value/defense.",
+     "target_weight": 0.14,
+     "thesis": "Incrementiamo in ottica tattica e strategica visti i raid USA a Cuba e le parole di Trump che prospettano un allargamento del conflitto.",
      "name": "Lockheed Martin"
+    },
+    {
+     "ticker": "XOM",
+     "action": "increase",
+     "side": "long",
+     "attesa": "rialzo",
+     "target_weight": 0.14,
+     "thesis": "Il potenziale impatto delle tensioni geopolitiche globali sulle catene di approvvigionamento favorisce un rialzo dei prezzi energetici.",
+     "name": "ExxonMobil"
+    },
+    {
+     "ticker": "GLD",
+     "action": "increase",
+     "side": "long",
+     "attesa": "rialzo",
+     "target_weight": 0.12,
+     "thesis": "Aumentiamo il peso del bene rifugio per eccellenza per proteggere il portafoglio dall'estrema incertezza geopolitica odierna.",
+     "name": "SPDR Gold Shares"
     }
    ]
   },
   "claude": {
-   "rationale": "Resto fedele alla linea difensiva value/qualita' tenuta da ottobre: nessun ribaltamento, solo rifiniture. Il pacchetto conferma rallentamento (PPI headline negativo, Cina debole, salari UK fermi, VIX 25, selloff diffuso) ma anche discesa dei rendimenti (10Y 4.87 da 5.31 di ottobre). Tre aggiustamenti: 1) riduco FENY, il greggio cede (-7% sett.) con distensione Russia-Ucraina e domanda cinese fiacca: la tesi energia-value e' indebolita; 2) chiudo BMY, single-name in rottura (-15% 1m) mentre mantengo l'esposizione healthcare via FHLC, piu' diversificata; 3) reintroduco duration governativa intermedia (VGIT) come l'avevo giudicata corretta il 3/11 su EDV: con crescita in frenata i Treasury tornano a fare da ammortizzatore, senza il rischio convexity dei trentennali. Mantengo BRK-B, CB, IWD, RSP, FSTA, GLD, USFR e ~14% di liquidita'.",
+   "rationale": "Rimuovo la contraddizione nel modo piu' onesto: non chiudo GLD. L'ordine era 'close long' ma l'attesa dichiarata era 'ribasso', e in realta' la ragione per cui tenevo l'oro era assicurativa, non direzionale; dato che il peso e' gia' piccolo (5%) e il contesto geopolitico resta caldo (strike USA su Cuba, Sudan/Etiopia), lo mantengo come polizza e finanzio le aggiunte con la cassa, non con la sua vendita. Resto coerente con la linea value/qualita' difensiva da ottobre: nucleo IWD, RSP, BRK-B, CB, FHLC, FSTA, VGIT, USFR invariato. Cambio esplicito rispetto a dicembre: la mia tesi di forte rallentamento e' smentita da SPX ai massimi e VIX 15, quindi riduco il drag di cassa con beta via IVV e rafforzo l'energia.",
    "orders": [
     {
      "ticker": "FENY",
-     "action": "trim",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.06,
-     "thesis": "Taglio a meta' l'energia: WTI -7% in settimana, segnali di pace in Ucraina e domanda cinese debole riducono il premio di rischio; resto long perche' valutazioni e cash flow restano attraenti, ma con peso dimezzato.",
-     "name": "Fidelity MSCI Energy Index ETF"
-    },
-    {
-     "ticker": "BMY",
-     "action": "close",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.0,
-     "thesis": "Chiudo il single-name farmaceutico: nonostante PE 12 e dividendo 4.6%, il titolo e' in rottura (-15% in un mese) e preferisco esprimere il tema healthcare con FHLC, meno idiosincratico.",
-     "name": "Bristol-Myers Squibb"
-    },
-    {
-     "ticker": "FHLC",
      "action": "increase",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Rafforzo l'healthcare diversificato con i proventi di BMY: settore difensivo con utili stabili e valutazioni ragionevoli in un contesto di rallentamento macro.",
-     "name": "Fidelity MSCI Health Care Index ETF"
+     "target_weight": 0.09,
+     "thesis": "Energia USA a PE 15 con dividendi, momentum relativo forte (+4% settimana, +41% 12m) e premio geopolitico con WTI a 81 dopo gli attacchi a Cuba: riporto il peso al livello pre-trim attendendomi prezzi piu' alti.",
+     "name": "Fidelity MSCI Energy Index ETF"
     },
     {
-     "ticker": "VGIT",
+     "ticker": "IVV",
      "action": "open",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.1,
-     "thesis": "Treasury intermedi: con crescita in frenata e 10Y gia' sceso a 4.87, i prezzi dei governativi salgono e offrono copertura al rischio azionario con volatilita' molto inferiore ai lunghissimi.",
-     "name": "Vanguard Intermediate-Term Treasury ETF"
+     "target_weight": 0.07,
+     "thesis": "Impiego la cassa in beta USA diversificato in regime di bassa volatilita' (VIX 15) e utili ancora in espansione; preferisco l'indice ai singoli nomi AI, cari e fragili.",
+     "name": "iShares Core S&P 500 ETF"
     }
    ]
   },
   "kimi": {
-   "rationale": "Cambio di regime esplicito: la reflazione che guidava il portafoglio da ottobre si e' spenta. PPI headline -0,1%, greggio -7,4%, 10Y dal 5,12% al 4,87%, Cina debole, disoccupazione UK in salita, VIX +15%: il mercato ora prezza uno growth scare, non inflazione. Coerentemente copro lo short VGLT (stop disciplinato, precedente ITB; la view di lungo su inflazione core resta), dimezzo FENY e DBC lasciando un nucleo per il rischio geopolitico, e ruoto sul difensivo: aumento FHLC, apro FUTY che beneficia di rendimenti in calo. Confermo IWD (value che sovraperforma nel risk-off), ITA e USFR come zavorra. Cassa ~30%.",
+   "rationale": "Confermo le mosse e correggo la coerenza formale: la chiusura di DBC non e' una scommessa direzionale al ribasso ma una riallocazione di relative value — il paniere conserva upside moderato via energia, ma zavorrato da metalli/agri deboli; esprimo il premio geopolitico sull'oil via FENY, veicolo piu' puro e remunerativo. Attesa su DBC: rialzo modesto, inferiore alle alternative. Resto coerente col pivot difensivo del 15/12: healthcare, value, T-bill. Fatti nuovi: 10Y al 5,04% (niente duration), escalation Cuba/Taiwan che favorisce energia e difesa (CVX/XOM in breakout). Aumento FENY e ITA, apro MO. Fuori da semi/AI: warning Nadella ed Eisman.",
    "orders": [
     {
-     "ticker": "VGLT",
-     "action": "close",
-     "side": "short",
-     "attesa": "ribasso",
-     "target_weight": 0.0,
-     "thesis": "View di lungo sui Treasury ancora di ribasso (core PPI +0,4%, inflazione non domata), ma il mercato prezza crescita debole e i rendimenti scendono: chiudo lo short in perdita per disciplina, come fatto con ITB, pronto a rientrare a rendimenti piu' alti.",
-     "name": "Vanguard Long-Term Treasury ETF"
-    },
-    {
-     "ticker": "FENY",
-     "action": "trim",
-     "side": "long",
-     "attesa": "rialzo",
-     "target_weight": 0.06,
-     "thesis": "Energetico economico (PE 13,7, yield 2,3%) con trend di 12 mesi intatto: mantengo un nucleo come copertura geopolitica e mi attendo recupero nel medio, ma dimezzo la size perche' growth scare, Cina debole e passi verso la pace in Ucraina pesano sul greggio nel breve.",
-     "name": "Fidelity MSCI Energy Index ETF"
-    },
-    {
      "ticker": "DBC",
-     "action": "trim",
+     "action": "close",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.04,
-     "thesis": "Commodity diversificate: il gas naturale tiene (+8% 1w) e il 12m resta +29%; riduco l'esposizione a energia e metalli per momentum negativo generalizzato, mantenendo solo opzionalita' real-asset minima.",
+     "target_weight": 0.0,
+     "thesis": "Riallocazione di relative value, non bet di ribasso: il paniere conserva upside moderato grazie alla componente energetica, ma metalli (DBB -18% 3m) e agricoli in downtrend ne limitano il potenziale; preferisco FENY, espressione piu' pura e remunerativa del premio geopolitico sul greggio.",
      "name": "Invesco DB Commodity Index Tracking Fund"
     },
     {
-     "ticker": "FHLC",
+     "ticker": "FENY",
      "action": "increase",
      "side": "long",
      "attesa": "rialzo",
-     "target_weight": 0.17,
-     "thesis": "Healthcare e' la mia posizione migliore: +4,8% a 3 mesi contro SPX -8%, utili resilienti in uno scenario di crescita debole. Aumento il peso dell'equity difensivo di qualita' nel nuovo regime.",
-     "name": "Fidelity MSCI Health Care Index ETF"
+     "target_weight": 0.08,
+     "thesis": "Cambiato rispetto al trim del 15/12: l'escalation USA-Cuba e il rischio Taiwan ripristinano premio geopolitico sul greggio; WTI stabilizzato a ~81 e major in breakout (CVX +6%, XOM +5% 1w), valutazioni e cedole solide.",
+     "name": "Fidelity MSCI Energy Index ETF"
     },
     {
-     "ticker": "FUTY",
+     "ticker": "ITA",
+     "action": "increase",
+     "side": "long",
+     "attesa": "rialzo",
+     "target_weight": 0.08,
+     "thesis": "La difesa e' beneficiaria diretta dell'escalation multi-fronte (Cuba, Taiwan, Sudan-Etiopia, Libia); momentum confermato (1m +10%, 3m +8%) e flussi di bilancio militari in crescita.",
+     "name": "iShares U.S. Aerospace & Defense ETF"
+    },
+    {
+     "ticker": "MO",
      "action": "open",
      "side": "long",
      "attesa": "rialzo",
      "target_weight": 0.05,
-     "thesis": "Le utility beneficiano direttamente di rendimenti in calo e della rotazione verso qualita' difensiva: yield 2,7%, PE 17,4. Apertura coerente col regime di growth scare e con la chiusura dello short duration.",
-     "name": "Fidelity MSCI Utilities Index ETF"
+     "thesis": "Difensivo con pricing power, PE 16, cedola 5,7%, momentum forte (12m +43%, 3m +14%): aggiunge partecipazione all'upside con profilo low-beta coerente col portafoglio.",
+     "name": "Altria"
     }
    ]
   }
@@ -659,22 +622,6 @@
    [
     "2026-09-18",
     99200.84
-   ],
-   [
-    "2026-09-21",
-    99065.47
-   ],
-   [
-    "2026-09-22",
-    98826.06
-   ],
-   [
-    "2026-09-23",
-    98672.14
-   ],
-   [
-    "2026-09-24",
-    98406.1
    ],
    [
     "2026-09-25",
@@ -919,6 +866,22 @@
    [
     "2026-12-21",
     102634.71
+   ],
+   [
+    "2026-12-22",
+    103411.74
+   ],
+   [
+    "2026-12-23",
+    103504.89
+   ],
+   [
+    "2026-12-24",
+    104046.15
+   ],
+   [
+    "2026-12-28",
+    104235.72
    ]
   ],
   "gemini": [
@@ -929,22 +892,6 @@
    [
     "2026-09-18",
     100953.56
-   ],
-   [
-    "2026-09-21",
-    102318.45
-   ],
-   [
-    "2026-09-22",
-    101855.49
-   ],
-   [
-    "2026-09-23",
-    101427.35
-   ],
-   [
-    "2026-09-24",
-    101960.55
    ],
    [
     "2026-09-25",
@@ -1189,6 +1136,22 @@
    [
     "2026-12-21",
     101045.9
+   ],
+   [
+    "2026-12-22",
+    101212.06
+   ],
+   [
+    "2026-12-23",
+    101913.06
+   ],
+   [
+    "2026-12-24",
+    102626.92
+   ],
+   [
+    "2026-12-28",
+    102549.94
    ]
   ],
   "claude": [
@@ -1199,22 +1162,6 @@
    [
     "2026-09-18",
     99317.53
-   ],
-   [
-    "2026-09-21",
-    97844.78
-   ],
-   [
-    "2026-09-22",
-    97420.02
-   ],
-   [
-    "2026-09-23",
-    97207.63
-   ],
-   [
-    "2026-09-24",
-    97653.79
    ],
    [
     "2026-09-25",
@@ -1459,6 +1406,22 @@
    [
     "2026-12-21",
     92848.94
+   ],
+   [
+    "2026-12-22",
+    93178.97
+   ],
+   [
+    "2026-12-23",
+    93492.82
+   ],
+   [
+    "2026-12-24",
+    93987.78
+   ],
+   [
+    "2026-12-28",
+    93980.37
    ]
   ],
   "kimi": [
@@ -1469,22 +1432,6 @@
    [
     "2026-09-18",
     99660.64
-   ],
-   [
-    "2026-09-21",
-    99193.88
-   ],
-   [
-    "2026-09-22",
-    98584.75
-   ],
-   [
-    "2026-09-23",
-    99304.78
-   ],
-   [
-    "2026-09-24",
-    99552.38
    ],
    [
     "2026-09-25",
@@ -1729,6 +1676,22 @@
    [
     "2026-12-21",
     97569.41
+   ],
+   [
+    "2026-12-22",
+    97747.46
+   ],
+   [
+    "2026-12-23",
+    98003.05
+   ],
+   [
+    "2026-12-24",
+    98404.87
+   ],
+   [
+    "2026-12-28",
+    98320.97
    ]
   ],
   "random": [
@@ -1739,22 +1702,6 @@
    [
     "2026-09-18",
     92686.71
-   ],
-   [
-    "2026-09-21",
-    92477.92
-   ],
-   [
-    "2026-09-22",
-    92422.62
-   ],
-   [
-    "2026-09-23",
-    92941.36
-   ],
-   [
-    "2026-09-24",
-    92622.38
    ],
    [
     "2026-09-25",
@@ -1999,6 +1946,22 @@
    [
     "2026-12-21",
     95531.98
+   ],
+   [
+    "2026-12-22",
+    95889.39
+   ],
+   [
+    "2026-12-23",
+    95556.02
+   ],
+   [
+    "2026-12-24",
+    95402.48
+   ],
+   [
+    "2026-12-28",
+    95742.41
    ]
   ],
   "ACWI": [
@@ -2009,22 +1972,6 @@
    [
     "2026-09-18",
     101065.92
-   ],
-   [
-    "2026-09-21",
-    102690.19
-   ],
-   [
-    "2026-09-22",
-    102912.25
-   ],
-   [
-    "2026-09-23",
-    101655.99
-   ],
-   [
-    "2026-09-24",
-    101567.16
    ],
    [
     "2026-09-25",
@@ -2269,6 +2216,22 @@
    [
     "2026-12-21",
     95886.05
+   ],
+   [
+    "2026-12-22",
+    95524.4
+   ],
+   [
+    "2026-12-23",
+    96279.42
+   ],
+   [
+    "2026-12-24",
+    97034.45
+   ],
+   [
+    "2026-12-28",
+    96609.35
    ]
   ],
   "SP500": [
@@ -2279,22 +2242,6 @@
    [
     "2026-09-18",
     101229.44
-   ],
-   [
-    "2026-09-21",
-    102809.57
-   ],
-   [
-    "2026-09-22",
-    102802.96
-   ],
-   [
-    "2026-09-23",
-    102061.86
-   ],
-   [
-    "2026-09-24",
-    101983.77
    ],
    [
     "2026-09-25",
@@ -2539,6 +2486,22 @@
    [
     "2026-12-21",
     97537.02
+   ],
+   [
+    "2026-12-22",
+    97158.53
+   ],
+   [
+    "2026-12-23",
+    97919.49
+   ],
+   [
+    "2026-12-24",
+    98677.79
+   ],
+   [
+    "2026-12-28",
+    98475.31
    ]
   ]
  },

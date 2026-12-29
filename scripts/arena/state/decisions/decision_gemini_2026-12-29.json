@@ -1,0 +1,64 @@
+{
+ "rationale": "Manteniamo l'approccio barbell ma riduciamo l'esposizione al tech/AI. Le dichiarazioni di Nadella sul rallentamento della spesa AI e le tensioni su Taiwan sollevate da Trump ci spingono a dimezzare MSFT e AVGO rispetto al passato. Di contro, l'escalation geopolitica con i raid USA a Cuba favorisce il comparto difesa (LMT) ed energia (XOM), che incrementiamo in modo deciso per catturare il premio al rischio. Manteniamo invariata la protezione cyber (CIBR) contro le ritorsioni e aumentiamo l'oro (GLD) come bene rifugio.",
+ "orders": [
+  {
+   "ticker": "MSFT",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.05,
+   "thesis": "Riduciamo la posizione in risposta agli avvertimenti del CEO sul raffreddamento degli investimenti AI, pur mantenendo un'esposizione di base."
+  },
+  {
+   "ticker": "AVGO",
+   "action": "trim",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.05,
+   "thesis": "Dimezziamo l'esposizione per i crescenti rischi su Taiwan e i segnali di rallentamento della spesa AI globale."
+  },
+  {
+   "ticker": "LMT",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.14,
+   "thesis": "Incrementiamo in ottica tattica e strategica visti i raid USA a Cuba e le parole di Trump che prospettano un allargamento del conflitto."
+  },
+  {
+   "ticker": "XOM",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.14,
+   "thesis": "Il potenziale impatto delle tensioni geopolitiche globali sulle catene di approvvigionamento favorisce un rialzo dei prezzi energetici."
+  },
+  {
+   "ticker": "GLD",
+   "action": "increase",
+   "side": "long",
+   "attesa": "rialzo",
+   "target_weight": 0.12,
+   "thesis": "Aumentiamo il peso del bene rifugio per eccellenza per proteggere il portafoglio dall'estrema incertezza geopolitica odierna."
+  }
+ ],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-29",
+ "model": "gemini"
+}

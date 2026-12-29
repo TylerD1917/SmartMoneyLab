@@ -103,6 +103,15 @@
    "borrow_fee": 0.0,
    "nav": 100557.38,
    "log": []
+  },
+  {
+   "date": "2026-12-29",
+   "action": "settle",
+   "ok": true,
+   "n_orders": 0,
+   "borrow_fee": 0.0,
+   "nav": 104089.4,
+   "log": []
   }
  ],
  "created": "2026-09-17"

@@ -1,0 +1,23 @@
+{
+ "rationale": "Confermo senza cambi la strategia di lungo periodo: qualità e valore, liquidità remunerata e copertura selettiva. Il Treasury decennale al 5,04%, il VIX basso e i rischi geopolitici suggeriscono di mantenere prudenza senza inseguire il rialzo. GOOGL resta interessante a 15,2 volte gli utili nonostante i rischi tecnologici; BRK-B, IWD, CB e ACN bilanciano qualità e valore, mentre SHEL offre esposizione energetica utile nello scenario geopolitico. Mantengo USFR come riserva remunerata e lo short TSLA come copertura contro valutazioni estreme. Pesi vicini agli obiettivi e costi di transazione sconsigliano movimenti.",
+ "orders": [],
+ "coherence": {
+  "prima": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  },
+  "ri_domanda": false,
+  "dopo": {
+   "as_of": null,
+   "model": null,
+   "severity": "clean",
+   "n_flags": 0,
+   "flags": []
+  }
+ },
+ "as_of": "2026-12-29",
+ "model": "gpt"
+}

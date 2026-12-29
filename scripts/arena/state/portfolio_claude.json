@@ -111,6 +111,17 @@
    "borrow_fee": 0.0,
    "nav": 91311.01,
    "log": []
+  },
+  {
+   "date": "2026-12-29",
+   "action": "settle",
+   "ok": false,
+   "n_orders": 2,
+   "borrow_fee": 0.0,
+   "nav": 93771.67,
+   "log": [
+    "RIFIUTATA: 11 posizioni > max 10 (portafoglio invariato)"
+   ]
   }
  ],
  "created": "2026-09-17"
