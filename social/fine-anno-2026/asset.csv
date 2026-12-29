@@ -1,0 +1,21 @@
+nome,ticker,categoria
+MSCI World,SWDA.MI,azioni
+FTSE All-World,VWCE.DE,azioni
+Emergenti,EIMI.MI,azioni
+S&P 500,CSSPX.MI,azioni
+Nasdaq-100,SXRV.DE,azioni
+Europa (Stoxx 600),MEUD.PA,azioni
+Italia (FTSE MIB),ETFMIB.MI,azioni
+Germania (DAX),EXS1.DE,azioni
+Giappone,SJPA.MI,azioni
+Cina,ICGA.DE,azioni
+India,QDV5.DE,azioni
+Corea del Sud,CSKR.MI,azioni
+Value mondo,IS3S.DE,settori
+Small cap value USA,ZPRV.DE,settori
+Energia mondo,XDW0.DE,settori
+Semiconduttori,VVSM.DE,settori
+Oro,SGLD.MI,materie
+Argento,PHAG.MI,materie
+Petrolio Brent,BRNT.MI,materie
+Bitcoin,BTC-EUR,crypto

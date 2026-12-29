@@ -1,0 +1,209 @@
+{
+ "slug": "fine-anno-2026",
+ "slides": [
+  {
+   "type": "cover",
+   "title": [
+    "2026 in borsa:",
+    "chi ha vinto",
+    "e chi ha perso"
+   ],
+   "accent_lines": [
+    1
+   ],
+   "subtitle": "20 asset a confronto: indici, settori, materie prime e bitcoin. In euro, dividendi inclusi, al 29 dicembre."
+  },
+  {
+   "type": "ranking",
+   "title": "La classifica, dal 1° al 10°",
+   "rows": [
+    {
+     "pos": "1",
+     "name": "Petrolio Brent",
+     "value": "+122,1%",
+     "accent": true
+    },
+    {
+     "pos": "2",
+     "name": "Corea del Sud",
+     "value": "+58,7%",
+     "accent": true
+    },
+    {
+     "pos": "3",
+     "name": "Energia mondo",
+     "value": "+53,0%",
+     "accent": true
+    },
+    {
+     "pos": "4",
+     "name": "Semiconduttori",
+     "value": "+50,6%"
+    },
+    {
+     "pos": "5",
+     "name": "Value mondo",
+     "value": "+37,4%"
+    },
+    {
+     "pos": "6",
+     "name": "Small cap value USA",
+     "value": "+24,7%"
+    },
+    {
+     "pos": "7",
+     "name": "Giappone",
+     "value": "+24,1%"
+    },
+    {
+     "pos": "8",
+     "name": "Nasdaq-100",
+     "value": "+20,8%"
+    },
+    {
+     "pos": "9",
+     "name": "Italia (FTSE MIB)",
+     "value": "+19,6%"
+    },
+    {
+     "pos": "10",
+     "name": "S&P 500",
+     "value": "+19,2%"
+    }
+   ],
+   "note": "Rendimento 2026 in euro, ETF UCITS, al 29/12."
+  },
+  {
+   "type": "ranking",
+   "title": "La classifica, dall'11° al 20°",
+   "rows": [
+    {
+     "pos": "11",
+     "name": "MSCI World",
+     "value": "+18,5%"
+    },
+    {
+     "pos": "12",
+     "name": "FTSE All-World",
+     "value": "+18,3%"
+    },
+    {
+     "pos": "13",
+     "name": "Emergenti",
+     "value": "+15,9%"
+    },
+    {
+     "pos": "14",
+     "name": "Europa (Stoxx 600)",
+     "value": "+15,1%"
+    },
+    {
+     "pos": "15",
+     "name": "Germania (DAX)",
+     "value": "+7,6%"
+    },
+    {
+     "pos": "16",
+     "name": "India",
+     "value": "+4,1%"
+    },
+    {
+     "pos": "17",
+     "name": "Oro",
+     "value": "−10,0%"
+    },
+    {
+     "pos": "18",
+     "name": "Cina",
+     "value": "−13,5%",
+     "dim": true
+    },
+    {
+     "pos": "19",
+     "name": "Bitcoin",
+     "value": "−39,6%",
+     "dim": true
+    },
+    {
+     "pos": "20",
+     "name": "Argento",
+     "value": "−40,0%",
+     "dim": true
+    }
+   ],
+   "note": "Rendimento 2026 in euro, ETF UCITS, al 29/12."
+  },
+  {
+   "type": "number",
+   "kicker": "L'argento, il migliore del 2025 (+132%):",
+   "number": "−40%",
+   "note": "nel 2026, ultimo in classifica",
+   "box": [
+    "Il petrolio ha fatto il contrario:",
+    "−17% nel 2025, +122% nel 2026.",
+    "Inseguire il vincitore costa caro."
+   ],
+   "box_accent": [
+    2
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "Stessa Europa, due risultati:",
+   "left": {
+    "num": "+20%",
+    "label": "Italia (FTSE MIB)"
+   },
+   "right": {
+    "num": "+8%",
+    "label": "Germania (DAX)"
+   },
+   "punch": [
+    "L'Europa intera:",
+    "+15,1%.",
+    "Un paese solo è un azzardo."
+   ],
+   "punch_accent": [
+    2
+   ]
+  },
+  {
+   "type": "number_light",
+   "kicker": "L'S&P 500 nel 2026, in dollari:",
+   "number": "+9,3%",
+   "note": "in euro +19,2%, grazie al cambio",
+   "box": [
+    "Il dollaro si è rafforzato:",
+    "da 1,17 a 1,07 per euro.",
+    "Chi investe in euro ci ha guadagnato."
+   ],
+   "box_accent": [
+    2
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Cosa ci lascia il 2026",
+   "bullets": [
+    "Il mercato mondiale (MSCI World) ha fatto +18,5% senza dover scegliere niente.",
+    "In cima ci sono asset concentrati e molto volatili: petrolio, Corea, energia, semiconduttori.",
+    "Bitcoin −39,6%, secondo anno di fila in calo dopo il −17% del 2025.",
+    "Il vincitore di un anno non dice nulla su quello successivo."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": [
+    "Buon 2027",
+    "da SmartMoneyLab"
+   ],
+   "bullets": [
+    "Analisi con i dati, non previsioni",
+    "Strumenti gratuiti sul sito",
+    "Ricerca, non un consiglio"
+   ],
+   "button": "Link in bio →",
+   "handle": "@smartmoneylab_it"
+  }
+ ]
+}
