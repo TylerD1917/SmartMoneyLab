@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T02:52+00:00",
+ "aggiornato": "2027-01-01T02:58+00:00",
  "regola": "media mobile 10 mesi",
  "indici": [
   {
@@ -7,27 +7,27 @@
    "nome": "S&P 500",
    "ticker": "^GSPC",
    "ufficiale": {
-    "data": "2026-11-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 7344.73,
-    "media": 7344.8,
-    "distanza": -0.0,
+    "prezzo": 7265.61,
+    "media": 7383.48,
+    "distanza": -1.6,
     "dal": "2026-11-30"
    },
    "provvisorio": {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 7331.44,
-    "media": 7390.06,
-    "distanza": -0.79,
-    "soglia": 7396.57,
-    "distanza_soglia": -0.88,
-    "nel_mese_corrente": true
+    "prezzo": 7265.61,
+    "media": 7383.48,
+    "distanza": -1.6,
+    "soglia": null,
+    "distanza_soglia": null,
+    "nel_mese_corrente": false
    },
    "statistiche": {
     "dal": "1990-01-31",
     "uscite": 26,
-    "tempo_investito": 76.3,
+    "tempo_investito": 76.1,
     "uscite_anno": 0.7
    },
    "nuovo_cambio": false,
@@ -37,8 +37,8 @@
      "dal": "2026-11-30",
      "al": null,
      "in_corso": true,
-     "mesi": 1,
-     "var_indice": -0.2
+     "mesi": 2,
+     "var_indice": -1.1
     },
     {
      "stato": "investito",
@@ -451,12 +451,6 @@
    ],
    "grafico": [
     {
-     "d": "2021-12-31",
-     "p": 4766.18,
-     "sma": 4381.97,
-     "s": 1
-    },
-    {
      "d": "2022-01-31",
      "p": 4515.55,
      "sma": 4436.24,
@@ -811,11 +805,10 @@
      "s": 0
     },
     {
-     "d": "2026-12-30",
-     "p": 7331.44,
-     "sma": 7390.06,
-     "s": 0,
-     "provvisorio": true
+     "d": "2026-12-31",
+     "p": 7265.61,
+     "sma": 7383.48,
+     "s": 0
     }
    ]
   },
@@ -824,27 +817,27 @@
    "nome": "Nasdaq-100",
    "ticker": "^NDX",
    "ufficiale": {
-    "data": "2026-11-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 27065.43,
-    "media": 28035.18,
-    "distanza": -3.46,
+    "prezzo": 27264.36,
+    "media": 28265.61,
+    "distanza": -3.54,
     "dal": "2026-11-30"
    },
    "provvisorio": {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 27555.18,
-    "media": 28294.7,
-    "distanza": -2.61,
-    "soglia": 28376.87,
-    "distanza_soglia": -2.9,
-    "nel_mese_corrente": true
+    "prezzo": 27264.36,
+    "media": 28265.61,
+    "distanza": -3.54,
+    "soglia": null,
+    "distanza_soglia": null,
+    "nel_mese_corrente": false
    },
    "statistiche": {
     "dal": "1990-01-31",
     "uscite": 31,
-    "tempo_investito": 74.3,
+    "tempo_investito": 74.1,
     "uscite_anno": 0.84
    },
    "nuovo_cambio": false,
@@ -854,8 +847,8 @@
      "dal": "2026-11-30",
      "al": null,
      "in_corso": true,
-     "mesi": 1,
-     "var_indice": 1.8
+     "mesi": 2,
+     "var_indice": 0.7
     },
     {
      "stato": "investito",
@@ -1348,12 +1341,6 @@
    ],
    "grafico": [
     {
-     "d": "2021-12-31",
-     "p": 16320.08,
-     "sma": 14873.2,
-     "s": 1
-    },
-    {
      "d": "2022-01-31",
      "p": 14930.05,
      "sma": 15057.06,
@@ -1708,11 +1695,10 @@
      "s": 0
     },
     {
-     "d": "2026-12-30",
-     "p": 27555.18,
-     "sma": 28294.7,
-     "s": 0,
-     "provvisorio": true
+     "d": "2026-12-31",
+     "p": 27264.36,
+     "sma": 28265.61,
+     "s": 0
     }
    ]
   },
@@ -1721,27 +1707,27 @@
    "nome": "MSCI World",
    "ticker": "^990100-USD-STRD",
    "ufficiale": {
-    "data": "2026-11-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 4704.6,
-    "media": 4745.14,
-    "distanza": -0.85,
+    "prezzo": 4670.98,
+    "media": 4756.56,
+    "distanza": -1.8,
     "dal": "2026-11-30"
    },
    "provvisorio": {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "segnale": 0,
-    "prezzo": 4705.83,
-    "media": 4760.04,
-    "distanza": -1.14,
-    "soglia": 4766.07,
-    "distanza_soglia": -1.26,
-    "nel_mese_corrente": true
+    "prezzo": 4670.98,
+    "media": 4756.56,
+    "distanza": -1.8,
+    "soglia": null,
+    "distanza_soglia": null,
+    "nel_mese_corrente": false
    },
    "statistiche": {
     "dal": "1990-01-31",
     "uscite": 27,
-    "tempo_investito": 71.1,
+    "tempo_investito": 70.9,
     "uscite_anno": 0.73
    },
    "nuovo_cambio": false,
@@ -1751,8 +1737,8 @@
      "dal": "2026-11-30",
      "al": null,
      "in_corso": true,
-     "mesi": 1,
-     "var_indice": 0.0
+     "mesi": 2,
+     "var_indice": -0.7
     },
     {
      "stato": "investito",
@@ -2173,12 +2159,6 @@
    ],
    "grafico": [
     {
-     "d": "2021-12-31",
-     "p": 3231.7,
-     "sma": 3047.25,
-     "s": 1
-    },
-    {
      "d": "2022-01-31",
      "p": 3059.1,
      "sma": 3071.99,
@@ -2533,11 +2513,10 @@
      "s": 0
     },
     {
-     "d": "2026-12-30",
-     "p": 4705.83,
-     "sma": 4760.04,
-     "s": 0,
-     "provvisorio": true
+     "d": "2026-12-31",
+     "p": 4670.98,
+     "sma": 4756.56,
+     "s": 0
     }
    ]
   }
